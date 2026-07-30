@@ -1,0 +1,464 @@
+[
+  {
+    "id": "criminal-hom-provocation-001",
+    "subject": "Criminal Law",
+    "subtopic": "Homicide",
+    "tier": "HIGH",
+    "stem": "The defendant came home unexpectedly and found his wife in bed with a neighbor. In a blind rage, the defendant grabbed a handgun from the nightstand and shot the neighbor once in the chest, killing him instantly. The defendant was charged with murder. At trial, the defendant testified that upon seeing the couple together, he could not recall retrieving the gun or firing it, only that no more than a few seconds passed between discovering the affair and the shooting. The prosecution conceded these facts but argued that any intentional killing is murder regardless of the circumstances. There was no evidence the defendant had any prior suspicion of the affair.",
+    "call": "What is the highest degree of homicide for which the defendant may properly be convicted?",
+    "choices": {
+      "A": "Voluntary manslaughter, because discovering a spouse in the act of adultery is legally adequate provocation and the defendant acted before a reasonable time to cool off had passed.",
+      "B": "Murder, because the defendant intentionally shot the neighbor with the resulting death establishing malice.",
+      "C": "Second-degree murder, because the killing, though provoked, was accomplished with a deadly weapon.",
+      "D": "Involuntary manslaughter, because the defendant acted with criminal negligence rather than intent to kill."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Catching a spouse in the act of adultery is one of the classic categories of legally adequate provocation at common law, and the facts show the defendant acted within seconds, before a reasonable cooling-off period elapsed, satisfying both the objective and subjective prongs.",
+      "B": "Wrong. This ignores the mitigation doctrine; an intentional killing can still be reduced to voluntary manslaughter when there is adequate provocation and no cooling time, which is exactly what happened here.",
+      "C": "Wrong. Use of a deadly weapon does not negate mitigation, and once adequate provocation is established, the offense reduces to manslaughter rather than remaining any degree of murder.",
+      "D": "Wrong. The defendant acted with intent to kill (an intentional, deliberate shot to the chest), not merely negligently; involuntary manslaughter is reserved for unintentional killings."
+    },
+    "trap": "A test-taker who focuses only on the intentional, deliberate act might jump to murder without recognizing that discovering a spouse's adultery is a textbook category of adequate provocation and that no cooling-off time elapsed, which reduces the crime to voluntary manslaughter."
+  },
+  {
+    "id": "criminal-hom-coolingoff-002",
+    "subject": "Criminal Law",
+    "subtopic": "Homicide",
+    "tier": "HIGH",
+    "stem": "The defendant learned from a mutual friend that his girlfriend had cheated on him three weeks earlier. He said nothing to her but spent the next several days thinking about how to get revenge. He purchased a knife, waited outside her apartment one evening, and when she arrived home, stabbed her multiple times, killing her. At trial, defense counsel argued that the killing should be mitigated to voluntary manslaughter because the defendant was still emotionally devastated by the betrayal when he committed the act, and that his rage upon seeing her that evening was genuine and uncontrollable.",
+    "call": "Is the defendant entitled to have the murder charge reduced to voluntary manslaughter?",
+    "choices": {
+      "A": "Yes, because the defendant purchased the murder weapon in direct response to the provocation.",
+      "B": "Yes, because the defendant's subjective rage at the moment of the killing was genuine and uncontrollable.",
+      "C": "No, because three weeks was more than sufficient time for a reasonable person to cool off, regardless of the defendant's actual emotional state.",
+      "D": "No, because infidelity is never legally adequate provocation for a voluntary manslaughter reduction."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. Obtaining a weapon in advance is evidence of premeditation, which undermines a manslaughter reduction rather than supporting it.",
+      "B": "Wrong. Subjective rage alone is insufficient; the law imposes an objective cooling-off requirement, and a reasonable person would have cooled off over three weeks even if the defendant claims he had not.",
+      "C": "Correct. The adequate-provocation doctrine requires both that a reasonable person would have been provoked and that the defendant did not have a reasonable opportunity to cool off; three weeks, plus purchasing a weapon and lying in wait, establishes premeditation and negates any cooling-off argument as a matter of law.",
+      "D": "Wrong. Infidelity can qualify as adequate provocation in some circumstances; the flaw here is not the category of provocation but the elapsed cooling-off time, so this choice states an overbroad and incorrect categorical reason."
+    },
+    "trap": "The trap is thinking sincere, unresolved emotional pain about betrayal keeps the manslaughter mitigation alive indefinitely; the law cuts it off objectively, and buying a knife and waiting outside establishes premeditated murder rather than a heat-of-passion killing."
+  },
+  {
+    "id": "criminal-hom-felonymurder-agency-003",
+    "subject": "Criminal Law",
+    "subtopic": "Homicide",
+    "tier": "HIGH",
+    "stem": "The defendant and an accomplice devised a plan to rob a bank, agreeing that the defendant would serve as lookout while the accomplice, armed with a pistol, went inside to demand cash from the tellers. During the robbery, an armed security guard drew his weapon and fired at the accomplice, missing him but prompting the accomplice to flee through the front door with a bag of cash. As he ran into the parking lot, a police officer responding to the alarm mistook the fleeing accomplice for an active shooter and opened fire, killing him instantly. The defendant, waiting in a car half a block away, was apprehended minutes later. The jurisdiction follows the agency theory of felony murder liability. The defendant was charged with felony murder for the accomplice's death.",
+    "call": "Under the agency theory of felony murder, is the defendant guilty of felony murder for the accomplice's death?",
+    "choices": {
+      "A": "Yes, because the death occurred during the commission of an inherently dangerous felony.",
+      "B": "Yes, because the death was a foreseeable result of undertaking an armed robbery.",
+      "C": "No, because felony murder liability never extends to the death of a co-felon under any theory.",
+      "D": "No, because the fatal shot was fired by the police officer, a non-felon acting independently, rather than by the defendant or a co-felon."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. Dangerousness of the felony matters, but under the agency theory the identity of who fired the fatal shot is dispositive; a killing by a non-felon third party is not attributable to the defendant.",
+      "B": "Wrong. Foreseeability is the test used under the proximate-cause theory, a minority approach, not the agency theory that this jurisdiction has adopted; this applies the wrong theory to these facts.",
+      "C": "Wrong. This overstates the rule; some proximate-cause jurisdictions do impose liability for a co-felon's death caused by a third party's resistance, so co-felon deaths are not categorically excluded 'under any theory.'",
+      "D": "Correct. Under the agency theory (the traditional common-law majority rule), felony murder liability attaches only when the fatal act is committed by the defendant or a co-felon acting as the defendant's agent; a killing by a resisting victim, guard, or police officer is not attributable to the felons."
+    },
+    "trap": "The trap is picking the foreseeability-based answer by importing the proximate-cause theory into an agency-theory jurisdiction; the question explicitly specifies agency theory, so the examinee must apply who-pulled-the-trigger, not foreseeability."
+  },
+  {
+    "id": "criminal-hom-felonymurder-limitation-004",
+    "subject": "Criminal Law",
+    "subtopic": "Homicide",
+    "tier": "HIGH",
+    "stem": "The defendant, intending only to frighten a store clerk into handing over cash without any real risk of violence, entered a late-night convenience store wearing a ski mask and pointed an unloaded toy gun at the clerk, loudly demanding that he empty the cash register. The clerk, a 70-year-old man with a serious heart condition unknown to the defendant, was so frightened by the demand that he suffered a fatal heart attack within seconds, collapsing behind the counter. Realizing what had happened, the defendant panicked and fled the store without taking any money or waiting to see if the clerk needed help. The jurisdiction recognizes robbery as one of the enumerated felonies for felony murder and applies the felony murder rule broadly.",
+    "call": "Is the defendant guilty of felony murder?",
+    "choices": {
+      "A": "Yes, because the clerk's death occurred during the res gestae of an attempted robbery, an inherently dangerous felony.",
+      "B": "No, because the defendant never obtained any property, so the underlying felony of robbery was never completed.",
+      "C": "Yes, because the defendant intended to frighten the clerk, which satisfies the malice requirement for murder.",
+      "D": "No, because the defendant did not know the clerk had a heart condition, so the death was not foreseeable."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Felony murder liability attaches to a death caused during the commission or attempted commission of an inherently dangerous enumerated felony, regardless of whether the felon intended or foresaw the death, as long as it occurred within the res gestae (time and place) of the felony.",
+      "B": "Wrong. Felony murder can attach during an attempt to commit an enumerated felony, not only after its completion; the death occurred while the defendant was attempting the robbery, which is sufficient.",
+      "C": "Wrong. Intent to frighten does not itself independently satisfy malice for murder; felony murder instead substitutes the intent to commit the underlying felony for malice, so this choice states the wrong doctrinal basis even though it reaches the same result.",
+      "D": "Wrong. Felony murder does not require that the specific manner or the victim's vulnerability be foreseeable; the felon takes the victim as found, and only the intent for the underlying felony is required."
+    },
+    "trap": "Test-takers may think an unloaded toy gun and no property taken defeats the underlying felony, or that an unforeseeable heart condition breaks the chain of causation, but felony murder liability attaches to attempted felonies and does not require foreseeability of the exact harm."
+  },
+  {
+    "id": "criminal-hom-depraved-heart-005",
+    "subject": "Criminal Law",
+    "subtopic": "Homicide",
+    "tier": "HIGH",
+    "stem": "The defendant, in an attempt to clear brush from his rural property, decided to start a controlled burn on a dry, windy afternoon despite a county-wide burn ban issued due to extreme fire danger that had been publicized on local news for a week. The fire quickly spread beyond the defendant's property and engulfed a neighboring house, killing the occupant who was trapped inside. The defendant testified he believed he could control the fire because he had successfully done controlled burns in the past under similar dry conditions, though never during an active burn ban.",
+    "call": "What is the most serious homicide offense for which the defendant may properly be convicted?",
+    "choices": {
+      "A": "Voluntary manslaughter, because the defendant acted without adequate reflection under the circumstances.",
+      "B": "Murder, because the defendant acted with a conscious disregard for an extreme and unjustifiable risk to human life.",
+      "C": "No homicide crime, because the defendant honestly believed he could control the fire safely.",
+      "D": "Involuntary manslaughter, because the defendant's conduct amounted to criminal negligence rather than extreme recklessness."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. Voluntary manslaughter requires an intentional killing mitigated by adequate provocation; there was no provocation here at all, and the killing was not intentional.",
+      "B": "Correct. Starting an open burn during a publicized, county-wide burn ban on a dry, windy day, disregarding a known and extreme danger to others, reflects the extreme indifference to human life that constitutes depraved-heart (second-degree) murder malice, even absent intent to kill.",
+      "C": "Wrong. The defendant's honest but unreasonable belief that he could control the fire does not negate malice; depraved-heart malice is judged by the objective extremity of the disregarded risk, not the defendant's sincere optimism.",
+      "D": "Wrong. Involuntary manslaughter's criminal-negligence standard covers a gross deviation from reasonable care that falls short of conscious disregard of a known, extreme risk; ignoring a specific, well-publicized ban due to extreme fire danger crosses into the more culpable depraved-heart territory."
+    },
+    "trap": "The trap is treating this as ordinary negligence (a controlled burn gone wrong) and picking involuntary manslaughter, but disregarding a specific, well-publicized extreme-danger warning elevates the recklessness to the conscious-disregard standard that supports depraved-heart murder."
+  },
+  {
+    "id": "criminal-hom-transferred-intent-006",
+    "subject": "Criminal Law",
+    "subtopic": "Homicide",
+    "tier": "HIGH",
+    "stem": "Angry at a rival over a longstanding business dispute, the defendant waited outside the rival's office and, when the rival stepped out onto a crowded downtown sidewalk during the lunch rush, fired a single shot directly at him from close range. The bullet missed the rival, who ducked at the last second, and instead struck and killed a pedestrian standing several feet away whom the defendant had never seen and did not know was there. The defendant was arrested at the scene and charged with the pedestrian's murder. At trial, the defendant argued he could not be guilty of murdering the pedestrian because he had no intent whatsoever to harm that person and did not even know of the pedestrian's existence.",
+    "call": "Is the defendant's argument likely to succeed?",
+    "choices": {
+      "A": "Yes, because murder requires that the defendant specifically intend to kill the actual victim who died.",
+      "B": "Yes, because the defendant's lack of knowledge of the pedestrian's presence negates the transferred-intent doctrine.",
+      "C": "No, because the defendant's intent to kill the rival transfers to the pedestrian, supplying the malice required for murder.",
+      "D": "No, because firing a gun on a crowded sidewalk is an inherently dangerous felony supporting felony murder."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. This misstates the law; intent need not be directed at the actual victim by name or identity, only at 'a person,' and transferred intent supplies the malice as to whoever is actually killed.",
+      "B": "Wrong. Transferred intent does not require the defendant to know of the actual victim's presence; it operates regardless of the defendant's awareness of who would be struck.",
+      "C": "Correct. Under the transferred-intent doctrine, when a defendant intends to kill one person but instead kills another, the intent transfers to the unintended victim, and the defendant is guilty of murder of the pedestrian just as if the intended target had been killed.",
+      "D": "Wrong. Discharging a firearm is not one of the traditional enumerated felonies for felony murder purposes, and this fact pattern does not involve an independent underlying felony; murder is properly analyzed here through transferred intent, not felony murder."
+    },
+    "trap": "A student unsure of the doctrine might think lack of knowledge of the pedestrian defeats intent, but transferred intent does not require awareness of the actual victim; the intent to kill the rival is legally transferred to whoever is actually killed."
+  },
+  {
+    "id": "criminal-hom-causation-007",
+    "subject": "Criminal Law",
+    "subtopic": "Homicide",
+    "tier": "HIGH",
+    "stem": "The defendant stabbed the victim in the abdomen during a bar fight, inflicting a serious but not immediately life-threatening wound. The victim was taken to the hospital, where a treating physician negligently failed to notice signs of internal bleeding during the initial examination. The victim's condition worsened overnight, and he died the next morning from the untreated bleeding. Medical experts testified that with ordinary, non-negligent care, the victim would have survived the stab wound. The defendant was charged with murder and argued that the physician's negligence, not the stabbing, was the actual cause of death.",
+    "call": "Is the defendant's causation argument likely to succeed?",
+    "choices": {
+      "A": "Yes, because the treating physician's negligence was the sole legal cause of the victim's death.",
+      "B": "Yes, because a death resulting from medical malpractice can never support a murder charge against the original assailant.",
+      "C": "No, because the defendant is strictly liable for any death that follows an intentional stabbing, regardless of intervening causes.",
+      "D": "No, because ordinary negligent medical treatment of the initial wound is a foreseeable intervening cause that does not break the chain of proximate causation."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. The stab wound remains the but-for and legal cause; ordinary medical negligence in treating a wound the defendant inflicted is a foreseeable, dependent intervening force that does not supersede the defendant's liability.",
+      "B": "Wrong. This overstates the rule categorically; only grossly negligent or wholly independent, unforeseeable medical treatment, not ordinary negligence, can potentially break the causal chain, and even then results vary by jurisdiction.",
+      "C": "Wrong. Liability is not automatic regardless of intervening causes; the causation analysis still requires that the intervening cause be foreseeable and dependent, which happens to be satisfied here, but not because causation analysis is bypassed entirely.",
+      "D": "Correct. Courts treat ordinary (non-grossly-negligent) medical negligence in treating an injury the defendant caused as a foreseeable intervening cause; it does not break the chain of proximate causation, so the defendant remains criminally liable for the resulting death."
+    },
+    "trap": "Test-takers may think any medical error absolves the original attacker, but only grossly negligent or highly unusual medical treatment can break the chain; ordinary negligence in treating the wound the defendant caused remains a foreseeable intervening cause."
+  },
+  {
+    "id": "criminal-op-assault-theories-001",
+    "subject": "Criminal Law",
+    "subtopic": "Other Crimes Against the Person",
+    "tier": "MED",
+    "stem": "Wanting to scare a former business partner during a heated argument, the defendant pulled out a handgun, pointed it directly at the partner's chest from a few feet away, and said, \"I ought to shoot you right now.\" Unbeknownst to the partner, the gun was not loaded, and the defendant had no ammunition anywhere nearby. The partner, who had no way of knowing the gun was empty, believed he was about to be shot and froze in terror. The defendant was charged with assault. At trial, defense counsel argued that because the gun could not actually fire, the defendant lacked the present ability to commit a battery and therefore could not be guilty of assault.",
+    "call": "Is the defendant guilty of assault?",
+    "choices": {
+      "A": "Yes, because intentionally placing another in reasonable apprehension of imminent harmful contact is itself sufficient for assault.",
+      "B": "No, because an assault requires the defendant to have the actual present ability to inflict the threatened harm.",
+      "C": "No, because the partner's fear, however genuine, was based on a mistaken belief about the gun's condition.",
+      "D": "Yes, because pointing an unloaded gun at someone always constitutes assault as a matter of law."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Under the apprehension theory of assault, recognized in the majority of jurisdictions alongside the attempted-battery theory, intentionally causing a victim to reasonably apprehend imminent harmful or offensive contact is sufficient, regardless of the defendant's actual present ability to carry out the threat.",
+      "B": "Wrong. This correctly states the attempted-battery theory of assault, which does require present ability, but most jurisdictions also recognize the independent apprehension theory, under which present ability is not required.",
+      "C": "Wrong. The victim's apprehension need only be reasonable from his perspective given what he knew; he had no way of knowing the gun was unloaded, so his fear was objectively reasonable, and the defendant's undisclosed inability does not defeat the apprehension theory.",
+      "D": "Wrong. 'Always... as a matter of law' overstates it; the outcome still depends on whether the victim was placed in reasonable apprehension, not an automatic rule for every unloaded-gun pointing."
+    },
+    "trap": "The trap is stopping at the attempted-battery theory, which does require actual present ability and would make an unloaded gun a defense; the question tests whether the examinee also knows the independent apprehension theory of assault, under which the defendant is guilty regardless."
+  },
+  {
+    "id": "criminal-op-kidnapping-002",
+    "subject": "Criminal Law",
+    "subtopic": "Other Crimes Against the Person",
+    "tier": "MED",
+    "stem": "During an armed robbery of a jewelry store, the defendant forced the store owner at gunpoint to walk from the sales floor to a back office located twenty feet away so the defendant could open the safe undetected by street-facing windows. The entire episode, including the walk to the back office, lasted less than two minutes. The defendant took the contents of the safe and fled, leaving the store owner unharmed. The defendant was charged with both robbery and kidnapping. Defense counsel moved to dismiss the kidnapping charge, arguing that the movement of the store owner was merely incidental to the robbery.",
+    "call": "Should the kidnapping charge be dismissed?",
+    "choices": {
+      "A": "Yes, because kidnapping requires that the victim be moved to an entirely different location outside the immediate vicinity of the underlying crime.",
+      "B": "Yes, because the movement was brief, confined to the store, and did not substantially increase the risk of harm beyond that inherent in the robbery itself.",
+      "C": "No, because the defendant used a deadly weapon to compel the store owner's movement.",
+      "D": "No, because any forced movement of a victim during the commission of a felony satisfies the asportation element of kidnapping."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. Kidnapping does not categorically require movement to a wholly different location; incidental movement within the same premises could still support kidnapping if it substantially increases the risk of harm, so the 'entirely different location' requirement misstates the standard.",
+      "B": "Correct. Many jurisdictions require that movement supporting a separate kidnapping conviction be more than merely incidental to another crime and must substantially increase the risk of harm to the victim beyond what the underlying crime already posed; a brief, confined movement within the same store to facilitate the robbery does not meet this standard.",
+      "C": "Wrong. Use of a deadly weapon may support an aggravated robbery or aggravated kidnapping if kidnapping is otherwise established, but it does not independently satisfy or substitute for the asportation/risk-increase analysis that determines whether kidnapping applies at all.",
+      "D": "Wrong. This overstates the rule; not every forced movement during a felony independently supports kidnapping, or robbery would always double as kidnapping, which is not the law; the movement must be more than merely incidental to the other crime."
+    },
+    "trap": "The trap is thinking any forced movement during a robbery automatically supports an added kidnapping charge; the doctrinal test is whether the movement was merely incidental to the underlying felony or substantially increased the victim's risk of harm independent of it."
+  },
+  {
+    "id": "criminal-pt-embezzlement-001",
+    "subject": "Criminal Law",
+    "subtopic": "Property & Theft Crimes",
+    "tier": "MED",
+    "stem": "The defendant worked as a bookkeeper for a small landscaping business and was authorized to deposit customer checks into the company's bank account and to reconcile the account weekly, tasks he had performed reliably for nearly three years. After several months facing personal financial difficulty stemming from medical bills, the defendant began depositing certain customer checks into a personal account he had opened under a similar business name, diverting roughly $200 per week over several months while continuing to reconcile the books to conceal the shortfall. The scheme was discovered during an annual audit conducted by an outside accountant. The defendant was charged with larceny. Defense counsel moved to dismiss, arguing that larceny was the wrong charge on these facts.",
+    "call": "Is defense counsel's argument correct?",
+    "choices": {
+      "A": "No, because the defendant's diversion of the funds constitutes a trespassory taking of property in the possession of another.",
+      "B": "Yes, because the defendant never physically removed cash, and only tangible property can be the subject of larceny.",
+      "C": "Yes, because the defendant, as bookkeeper, already had lawful possession of the funds when he formed the intent to convert them, which is embezzlement rather than larceny.",
+      "D": "No, because any employee who steals from an employer is guilty of larceny regardless of the employee's role."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. Larceny requires a trespassory taking, meaning the defendant did not already have lawful possession; here, the defendant was entrusted with authority over the funds as part of his job, so his initial receipt was lawful, not trespassory.",
+      "B": "Wrong. Checks and funds can be the subject of embezzlement or larceny under modern statutes; the reason given is not what distinguishes larceny from embezzlement here, and it is also not an accurate limitation in most jurisdictions.",
+      "C": "Correct. Embezzlement is the fraudulent conversion of property already in the defendant's lawful possession by virtue of a position of trust; because the bookkeeper had lawful authority over the checks and only later formed the intent to convert them to his own use, the correct charge is embezzlement, not larceny.",
+      "D": "Wrong. The employee's role matters a great deal; an employee with authorized custody or possession of funds who converts them commits embezzlement, while an employee with mere physical access but not entrusted possession might commit larceny, so the categorical claim is wrong."
+    },
+    "trap": "The trap is assuming any employee theft is automatically larceny; the doctrinal line turns on whether the defendant already had lawful possession (embezzlement) versus merely taking property without consent (larceny), and here the bookkeeper's authorized control over deposits makes it embezzlement."
+  },
+  {
+    "id": "criminal-pt-falsepretenses-002",
+    "subject": "Criminal Law",
+    "subtopic": "Property & Theft Crimes",
+    "tier": "MED",
+    "stem": "The defendant told a car dealership owner that he was a wealthy investor looking to buy a used car as a birthday gift for his daughter, and offered to pay the full asking price by check drawn on an account he falsely claimed contained more than enough funds to cover it. Relying on the defendant's representations and his confident, well-dressed appearance, the dealership owner signed over the title to the car and handed over the keys that same afternoon. The check later bounced for insufficient funds when the dealership attempted to deposit it. The defendant, meanwhile, had already sold the car to a third party for cash within a day of driving it off the lot. The defendant was charged with larceny by trick.",
+    "call": "Is larceny by trick the correct charge?",
+    "choices": {
+      "A": "Yes, because the defendant obtained possession of the car through a fraudulent misrepresentation.",
+      "B": "Yes, because the defendant never intended to pay for the car when he made the representations.",
+      "C": "No, because writing a check on an account with insufficient funds cannot support any theft charge, only a civil action.",
+      "D": "No, because the dealership owner intended to transfer both possession and title to the car, which makes the crime false pretenses rather than larceny by trick."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. This correctly identifies fraud but reaches the wrong crime; larceny by trick applies when the fraud induces the victim to give up only possession while retaining title, which is not what happened here since the owner transferred title.",
+      "B": "Wrong. While true that the defendant lacked intent to pay, this fact supports fraudulent inducement generally but does not resolve which theft crime applies; the possession-versus-title distinction is what determines the correct charge.",
+      "C": "Wrong. A bad check used to fraudulently induce a transfer of title is classic evidence supporting a false pretenses charge; it is not merely a civil matter when combined with a knowing misrepresentation used to obtain property.",
+      "D": "Correct. The key distinction between larceny by trick and false pretenses is whether the victim intended to transfer only possession (larceny by trick) or both possession and title (false pretenses); because the dealership owner signed over title, believing the defendant was a legitimate buyer, the crime is false pretenses."
+    },
+    "trap": "A test-taker who spots the fraud might reflexively charge larceny by trick, but the operative fact is that the dealership owner intended to transfer title, not just possession, which shifts the crime to false pretenses, a classic examiner trap testing the possession/title distinction."
+  },
+  {
+    "id": "criminal-ba-burglary-intent-001",
+    "subject": "Criminal Law",
+    "subtopic": "Burglary & Arson",
+    "tier": "MED",
+    "stem": "The defendant was a dinner guest at a neighbor's house one evening, invited in through the front door for a home-cooked meal along with several other guests. After dinner, while the other guests were on the back patio and the defendant was alone in the kitchen for a few minutes helping himself to more coffee, he noticed an expensive watch sitting on the counter and decided on the spot to steal it, slipping it into his pocket before casually rejoining the other guests outside. The neighbor did not notice the watch missing until the following morning and reported it to police. The defendant was charged with common-law burglary in addition to larceny.",
+    "call": "Is the defendant guilty of common-law burglary?",
+    "choices": {
+      "A": "No, because the defendant was invited into the home, so there was no breaking, and in any event he did not intend to steal at the moment of entry.",
+      "B": "Yes, because the defendant unlawfully took property from within the dwelling of another.",
+      "C": "No, because common-law burglary requires that the intended felony actually be completed before the defendant leaves the premises.",
+      "D": "Yes, because forming the intent to steal at any point while inside the dwelling satisfies the intent element of burglary."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Common-law burglary requires a breaking (no consent to enter), entry into the dwelling of another at nighttime, and the intent to commit a felony inside at the time of entry; because the defendant was invited in and only formed the intent to steal after he was already lawfully present, both the breaking and the contemporaneous-intent elements are missing.",
+      "B": "Wrong. Unlawfully taking property supports larceny, but burglary additionally requires a breaking and entry accompanied by the intent to commit a felony at the time of entry; an invited guest's later decision to steal does not satisfy either requirement.",
+      "C": "Wrong. Burglary is complete upon the unlawful entry with the requisite intent; the underlying felony need not actually be carried out for burglary liability to attach.",
+      "D": "Wrong. This misstates the timing requirement; the intent to commit a felony must exist at the moment of entry, not merely form at some point during the visit, which is exactly what distinguishes burglary from an ordinary theft committed by someone lawfully on the premises."
+    },
+    "trap": "The trap is thinking that stealing something while inside someone else's home is automatically burglary; the requirement that the intent to commit a felony exist at the moment of entry, not form later, is what defeats the charge here, since the defendant was lawfully invited in."
+  },
+  {
+    "id": "criminal-ba-arson-charring-002",
+    "subject": "Criminal Law",
+    "subtopic": "Burglary & Arson",
+    "tier": "MED",
+    "stem": "Furious after being fired from his job earlier that day, a former employee returned to his old workplace late at night and poured lighter fluid on a wooden doormat just outside the building's main entrance, then set it on fire, intending to damage the building as an act of revenge. The resulting fire scorched and blackened the exterior brick wall directly above the doormat and melted part of a plastic sign mounted nearby, but did not char, consume, or otherwise damage the structural wood or brick of the building itself. A passerby noticed the flames and called the fire department, and firefighters extinguished the fire within minutes of arriving. The defendant was later identified from security footage and charged with common-law arson of the building.",
+    "call": "Is the defendant guilty of common-law arson of the building?",
+    "choices": {
+      "A": "Yes, because the defendant acted with malice and intended to damage the building by setting the fire.",
+      "B": "Yes, because the fire caused visible scorching and discoloration to the building's exterior wall.",
+      "C": "No, because common-law arson requires some actual burning or charring of the structure itself, and mere scorching or smoke damage is insufficient.",
+      "D": "No, because the defendant burned a doormat rather than the building, so there was no burning of a dwelling at all."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. Malicious intent to damage the building is necessary but not sufficient; common-law arson also requires the actual-burning element to be satisfied, which these facts do not show as to the building itself.",
+      "B": "Wrong. This misstates the required degree of damage; mere scorching, blackening by smoke, or surface discoloration does not amount to the burning (some actual charring or consumption of the material) that common-law arson requires.",
+      "C": "Correct. Common-law arson requires the malicious burning of the dwelling of another, and courts have held that some actual charring or burning of the structural material is required; mere scorching, blackening, or smoke and heat damage that does not consume or char any part of the structure is insufficient.",
+      "D": "Wrong. Arson does not require that the fire start on the structure itself; if the fire the defendant set had actually burned part of the building, even having spread from the doormat, that would suffice. The flaw here is the lack of actual burning of the building, not the fire's point of origin."
+    },
+    "trap": "The trap is stopping at 'he intended to damage the building and there was visible scorching,' which sounds like enough, but common-law arson demands actual burning or charring of the structure, and mere surface scorching or smoke blackening does not meet that threshold."
+  },
+  {
+    "id": "criminal-io-attempt-impossibility-001",
+    "subject": "Criminal Law",
+    "subtopic": "Inchoate Offenses",
+    "tier": "MED",
+    "stem": "Believing that a warehouse shipment of electronics had been stolen from a delivery truck, the defendant eagerly purchased several boxes of the goods from an acquaintance at a steep discount in a parking lot, intending to resell them for profit while knowing, as he believed, that he was buying stolen merchandise. Unbeknownst to the defendant, the goods had not actually been stolen at all; the acquaintance had lawfully purchased them at a legitimate liquidation sale and merely told the defendant they were \"hot\" as a sales tactic to justify the discounted price. Police later stopped the defendant while he was reselling the items and charged him with attempted receipt of stolen property.",
+    "call": "May the defendant properly be convicted of attempted receipt of stolen property?",
+    "choices": {
+      "A": "No, because it is legally impossible to receive stolen property that was never actually stolen.",
+      "B": "No, because the defendant cannot be convicted of attempt for a completed transaction; attempt applies only to unfinished conduct.",
+      "C": "Yes, because the defendant paid a below-market price, which alone establishes guilty knowledge sufficient for the completed crime.",
+      "D": "Yes, because the defendant's mistaken belief about the goods' stolen status is merely a factual impossibility, which is not a defense to attempt."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. This is the classic legal-impossibility argument, but it fails here; legal impossibility applies only when the completed act would not be a crime under any circumstances, whereas the defendant believed the facts to be such that his conduct would have been a crime, which is factual, not legal, impossibility.",
+      "B": "Wrong. Attempt liability applies precisely to situations where the defendant completes all intended acts but the underlying crime does not occur due to a mistaken belief about the facts; a completed transaction based on a false premise is a textbook attempt scenario, not a bar to the attempt charge.",
+      "C": "Wrong. Price alone does not establish the completed crime; more importantly, since the goods were never actually stolen, the completed crime of receiving stolen property could not occur at all, so only an attempt is available, and this choice mischaracterizes what is being proven.",
+      "D": "Correct. Factual impossibility exists when the defendant's intended crime was unachievable only because of some fact unknown to him (here, the goods were not actually stolen); factual impossibility is not a defense to attempt because the defendant's culpability is measured by what he believed the facts to be."
+    },
+    "trap": "The trap is invoking 'legal impossibility,' but the doctrine only excuses conduct that would not be criminal under the facts as the defendant believed them; here the defendant believed he was buying stolen goods, which would have been a crime, so this is mere factual impossibility and attempt liability attaches."
+  },
+  {
+    "id": "criminal-io-conspiracy-withdrawal-002",
+    "subject": "Criminal Law",
+    "subtopic": "Inchoate Offenses",
+    "tier": "MED",
+    "stem": "The defendant agreed with two others to rob a jewelry store the following week. The defendant helped plan the layout and getaway route but, two days before the planned robbery, had a change of heart. He told the other two, in person, that he was \"out\" and would not be participating, and he did not show up on the day of the robbery. He did not, however, contact police or otherwise attempt to stop the robbery. The other two proceeded with the robbery as planned and were caught. The defendant was charged with conspiracy to commit robbery and, under Pinkerton liability, with the substantive robbery itself.",
+    "call": "Which of the following best describes the defendant's liability?",
+    "choices": {
+      "A": "The defendant is liable for both the conspiracy and the substantive robbery, because his withdrawal was ineffective without notifying police.",
+      "B": "The defendant is liable for the conspiracy but not the substantive robbery, because his timely communicated withdrawal defeats Pinkerton liability for crimes committed after he withdrew.",
+      "C": "The defendant is liable for neither offense, because his clear statement of withdrawal negates the original agreement entirely.",
+      "D": "The defendant is liable for the substantive robbery but not the conspiracy, because conspiracy requires ongoing participation through the completion of the target crime."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. Notifying police is not required for effective withdrawal; withdrawal requires only a clear, affirmative communication of intent to abandon the conspiracy to the other co-conspirators, made in time for them to also abandon the plan, which the defendant did here, though this defeats liability for later substantive crimes, not the conspiracy itself.",
+      "B": "Correct. Conspiracy is complete upon agreement (plus an overt act, in jurisdictions requiring one), so withdrawal is not a defense to the conspiracy charge itself; however, a timely and clearly communicated withdrawal does cut off Pinkerton liability for substantive crimes that co-conspirators commit after the withdrawal.",
+      "C": "Wrong. Withdrawal does not erase the completed crime of conspiracy, which was formed the moment the parties agreed (and, where required, an overt act occurred); it only limits liability going forward for further substantive offenses.",
+      "D": "Wrong. This reverses the correct rule; conspiracy does not require continued participation through completion, and the defendant is not liable for the robbery itself precisely because he effectively withdrew before it occurred."
+    },
+    "trap": "The trap is thinking withdrawal is all-or-nothing; a test-taker might assume clear withdrawal wipes out the conspiracy charge too, but withdrawal only cuts off liability for subsequent substantive crimes under Pinkerton, since the conspiracy charge itself already vested at the moment of agreement."
+  },
+  {
+    "id": "criminal-al-natural-probable-001",
+    "subject": "Criminal Law",
+    "subtopic": "Accomplice Liability",
+    "tier": "MED",
+    "stem": "The defendant agreed to act as the getaway driver for a friend who planned to shoplift merchandise from a clothing store. The defendant waited outside in the car, believing the plan involved only simple shoplifting. Once inside, the friend was confronted by a loss-prevention officer who tried to stop him from leaving; the friend punched the officer in the face, breaking his nose, and fled to the car. The defendant, unaware of the altercation, drove them away as planned. The defendant was later charged as an accomplice to the battery committed against the loss-prevention officer.",
+    "call": "Is the defendant guilty as an accomplice to the battery?",
+    "choices": {
+      "A": "Yes, because a battery arising from a confrontation during a shoplifting attempt is a foreseeable, natural and probable consequence of the planned crime.",
+      "B": "No, because the defendant did not know that a battery would occur and only intended to assist with the shoplifting.",
+      "C": "Yes, because an accomplice is automatically liable for every crime committed by the principal regardless of foreseeability.",
+      "D": "No, because the defendant was not present at the scene of the battery and could not have assisted in its commission."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. A violent confrontation with store personnel, including a battery, is a reasonably foreseeable consequence of shoplifting; because the defendant intentionally assisted the underlying shoplifting, he is also liable for the battery under the natural-and-probable-consequences doctrine even though he neither intended nor knew of it.",
+      "B": "Wrong. Accomplice liability is not limited to crimes the accomplice specifically knew would occur; under the natural-and-probable-consequences doctrine, an accomplice to a target crime is also liable for any other crime committed by the principal that was a reasonably foreseeable consequence, even without specific knowledge.",
+      "C": "Wrong. This overstates the rule; liability for crimes beyond the target offense is limited to those that are reasonably foreseeable, not literally every crime the principal happens to commit.",
+      "D": "Wrong. Physical presence at the scene of the secondary crime is not required for accomplice liability; assisting the target crime, here by serving as getaway driver, is sufficient to trigger liability for foreseeable resulting crimes."
+    },
+    "trap": "The trap is picking the no-liability answer on the theory that accomplice liability requires the defendant to have known about or intended the specific crime; the natural-and-probable-consequences doctrine extends liability to foreseeable collateral crimes even without specific knowledge, which a half-prepared student often forgets."
+  },
+  {
+    "id": "criminal-al-mere-presence-002",
+    "subject": "Criminal Law",
+    "subtopic": "Accomplice Liability",
+    "tier": "MED",
+    "stem": "The defendant stood next to his friend at a party and watched as the friend, without any advance warning, punched another guest during a sudden argument. The defendant had no idea the fight was going to happen, said nothing, and did not physically intervene, though he also did not attempt to stop it or call for help once it started, instead simply watching for the roughly ten seconds the altercation lasted. The friend was arrested and charged with battery. The prosecution also charged the defendant as an accomplice to the battery, citing his presence and failure to intervene.",
+    "call": "Is the defendant guilty as an accomplice to the battery?",
+    "choices": {
+      "A": "Yes, because his presence at the scene coupled with his failure to intervene shows he approved of the friend's conduct.",
+      "B": "No, because accomplice liability can never be based on an omission under any circumstances.",
+      "C": "No, because mere presence at the scene of a crime, without more, does not constitute the assistance or encouragement required for accomplice liability.",
+      "D": "Yes, because he had a legal duty to intervene and stop the battery once it began."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. Presence plus passive failure to act does not, by itself, establish the affirmative assistance or encouragement that accomplice liability requires; approval alone, without some act of aiding or encouraging, is insufficient.",
+      "B": "Wrong. This overstates the rule; an omission can support accomplice liability when the defendant has a legal duty to act, so the categorical 'never under any circumstances' is incorrect.",
+      "C": "Correct. Accomplice liability requires that the defendant actually aid, encourage, or facilitate the crime with the intent to do so; mere presence at the scene, even coupled with knowledge that a crime is occurring and a failure to object, does not satisfy this requirement absent some pre-existing duty to act or other affirmative conduct.",
+      "D": "Wrong. The defendant, as a mere bystander at a party, had no independent legal duty to intervene in a sudden fight between other people; such a duty typically arises only from a special relationship or a statute, neither of which is present here."
+    },
+    "trap": "The trap is inferring encouragement from mere silent presence and inaction; the black-letter rule is that presence and even tacit approval, without an affirmative act of assistance or encouragement (or a pre-existing duty to act), is not enough for accomplice liability."
+  },
+  {
+    "id": "criminal-mr-mistake-specific-001",
+    "subject": "Criminal Law",
+    "subtopic": "Mens Rea & Mistake",
+    "tier": "MED",
+    "stem": "The defendant, leaving a crowded restaurant during a sudden downpour, took an umbrella from a communal coat rack near the door that closely resembled his own, genuinely but unreasonably believing it was his because he grabbed it quickly without looking closely at the identifying tag tied to the handle. The umbrella actually belonged to another patron who had left it there earlier and was worth considerably more than the defendant's own inexpensive one. When a restaurant employee caught up to him in the parking lot and police were called, the defendant immediately returned the umbrella and explained the mix-up. The defendant was charged with larceny, a specific-intent crime requiring intent to permanently deprive the owner of property.",
+    "call": "Does the defendant's mistake provide a valid defense to larceny?",
+    "choices": {
+      "A": "No, because the defendant's mistake, even if genuine, was objectively unreasonable given his failure to check the tag.",
+      "B": "No, because mistake of fact is never a defense to a crime involving the taking of property.",
+      "C": "Yes, but only because the defendant promptly returned the umbrella once confronted by police.",
+      "D": "Yes, because an honest mistake of fact, even an unreasonable one, negates the specific intent required for larceny."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. This applies the reasonableness requirement used for general-intent crimes, but larceny is a specific-intent crime, and for specific-intent crimes, even an honest but unreasonable mistake negates the required intent.",
+      "B": "Wrong. This is a categorical misstatement; mistake of fact is a well-recognized defense, particularly for specific-intent crimes, where even unreasonable mistakes can negate the required mental state.",
+      "C": "Wrong. The return of the property after being confronted is not what establishes the defense; the defense turns on the defendant's mental state at the time of the taking, not his later conduct, though the return is consistent with his claimed honest belief.",
+      "D": "Correct. Because larceny is a specific-intent crime, any honest mistake of fact, reasonable or not, that negates the required intent to permanently deprive another of property is a valid defense; the defendant genuinely believed the umbrella was his own, so he lacked the intent to steal another's property."
+    },
+    "trap": "The trap is applying the reasonable-mistake standard that governs general-intent crimes; because larceny is a specific-intent crime, even an unreasonable honest mistake negates the required intent to permanently deprive, defeating the charge."
+  },
+  {
+    "id": "criminal-mr-mistake-general-002",
+    "subject": "Criminal Law",
+    "subtopic": "Mens Rea & Mistake",
+    "tier": "MED",
+    "stem": "At a crowded gym, the defendant picked up a water bottle from a bench, genuinely but carelessly believing it was his own, and drank from it without looking closely, even though his own bottle had a distinctive bright orange lid and the one he grabbed had no lid markings at all and was a different shape. The bottle belonged to another gym member. The defendant was charged with a general-intent property offense for the unauthorized use of the bottle's contents in a jurisdiction that criminalizes such conduct. The defendant argued his mistaken belief that the bottle was his own should be a complete defense.",
+    "call": "Is the defendant's mistake of fact a valid defense?",
+    "choices": {
+      "A": "Yes, because any honest mistake of fact is a complete defense to a general-intent crime.",
+      "B": "No, because the defendant's belief that the bottle was his own was not objectively reasonable given the obvious physical differences.",
+      "C": "Yes, because the defendant did not intend to take property belonging to someone else.",
+      "D": "No, because mistake of fact defenses apply only to specific-intent crimes and never to general-intent crimes."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. For general-intent crimes, a mistake of fact defense must be both honest and reasonable; an honest but unreasonable mistake, unlike with specific-intent crimes, is not sufficient to negate liability.",
+      "B": "Correct. Because this is a general-intent offense, the mistake-of-fact defense requires that the defendant's belief be both genuine and objectively reasonable; given the obviously different lid color and bottle shape, a reasonable person would not have believed the bottle was his own, so the mistake defense fails.",
+      "C": "Wrong. Lack of subjective intent to take another's property is relevant to specific-intent crimes, but this is a general-intent offense, for which the reasonableness of the mistaken belief, not just its sincerity, governs.",
+      "D": "Wrong. This overstates the rule; mistake of fact can be a defense to general-intent crimes too, but only if the mistake was reasonable, unlike the more lenient standard for specific-intent crimes."
+    },
+    "trap": "The trap is treating this like a specific-intent scenario, where any honest mistake suffices; for general-intent crimes, the mistake must also be objectively reasonable, and the obvious physical differences here make the belief unreasonable, defeating the defense."
+  },
+  {
+    "id": "criminal-def-selfdefense-aggressor-001",
+    "subject": "Criminal Law",
+    "subtopic": "Defenses",
+    "tier": "MED",
+    "stem": "During a heated argument outside a bar over a parking spot, the defendant shoved another man in the chest with both hands, causing him to stumble backward into a row of trash cans but leaving him otherwise uninjured. The other man, now enraged, pulled a folding knife from his pocket and lunged at the defendant, clearly intending to stab him. The defendant, who had not raised his hands again after the initial shove and had already begun backing away with his palms open, drew a handgun he was licensed to carry and shot the man once in the chest, killing him. The defendant was charged with murder and claimed self-defense. The prosecution argued that because the defendant was the initial aggressor, he forfeited any right to claim self-defense.",
+    "call": "Is the defendant entitled to claim self-defense?",
+    "choices": {
+      "A": "Yes, because the victim's use of deadly force in response to a non-deadly shove was disproportionate, entitling the defendant to respond with deadly force in self-defense.",
+      "B": "No, because an initial aggressor can never regain the right to use force in self-defense during the same encounter.",
+      "C": "Yes, because the defendant had a duty to retreat and successfully did so before the victim attacked him.",
+      "D": "No, because the defendant used a firearm, and deadly force is never justified in response to an attack with a knife."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. When a non-deadly aggressor's victim responds with deadly force, the law recognizes that the response is disproportionate to the original non-deadly provocation, and the initial aggressor regains the right to use deadly force in self-defense against that disproportionate escalation.",
+      "B": "Wrong. This overstates the rule; an initial non-deadly aggressor who is met with a disproportionate deadly response by the other party regains the right to defend himself with deadly force, since he did not provoke a deadly confrontation.",
+      "C": "Wrong. While some jurisdictions impose a duty to retreat before using deadly force, the facts do not establish that the defendant had a safe avenue of retreat available at the moment of the knife attack, and this choice's premise that retreat was completed is not supported by the facts.",
+      "D": "Wrong. A knife and a firearm are both capable of inflicting deadly force, so responding to a deadly-force knife attack with a firearm is not automatically disproportionate; the type of weapon used by the defendant is not what defeats or establishes the defense."
+    },
+    "trap": "The trap is assuming initial aggressor status permanently forfeits self-defense rights; the doctrine allows a non-deadly aggressor to regain the right to use deadly force when the other party escalates disproportionately to a deadly response."
+  },
+  {
+    "id": "criminal-def-duress-murder-002",
+    "subject": "Criminal Law",
+    "subtopic": "Defenses",
+    "tier": "MED",
+    "stem": "Two armed men broke into the defendant's home late at night and threatened to kill his wife and young children, who were asleep upstairs, unless he immediately drove them to a nearby bank and acted as getaway driver for a robbery. During the robbery, one of the men shot and killed a security guard who attempted to intervene. The defendant, who had a gun pointed at his head throughout the encounter at his house and was told his family would be killed if he refused or contacted police, complied out of genuine and immediate fear for his family's lives. He was later charged as an accomplice to the guard's murder. At trial, the defendant argued that he acted under duress and therefore should be acquitted of the murder charge.",
+    "call": "Is the defendant's duress defense available for the murder charge?",
+    "choices": {
+      "A": "Yes, because a reasonable person in the defendant's position would have acted the same way under the threat to his family.",
+      "B": "No, because duress requires a threat of harm to the defendant personally, not to family members.",
+      "C": "No, because the traditional rule does not permit duress as a defense to murder, even when the defendant merely assisted rather than personally killed.",
+      "D": "Yes, because the threat was immediate, specific, and directed at innocent third parties rather than the defendant himself."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. The reasonable-person standard is part of the duress analysis generally, but it does not overcome the separate, categorical common-law rule that duress is unavailable as a defense to murder, regardless of how reasonable the defendant's fear was.",
+      "B": "Wrong. Most jurisdictions extend duress to threats against immediate family members, not just the defendant personally, so this choice misstates the scope requirement; the actual bar here is the murder-specific exclusion, not the target of the threat.",
+      "C": "Correct. Under the traditional common-law and majority rule, duress is not a defense to murder, even for a defendant who did not personally kill but merely participated as an accomplice under threat; the defendant may raise duress to explain his conduct, but it does not provide a full defense to the killing.",
+      "D": "Wrong. The immediacy and directness of the threat go to whether the elements of duress are otherwise satisfied, but they do not change the categorical bar against using duress as a defense to a murder charge."
+    },
+    "trap": "The trap is thinking a sufficiently severe and immediate threat can excuse any crime, including murder; the black-letter rule specifically carves out murder as a crime for which duress provides no defense, regardless of how compelling the coercion was, even for accomplice-level participation."
+  }
+]

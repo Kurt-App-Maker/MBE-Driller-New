@@ -1,0 +1,420 @@
+[
+  {
+    "id": "civpro-smj-domicile-001",
+    "subject": "Civil Procedure",
+    "subtopic": "Subject-Matter Jurisdiction",
+    "tier": "HIGH",
+    "stem": "A cyclist, a citizen of State A, was struck by a delivery van and sued the van's driver and the delivery company in federal district court, seeking $90,000 in damages. The delivery company was incorporated in State B, and its senior officers directed company-wide policy from a headquarters in State C. The driver had been born and raised in State A but, fourteen months before the collision, relocated to State D for an open-ended job assignment. She signed an eighteen-month apartment lease, obtained a State D driver's license, and registered to vote there, but told her sister she was \"still deciding\" whether to make State D her permanent home or eventually move back to State A. At the time suit was filed, the driver had not decided between the two states.",
+    "call": "Does the federal court have subject-matter jurisdiction over the cyclist's claim against the driver?",
+    "choices": {
+      "A": "No, because the driver's domicile remains State A until she forms a fixed intent to remain in State D indefinitely.",
+      "B": "No, because a corporate defendant and an individual defendant may never be sued together in a diversity action.",
+      "C": "Yes, because the driver's apartment lease, license, and voter registration in State D establish her citizenship there.",
+      "D": "Yes, because domicile is determined solely by a person's physical presence on the date the collision occurred."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Domicile persists until affirmatively changed. Because the driver had not settled on remaining in State D indefinitely, her domicile is still State A, making her a citizen of the same state as the plaintiff and destroying complete diversity as to that defendant.",
+      "B": "Wrong. There is no such rule; multiple defendants of different citizenship can be joined in a diversity suit provided complete diversity exists among all parties. This is a fabricated categorical rule.",
+      "C": "Wrong. These are indicia of intent but not conclusive; the driver expressly said she was undecided, so she has not formed the fixed intent to remain that domicile requires. Objective ties alone don't override an unresolved intent.",
+      "D": "Wrong. This misstates the rule. Domicile requires both presence and intent to remain indefinitely, not presence alone — an overstated, fake categorical rule."
+    },
+    "trap": "Tests whether the student knows domicile equals presence plus intent to remain indefinitely, and that an undecided intent means the old domicile persists. A half-prepared examinee picks C, treating objective indicia like a lease and voter registration as dispositive rather than merely evidence of intent."
+  },
+  {
+    "id": "civpro-smj-grable-002",
+    "subject": "Civil Procedure",
+    "subtopic": "Subject-Matter Jurisdiction",
+    "tier": "HIGH",
+    "stem": "A landowner sued a title insurance company in state court for breach of a title-insurance contract, alleging the company wrongfully denied a claim after title was clouded when the federal government failed to properly record a release of a federal tax lien. The complaint pleaded only state-law breach of contract, but alleged that the landowner's title was valid because the lien had been released, and that resolving the dispute required interpreting a federal statute governing tax lien releases. The title company removed the case to federal court, arguing that the case would necessarily require interpreting the federal statute. The parties were not diverse. The landowner moved to remand.",
+    "call": "Should the federal court grant the motion to remand?",
+    "choices": {
+      "A": "No, because any reference to a federal statute in a complaint automatically confers federal-question jurisdiction.",
+      "B": "Yes, because the federal issue is not so substantial as to justify federal jurisdiction, given how common such state contract claims raising federal record-keeping questions are.",
+      "C": "Yes, because federal-question jurisdiction can never rest on an issue embedded within a state-law cause of action.",
+      "D": "No, because the complaint's own allegations show that federal law creates the plaintiff's cause of action."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. Merely referencing a federal statute doesn't automatically confer jurisdiction; the well-pleaded complaint rule and the narrow embedded-issue exception require far more, including systemic substantiality.",
+      "B": "Correct. The narrow exception allowing jurisdiction over a state-law claim with an embedded federal issue requires the issue be necessarily raised, actually disputed, substantial to the federal system as a whole, and resolvable without disturbing the state-federal balance. Common title-lien disputes fail the substantiality and balance prongs because exercising jurisdiction would flood federal courts with ordinary contract disputes.",
+      "C": "Wrong. This overstates the rule — the embedded-federal-issue doctrine does allow jurisdiction in the rare case meeting all the required factors; it is not a categorical bar.",
+      "D": "Wrong. The cause of action pleaded is state-law breach of contract, not one created by federal law, so the well-pleaded complaint rule for federal-created claims doesn't apply here."
+    },
+    "trap": "Most students spot the embedded federal issue and assume Grable jurisdiction applies almost automatically once a federal statute is at issue, choosing A. The correct analysis requires assessing systemic substantiality, and common title-lien disputes fail that test just as they did in the Supreme Court's Empire HealthChoice and Gunn v. Minton line of cases."
+  },
+  {
+    "id": "civpro-pj-streamcommerce-003",
+    "subject": "Civil Procedure",
+    "subtopic": "Personal Jurisdiction",
+    "tier": "HIGH",
+    "stem": "A component manufacturer based in State A sold valves in bulk to a distributor in State B under a standard sales contract letting the distributor resell the valves anywhere in the country. The manufacturer did not advertise in State C, had no employees, offices, or bank accounts there, and had never sold directly to any State C customer. The distributor independently decided to fill an order from a State C plumbing supply store, and one of the valves later failed and injured a plumber in State C. The injured plumber sued the manufacturer in a State C federal district court, alleging that the manufacturer knew, in a general sense, that its valves entered a nationwide stream of commerce and might end up anywhere, including State C.",
+    "call": "Does the State C federal court have personal jurisdiction over the manufacturer?",
+    "choices": {
+      "A": "Yes, because the manufacturer's valves entered the stream of commerce and foreseeably reached State C.",
+      "B": "Yes, because the manufacturer's nationwide sales contract with the distributor constitutes continuous and systematic contacts with every state.",
+      "C": "No, because the manufacturer took no action purposefully directed at State C beyond placing goods into a nationwide stream of commerce.",
+      "D": "No, because specific jurisdiction requires the defendant to be physically present in the forum state at the time of service."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. This states the rejected mere-foreseeability theory; placing goods into the stream of commerce with awareness they might reach the forum, without more, does not establish purposeful availment.",
+      "B": "Wrong. This misapplies the continuous-and-systematic-contacts test for general jurisdiction to a single-state injury dispute, and overstates a distributor relationship into contacts with every state.",
+      "C": "Correct. Purposeful availment requires the defendant itself to target the forum. Selling to a distributor who independently chose to resell into State C, without additional forum-directed conduct such as advertising or a service network there, does not show the manufacturer purposefully availed itself of State C.",
+      "D": "Wrong. Physical presence at the time of service is the basis for tag jurisdiction over individuals, not the general standard for specific jurisdiction, and is irrelevant to this fact pattern."
+    },
+    "trap": "Students often reflexively apply a 'stream of commerce equals jurisdiction' shortcut without recognizing the doctrinal split toward requiring purposeful direction at the specific forum rather than mere foreseeability that goods could end up there."
+  },
+  {
+    "id": "civpro-pj-waiver-004",
+    "subject": "Civil Procedure",
+    "subtopic": "Personal Jurisdiction",
+    "tier": "HIGH",
+    "stem": "A buyer sued a seller in federal district court in State A for breach of contract, alleging that the seller shipped nonconforming goods under a supply agreement. Believing it had strong personal-jurisdiction and venue defenses because its only contact with State A was a single isolated shipment, the seller nonetheless filed a pre-answer motion arguing only that the complaint failed to state a claim upon which relief could be granted. The court considered the motion on the merits and denied it. The seller then filed its answer, which for the first time asserted that the court lacked personal jurisdiction over it and that venue in State A was improper. The buyer promptly moved to strike those two defenses from the answer as untimely.",
+    "call": "How should the court rule on the buyer's motion to strike?",
+    "choices": {
+      "A": "Grant the motion, because personal jurisdiction and venue defenses may only be raised in a pre-answer motion, never in an answer.",
+      "B": "Deny the motion, because a defendant may raise personal jurisdiction and venue at any time before trial.",
+      "C": "Deny the motion, because the seller's answer was filed within the time allowed for a responsive pleading.",
+      "D": "Grant the motion, because the seller waived both defenses by omitting them from its earlier pre-answer motion."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. This overstates the rule; these defenses can be raised in an answer if no earlier motion was filed at all. The real problem is that the seller already made a motion and left the defenses out of it.",
+      "B": "Wrong. This misapplies the rule for subject-matter jurisdiction, which truly can be raised at any time, to personal jurisdiction and venue, which are waivable defenses.",
+      "C": "Wrong. Timeliness of the answer under the responsive-pleading clock is irrelevant to whether the waiver-prone defenses survived the earlier omitted motion.",
+      "D": "Correct. Personal jurisdiction, venue, insufficient process, and insufficient service of process are waived if omitted from a party's first pre-answer motion. Because the seller made such a motion and left out personal jurisdiction and venue, both are waived and cannot be revived later in the answer."
+    },
+    "trap": "Tests the consolidation-and-waiver trap: making any pre-answer motion requires including personal jurisdiction and venue defenses or losing them, even though those same defenses could still be raised in an answer if no motion had been filed first. Examinees often treat personal jurisdiction as never waivable, confusing it with subject-matter jurisdiction."
+  },
+  {
+    "id": "civpro-pleadings-relationback-005",
+    "subject": "Civil Procedure",
+    "subtopic": "Pleadings & Amendments",
+    "tier": "HIGH",
+    "stem": "A shopper injured in a store fall sued \"ABC Retail Corp.\" within the limitations period, believing it operated the store. In fact, the store was operated by a related entity, \"ABC Retail of State B, Inc.,\" which shared officers, a logo, and a mailing address with ABC Retail Corp. and used the same registered agent for service. Eleven days after the limitations period expired, the shopper discovered the mistake and moved to amend the complaint to substitute ABC Retail of State B, Inc. as defendant. The registered agent had accepted service of the original complaint on behalf of both entities and forwarded it to counsel representing both. The proposed new defendant did not dispute that it knew of the suit and the mistake within days of the original filing.",
+    "call": "Is the amended complaint, naming the new defendant, barred by the statute of limitations?",
+    "choices": {
+      "A": "No, because the new defendant received notice of the action and knew or should have known it was the intended defendant within the time allowed for service of the original complaint.",
+      "B": "No, because the shopper's mistake was reasonable given the entities' shared branding.",
+      "C": "Yes, because relation back for a new party requires that the new defendant be served within the original limitations period itself.",
+      "D": "Yes, because an amendment adding a new defendant can never relate back once the limitations period has expired."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Relation back for a change of party requires that the claim arise from the same conduct, that the new party received notice of the action within the period allowed for service of the original complaint such that it won't be prejudiced, and that the new party knew or should have known the action would have named it but for a mistake. The shared agent and counsel supply imputed notice and knowledge here, all within the service window.",
+      "B": "Wrong. Reasonableness of the plaintiff's mistake about identity is not, by itself, the operative test; the doctrine focuses on the new defendant's notice and knowledge, not on excusing the plaintiff's diligence.",
+      "C": "Wrong. This misstates the timing requirement; the relevant window is the period allowed for service of the original complaint, which is broader than the original limitations period itself.",
+      "D": "Wrong. This is a categorical misstatement; relation back for a new party is expressly permitted when the amendment arises from the same conduct and the added party had adequate notice and knowledge of the mistake."
+    },
+    "trap": "Tests whether the student conflates the correct 'notice within the service window' timing rule with a stricter, incorrect requirement that notice or service occur within the original limitations period. The actual rule is more generous than most examinees assume."
+  },
+  {
+    "id": "civpro-pleadings-plausibility-006",
+    "subject": "Civil Procedure",
+    "subtopic": "Pleadings & Amendments",
+    "tier": "HIGH",
+    "stem": "A franchisee sued a franchisor for common-law fraud, alleging that the franchisor's regional manager told her, during a single recorded phone call on a specific date, that a franchise location \"will generate at least $40,000 in monthly revenue based on the last two years of sales data for that address,\" when the franchisor's own internal records, attached to the complaint, showed the location's monthly revenue had never exceeded $22,000. The complaint alleged the manager knew the internal figures at the time of the call and made the statement to induce the franchisee to sign. The franchisor moved to dismiss, arguing the complaint failed to plead fraud with sufficient particularity and failed to state a plausible claim.",
+    "call": "Should the court grant the motion to dismiss?",
+    "choices": {
+      "A": "Grant the motion, because the franchisee did not attach a sworn affidavit corroborating the phone call.",
+      "B": "Deny the motion, because the complaint identifies the specific statement, speaker, date, and factual basis showing knowing falsity, satisfying the particularity requirement for fraud.",
+      "C": "Grant the motion, because fraud claims must be pleaded with the same short and plain statement standard as any other claim.",
+      "D": "Deny the motion, because a complaint need only avoid legal conclusions to survive a motion to dismiss, regardless of factual specificity."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. This invents a requirement that does not exist at the pleading stage; a complaint's well-pleaded factual allegations are taken as true without evidentiary corroboration such as an affidavit.",
+      "B": "Correct. Fraud claims must be pleaded with particularity as to the circumstances constituting the fraud — the who, what, when, and how. The complaint supplies each of those specifics plus internal records supporting knowing falsity, satisfying both the heightened particularity standard and the general plausibility standard.",
+      "C": "Wrong. This misstates the heightened pleading standard that applies specifically to fraud and mistake claims, which requires more than the ordinary short-and-plain-statement standard.",
+      "D": "Wrong. This overstates the plausibility standard; avoiding legal conclusions is necessary but not sufficient — the remaining factual allegations must also be specific enough to plausibly suggest entitlement to relief, and for fraud, specific enough to satisfy particularity."
+    },
+    "trap": "Tests whether the examinee remembers that fraud claims sit under a heightened particularity standard layered on top of ordinary plausibility, and can recognize when a complaint's specificity actually satisfies that heightened standard rather than reflexively assuming any fraud claim needs more."
+  },
+  {
+    "id": "civpro-joinder-rule19-007",
+    "subject": "Civil Procedure",
+    "subtopic": "Joinder & Parties",
+    "tier": "HIGH",
+    "stem": "Three siblings co-owned an undeveloped parcel of land as tenants in common. One sibling, a citizen of State A, sued a neighboring landowner, a citizen of State B, in federal district court based on diversity, seeking a declaration that a boundary line ran along a ridge favorable to the co-owned parcel, plus damages for encroachment. The other two siblings, both citizens of State B, were not joined, though any ruling on the boundary would bind the entire parcel and directly affect their ownership interests. The neighboring landowner moved to dismiss for failure to join the two siblings, noting that joining them would destroy complete diversity.",
+    "call": "What is the court's best course of action?",
+    "choices": {
+      "A": "Grant the motion outright, because the two siblings are required parties whose joinder is not feasible.",
+      "B": "Deny the motion, because although the siblings are required parties, feasibility of joinder is irrelevant once diversity would be destroyed.",
+      "C": "Determine that the siblings are required parties and, because joining them is not feasible, then weigh the equity factors to decide whether to proceed without them or dismiss.",
+      "D": "Deny the motion, because co-tenants are always permissive, not required, parties to a boundary dispute."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. This has the right premise but the wrong conclusion; finding a party required and joinder infeasible does not automatically mean dismissal — the court must still weigh equitable factors before choosing to proceed or dismiss.",
+      "B": "Wrong. This skips the required-party analysis and misstates the process; feasibility, here defeated by the loss of complete diversity, is highly relevant, but the court cannot stop the analysis there without running the equitable factors.",
+      "C": "Correct. The analysis is two steps: first determine whether the absent parties are required, and if joinder is infeasible — as here, since joining the siblings would destroy complete diversity — the court must weigh equitable factors, including prejudice, ability to shape relief, judgment adequacy, and an alternative remedy, before deciding whether to proceed without them or dismiss.",
+      "D": "Wrong. This is an overstated categorical rule; co-tenants whose interests would be directly and practically impaired by a boundary ruling are classic required parties, not merely permissive ones."
+    },
+    "trap": "Tests the two-step required-party framework. The classic trap collapses 'required plus infeasible' straight into automatic dismissal instead of running the equitable balancing test that could still allow the case to proceed without the absent parties."
+  },
+  {
+    "id": "civpro-joinder-impleader-008",
+    "subject": "Civil Procedure",
+    "subtopic": "Joinder & Parties",
+    "tier": "HIGH",
+    "stem": "A pedestrian sued a general contractor in federal district court for injuries suffered when scaffolding collapsed at a construction site. The general contractor filed its answer denying liability. On that same day, believing that a subcontractor it had hired to erect the scaffolding was actually responsible for any defect, the general contractor filed and served a third-party complaint against the subcontractor without seeking leave of court, alleging that the subcontractor was liable to the general contractor for all or part of the pedestrian's claim against it. The subcontractor moved to dismiss the third-party complaint, arguing that the general contractor was required to obtain the court's permission before impleading a third party.",
+    "call": "Should the court grant the subcontractor's motion to dismiss?",
+    "choices": {
+      "A": "Deny the motion, because any dispute between a general contractor and its subcontractor arising from the same project may be joined regardless of timing.",
+      "B": "Grant the motion, because a defending party may never bring in a third party without first obtaining leave of court.",
+      "C": "Grant the motion, because the subcontractor's liability, if any, runs directly to the injured pedestrian rather than to the general contractor.",
+      "D": "Deny the motion, because the general contractor may implead a nonparty who may be liable to it for all or part of the pedestrian's claim, and no leave of court was required within the applicable window."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. This is overstated; impleader isn't simply about disputes connected to the same project at large — it requires the specific derivative-liability theory that the third party may be liable to the defending party for the plaintiff's claim.",
+      "B": "Wrong. Leave of court is required only if the third-party complaint is filed after the early window measured from serving the answer; a defending party may implead as of right within that window, as happened here.",
+      "C": "Wrong. This misstates impleader's theory; impleader is proper precisely because the claim asserts the third party's liability to the defending party on a derivative theory, not because the third party owes the original plaintiff directly.",
+      "D": "Correct. A defending party may implead a nonparty who may be liable to it for all or part of the plaintiff's claim, and may do so without leave of court within the early window measured from serving its answer. Filing the third-party complaint the same day as the answer falls well within that window."
+    },
+    "trap": "Tests the impleader-as-of-right timing rule and its derivative-liability theory. Examinees often assume leave of court is always required, or confuse impleader with a claim that the third party is directly liable to the original plaintiff."
+  },
+  {
+    "id": "civpro-discovery-workproduct-009",
+    "subject": "Civil Procedure",
+    "subtopic": "Discovery",
+    "tier": "HIGH",
+    "stem": "After a warehouse fire, the warehouse owner's in-house counsel directed the safety manager to interview four employees and prepare a memo summarizing what each saw, in anticipation of litigation the owner expected once an insurer's investigator began asking questions. The memo included the safety manager's own theory about which faulty wiring caused the fire and his recommended litigation strategy for depositions. Two of the four interviewed employees left the company and became difficult to locate before the injured party's attorney could interview them independently. In the resulting lawsuit, the injured party moved to compel production of the memo, arguing substantial need and inability to obtain the equivalent information without undue hardship because the two employees could not be found.",
+    "call": "Should the court grant the motion to compel production of the memo?",
+    "choices": {
+      "A": "Grant in part, because the factual witness statements may be discoverable on a showing of substantial need and undue hardship, but the safety manager's litigation strategy and causation theory remain protected as opinion work product.",
+      "B": "Grant in full, because any showing of substantial need and undue hardship overcomes work-product protection entirely, regardless of the memo's content.",
+      "C": "Deny in full, because the memo was prepared by a company employee rather than by an attorney.",
+      "D": "Deny in full, because work-product protection can never be overcome once litigation is reasonably anticipated."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Work product has two tiers: ordinary fact work product, discoverable on a showing of substantial need and inability to obtain the substantial equivalent without undue hardship, and opinion work product — mental impressions, conclusions, and legal theories — which is essentially always protected. The unavailable witnesses' statements can meet the substantial-need showing, but the manager's strategy and causation theory remain shielded.",
+      "B": "Wrong. This is overstated; substantial need and undue hardship overcome protection only for ordinary fact work product, not for the opinion work product embedded in the same document.",
+      "C": "Wrong. This misstates who can create work product; the protection extends to material prepared by or for a party or its representative, including a non-attorney employee acting at counsel's direction, not only material an attorney personally authors.",
+      "D": "Wrong. This is an overstated absolutist rule; while opinion work product is nearly absolute, ordinary fact work product is expressly overcome by the substantial-need and undue-hardship showing."
+    },
+    "trap": "Buries a mixed document containing both facts and opinion, expecting the student to split it into its two tiers rather than treating the whole memo as uniformly protected or uniformly discoverable. The classic distractor is an all-or-nothing ruling."
+  },
+  {
+    "id": "civpro-discovery-esi-010",
+    "subject": "Civil Procedure",
+    "subtopic": "Discovery",
+    "tier": "HIGH",
+    "stem": "A company received a demand letter threatening suit over a defective product two months before the plaintiff actually filed her complaint. The company's routine document-retention policy automatically deleted internal emails after 60 days unless an employee manually flagged them for preservation. No litigation hold was issued after the demand letter arrived, and by the time suit was filed, several months of emails from the engineer who designed the product had been auto-deleted under the routine policy. The plaintiff moved for sanctions, and the evidence showed the company's IT department had simply continued the routine deletion schedule without any showing that anyone intended to keep evidence away from the plaintiff.",
+    "call": "What is the court's best ruling on the sanctions motion?",
+    "choices": {
+      "A": "Impose case-dispositive sanctions such as default judgment, because any loss of relevant electronically stored information after a demand letter warrants the most severe available sanction.",
+      "B": "Impose only curative measures, such as permitting additional discovery or allowing the parties to present evidence of the loss to the jury, because the loss shows prejudice but no intent to deprive the plaintiff of the information's use.",
+      "C": "Deny sanctions entirely, because a routine, good-faith document-retention policy is an absolute defense to spoliation once litigation has commenced.",
+      "D": "Deny sanctions entirely, because the duty to preserve does not attach until the complaint is actually filed."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. This misapplies the sanctions tiers; the most severe sanctions, such as an adverse inference instruction, dismissal, or default, are reserved for a finding of intent to deprive another party of the information's use, which the facts here don't show.",
+      "B": "Correct. The duty to preserve attached upon reasonably anticipating litigation, here the demand letter, and continuing a routine auto-deletion policy without a litigation hold caused prejudicial loss. Absent evidence of intent to deprive, the available remedy is limited to curative measures no greater than necessary to cure the prejudice.",
+      "C": "Wrong. This is overstated; a routine retention policy is not an absolute defense once the duty to preserve has attached — the party must suspend routine deletion through a litigation hold once litigation is reasonably anticipated.",
+      "D": "Wrong. This misstates the trigger; the preservation duty attaches upon reasonable anticipation of litigation, such as a credible demand letter, not upon the formal filing of the complaint."
+    },
+    "trap": "Bundles two failure points: assuming the preservation duty starts only at filing, and conflating mere prejudice with intent to deprive, which unlocks a harsher sanctions tier. The correct answer requires keeping those two sanction tiers distinct."
+  },
+  {
+    "id": "civpro-sj-standard-011",
+    "subject": "Civil Procedure",
+    "subtopic": "Pretrial Motions & Summary Judgment",
+    "tier": "HIGH",
+    "stem": "A delivery driver sued a homeowner for injuries suffered when he slipped and fell on the homeowner's icy front walkway while delivering a package early one winter morning. In discovery, the homeowner testified in her deposition that she had salted the walkway that morning before leaving for work and had no reason to think any ice remained by the time of the delivery. The driver, in his own deposition, testified that when he fell, the ice covering the walkway was thick, discolored with dirt, and clearly had not been salted or treated at all that day. Both parties submitted only their own deposition testimony to the court; there was no security-camera footage, weather report, or other independent evidence in the record. The homeowner moved for summary judgment, arguing that her testimony about salting the walkway conclusively established that she exercised reasonable care.",
+    "call": "Should the court grant the homeowner's motion for summary judgment?",
+    "choices": {
+      "A": "Grant the motion, because the homeowner's testimony that she salted the walkway is undisputed direct evidence of reasonable care.",
+      "B": "Grant the motion, because the driver failed to produce an expert witness on the standard of care for walkway maintenance.",
+      "C": "Deny the motion, because the conflicting deposition testimony creates a genuine dispute of material fact that a jury must resolve.",
+      "D": "Deny the motion, because summary judgment is never appropriate in a negligence action."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. This mischaracterizes the record as undisputed; the driver's testimony about the ice's condition directly conflicts with the homeowner's account of salting, which is exactly the kind of factual conflict a court cannot resolve on summary judgment by crediting one side's testimony over the other.",
+      "B": "Wrong. This invents a requirement; expert testimony is not categorically required to create a triable issue on ordinary premises-maintenance negligence, and the driver's own observational testimony about the ice's condition is sufficient lay evidence to raise a factual dispute.",
+      "C": "Correct. Summary judgment is proper only when there is no genuine dispute of material fact. The two conflicting first-hand accounts about the walkway's condition present exactly such a dispute, requiring a factfinder to weigh credibility rather than resolution as a matter of law.",
+      "D": "Wrong. This is an overstated absolutist rule; summary judgment is available in negligence cases whenever the record shows no genuine factual dispute — it's just unavailable on these particular facts because a genuine dispute exists."
+    },
+    "trap": "Tests whether the student remembers that a court cannot weigh competing testimony or make credibility calls at summary judgment — even seemingly straightforward testimony explaining the defendant's care doesn't win if the plaintiff's own testimony creates a swearing contest on a material fact."
+  },
+  {
+    "id": "civpro-default-012",
+    "subject": "Civil Procedure",
+    "subtopic": "Pretrial Motions & Summary Judgment",
+    "tier": "HIGH",
+    "stem": "A defendant was properly served with a complaint and summons at its principal office, but due to an internal mail-routing error, the papers were placed in a bin for an unrelated department and were never forwarded to its legal department. When the defendant failed to answer within the required time, the clerk entered the defendant's default at the plaintiff's request. Nine days after learning of the default from a routine credit check performed by its bank, the defendant's counsel promptly appeared and moved to set aside the entry of default, before any default judgment had been entered, submitting an affidavit describing the mail-routing error and attaching a proposed answer raising a specific, non-frivolous statute-of-limitations defense to the plaintiff's claim.",
+    "call": "Should the court set aside the entry of default?",
+    "choices": {
+      "A": "Grant the motion, because entries of default are automatically vacated whenever the defendant later files an answer.",
+      "B": "Deny the motion, because a defendant who fails to answer within the time allowed forfeits the right to contest the merits.",
+      "C": "Deny the motion, because relief from an entry of default requires the same showing as relief from a final default judgment.",
+      "D": "Grant the motion, because the defendant showed good cause through a plausible explanation for the delay, a prompt response once it learned of the default, and a meritorious defense."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. This is an overstated categorical rule; filing an answer alone does not automatically vacate an entry of default — the defendant must still move to set it aside and satisfy the good-cause standard.",
+      "B": "Wrong. This is overstated; a defaulting party has not permanently forfeited its defenses at the entry-of-default stage, which is set aside on the more lenient good-cause showing, distinct from the standard for reopening a final judgment.",
+      "C": "Wrong. This misstates the applicable standard; setting aside a mere clerk's entry of default uses the lenient good-cause standard, while vacating an already-entered final default judgment requires the higher excusable-neglect standard — the two are not the same.",
+      "D": "Correct. Courts look to whether the default was willful, whether setting it aside would prejudice the plaintiff, and whether the defendant has a meritorious defense. The mail-routing explanation, the prompt nine-day response, and the specific non-frivolous limitations defense together satisfy the good-cause standard for setting aside a mere entry of default."
+    },
+    "trap": "Tests the two different standards for undoing a default: the lenient good-cause test for a clerk's entry of default versus the tougher excusable-neglect standard for vacating an entered default judgment. One distractor baits examinees into merging the two."
+  },
+  {
+    "id": "civpro-venue-transfer-013",
+    "subject": "Civil Procedure",
+    "subtopic": "Venue & Transfer",
+    "tier": "MED",
+    "stem": "A plaintiff, a citizen of State A, sued a manufacturer, a citizen of State B, in a State A federal district court over a defective product purchased and used entirely in State A, where the plaintiff was injured. Venue was proper in State A. The manufacturer moved to transfer the case to a State B federal district court, where its headquarters, all relevant engineering witnesses, and the product's design files were located, and noted that venue would also be proper there. State A's law imposed a shorter statute of repose that would bar part of the plaintiff's claim, while State B's law did not. The plaintiff opposed transfer, citing the state-law disadvantage.",
+    "call": "If the court grants the transfer, which state's substantive law applies to the plaintiff's claim after transfer?",
+    "choices": {
+      "A": "State A's law, because in a transfer for convenience where venue was proper in the transferor court, the transferee court applies the choice-of-law rules the transferor state would have applied.",
+      "B": "State B's law, because a transferred case is litigated entirely under the law of the transferee forum going forward.",
+      "C": "State A's law, because federal courts always apply the law of the state where the injury occurred.",
+      "D": "State B's law, because the transferee court's convenience justified the transfer, so applying its home law avoids unfairness to the manufacturer."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. When venue was proper in the original forum and the case is transferred for convenience, the transferee court applies the choice-of-law rules the transferor state's courts would have applied. A plaintiff should not gain or lose the benefit of the originally chosen forum's law simply because the defendant obtained a convenience transfer.",
+      "B": "Wrong. This misstates the rule for a proper-venue convenience transfer; the 'law follows the transferee forum' outcome applies only where the original venue itself was improper, not in the ordinary proper-venue convenience-transfer scenario.",
+      "C": "Wrong. This is overstated and doctrinally incorrect; a diversity court applies the forum state's choice-of-law rules following transfer, which may or may not point to the law of the injury state — there is no rule that federal courts always apply injury-state law.",
+      "D": "Wrong. This reaches an outcome contrary to the controlling rule, and its rationale is exactly what the rule is designed to prevent — a moving defendant should not obtain more favorable law merely by winning a convenience transfer."
+    },
+    "trap": "Tests the rule that transfer for convenience does not change which state's substantive and choice-of-law rules apply when the original venue was proper. The trap answer flips this into 'transferee law always applies,' which is only true when the original venue was improper."
+  },
+  {
+    "id": "civpro-service-corporate-014",
+    "subject": "Civil Procedure",
+    "subtopic": "Service & Process",
+    "tier": "MED",
+    "stem": "A plaintiff filed a complaint against a corporation and, on day 85 of the 90-day period allowed for service, attempted service by leaving the summons and complaint with a receptionist at the corporation's headquarters. The receptionist was not an officer, managing or general agent, or an agent authorized by appointment or law to receive service, and had no managerial responsibilities. The corporation moved to dismiss for insufficient service of process. In response, the plaintiff's counsel submitted an affidavit showing that the plaintiff had diligently attempted for weeks to identify the corporation's registered agent but had been given inconsistent information by the state's corporate registry, only resolving the confusion two days before the 90-day period expired.",
+    "call": "What is the court's best course of action?",
+    "choices": {
+      "A": "Dismiss the action with prejudice, because service on a receptionist is never sufficient to bind a corporation.",
+      "B": "Extend the time for service, because the plaintiff's diligent but unsuccessful efforts to identify the proper agent constitute good cause requiring an extension.",
+      "C": "Deny the motion, because leaving process with any employee at a corporation's headquarters satisfies the service rule.",
+      "D": "Dismiss the action with prejudice, because failure to complete service within the time allowed always results in dismissal with prejudice."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. This reaches too harsh a remedy; even though service on a mere receptionist was indeed defective, the remedy for defective service is not automatically dismissal with prejudice, and this ignores the good-cause extension issue actually presented.",
+      "B": "Correct. Proper corporate service requires delivery to an officer, a managing or general agent, or an agent authorized by appointment or law to receive service; the receptionist qualifies as none of these, so service was defective. But a plaintiff who shows good cause for the failure, here diligent, documented efforts frustrated by the registry's own inconsistent information, is entitled to a mandatory extension of the service period rather than dismissal.",
+      "C": "Wrong. This misstates the corporate-service rule; delivery to just any employee is not enough — the rule requires a specific category of agent or officer.",
+      "D": "Wrong. This is an overstated absolutist rule; dismissal for failure to timely serve, when appropriate at all, is ordinarily without prejudice, and here a documented good-cause showing makes an extension mandatory rather than dismissal at all."
+    },
+    "trap": "Stacks two traps: first, recognizing that a receptionist doesn't satisfy the corporate-service categories, and second, remembering that a documented good-cause showing makes an extension mandatory, not merely discretionary, and not dismissal — a point many examinees forget in favor of an automatic-dismissal reflex."
+  },
+  {
+    "id": "civpro-trial-jmol-015",
+    "subject": "Civil Procedure",
+    "subtopic": "Trial & Post-Trial Motions",
+    "tier": "MED",
+    "stem": "At the close of all the evidence in a breach-of-contract jury trial, the defendant's counsel told the court, \"we'd ask the court to consider dismissing this case, since we don't think the plaintiff has proven much of anything,\" but did not identify any specific element of the claim the evidence failed to support. The court denied the request without further discussion, and the case went to the jury, which returned a verdict for the plaintiff. Twelve days after judgment was entered, the defendant filed a renewed motion for judgment as a matter of law, this time specifically arguing that the plaintiff had presented no evidence of damages.",
+    "call": "May the court grant the renewed motion for judgment as a matter of law?",
+    "choices": {
+      "A": "Yes, because the renewed motion was filed within the deadline and raised a specific, evidence-based ground.",
+      "B": "Yes, because a party may raise any ground in a renewed motion regardless of what was argued before submission to the jury.",
+      "C": "No, because the defendant's pre-verdict request was too generalized to preserve a specific evidentiary challenge to the damages element for renewal after verdict.",
+      "D": "No, because renewed motions for judgment as a matter of law are never available following a jury verdict."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. Timing alone doesn't cure the defect; the renewed motion's proper scope is tied to grounds specifically raised in the pre-verdict motion, and the generalized request here didn't identify the damages element at all.",
+      "B": "Wrong. This is overstated; a renewed motion is limited to grounds specifically stated in the pre-verdict motion, not any ground a party later thinks of.",
+      "C": "Correct. A renewed motion for judgment as a matter of law can only renew grounds adequately raised in the earlier pre-verdict motion. A vague request to 'consider dismissing' without identifying any specific element, like damages, does not preserve that specific challenge for renewal after the verdict.",
+      "D": "Wrong. This is an overstated absolutist rule; renewed motions are routinely available after a verdict, provided a proper pre-verdict motion was made and the same grounds are renewed — the problem here is specificity, not categorical unavailability."
+    },
+    "trap": "Tests the 'no pre-verdict motion, no renewed motion' predicate rule at a finer grain than usual — the issue isn't whether any pre-verdict motion was made, but whether the specific ground now raised was adequately identified in that earlier motion. A generic 'not enough evidence' request doesn't preserve every possible element for later renewal."
+  },
+  {
+    "id": "civpro-appeals-finaljudgment-016",
+    "subject": "Civil Procedure",
+    "subtopic": "Appeals & Appellate Review",
+    "tier": "MED",
+    "stem": "In a multi-count federal lawsuit, the plaintiff asserted three separate claims arising from the same commercial dispute. The district court granted partial summary judgment dismissing one of the three claims on the merits but left the other two claims pending for trial, with discovery on those remaining claims still ongoing. The district court's order did not direct entry of a separate final judgment on the dismissed claim, and the court did not certify any question for interlocutory appeal. The plaintiff, believing the dismissed claim was wrongly decided and wanting immediate review rather than waiting for the rest of the case to conclude, filed a notice of appeal from the partial summary judgment order while the other two claims remained pending in the district court.",
+    "call": "Should the court of appeals hear the plaintiff's appeal?",
+    "choices": {
+      "A": "No, because federal courts of appeals lack jurisdiction to review any summary judgment ruling.",
+      "B": "Yes, because a party may immediately appeal the dismissal of any single claim in a multi-claim action.",
+      "C": "Yes, because summary judgment orders are always immediately appealable regardless of how many claims remain pending.",
+      "D": "No, because the order resolved fewer than all the claims in the action and was neither certified for immediate appeal nor made final through the proper procedure for partial judgments."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. This is an overstated absolutist rule; summary judgment rulings are reviewable on appeal — just not immediately, in this posture, before the remaining claims are resolved or the order is properly certified.",
+      "B": "Wrong. This is overstated; an order resolving fewer than all claims against fewer than all parties is not final and appealable on its own unless the district court expressly directs entry of a separate final judgment on that claim, finding no just reason for delay, or the order otherwise qualifies for interlocutory review.",
+      "C": "Wrong. This misstates the finality rule; the 'always immediately appealable' framing ignores the requirement that the judgment be final as to the entire action or properly certified as final under the multi-claim procedure.",
+      "D": "Correct. Under the final judgment rule, an order that disposes of fewer than all claims in a multi-claim action is not immediately appealable unless the district court certifies it as final, with an express finding that there is no just reason for delay, or it is certified for interlocutory appeal. Neither happened here, so the appeal is premature."
+    },
+    "trap": "Tests the mechanics of partial-claim finality in a multi-claim action. Many examinees know the general final-judgment rule but forget that a district court can make a partial judgment appealable through express certification, and mistakenly assume any claim-dismissing order is either always appealable or never appealable."
+  },
+  {
+    "id": "civpro-preclusion-issue-017",
+    "subject": "Civil Procedure",
+    "subtopic": "Preclusion",
+    "tier": "MED",
+    "stem": "In a first lawsuit, a passenger sued a bus company for injuries from a collision, and after a full jury trial, the jury specifically found that the bus driver had run a red light, and judgment was entered for the passenger. In a second lawsuit arising from the same collision, a different passenger who had not been a party to the first suit sued the same bus company, alleging the same driver ran the same red light. The second passenger moved for partial summary judgment on the issue of whether the driver ran the red light, relying on the jury's finding in the first case. The bus company argued it should get to relitigate the issue because the second passenger was a stranger to the first suit.",
+    "call": "Should the court grant the second passenger's motion?",
+    "choices": {
+      "A": "No, because issue preclusion can never be invoked by a plaintiff who was not a party to the earlier action.",
+      "B": "No, because mutuality of estoppel requires that both parties to the second suit were also parties to the first.",
+      "C": "Yes, because claim preclusion bars the bus company from contesting any issue relating to the same collision.",
+      "D": "Yes, because the red-light issue was actually litigated, determined by a valid final judgment, and essential to the first judgment, and the bus company already had a full and fair opportunity to litigate it."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. This is an overstated categorical rule; nonmutual offensive issue preclusion is exactly what modern federal doctrine permits, subject to fairness limits, so a stranger-plaintiff is not automatically barred from invoking it.",
+      "B": "Wrong. This misstates the law; strict mutuality has been abandoned in federal courts for issue preclusion — what matters is that the party being bound, the bus company, had its own full and fair opportunity to litigate, not that the party invoking preclusion was also a party before.",
+      "C": "Wrong. This misidentifies the doctrine; this is an issue-preclusion scenario, not claim preclusion, since it involves a discrete factual issue carried into a separate claim by a different plaintiff, not the same claim between the same parties.",
+      "D": "Correct. Issue preclusion applies when the issue was actually litigated and determined, the determination was essential to the earlier judgment, and the party against whom preclusion is asserted had a full and fair opportunity to litigate it. Modern federal law permits nonmutual offensive use of issue preclusion by a new plaintiff against a party who already litigated and lost the issue, so long as fairness factors don't counsel against it."
+    },
+    "trap": "Baits the examinee into applying the older mutuality requirement or confusing issue preclusion with claim preclusion. The tested point is that modern law allows nonmutual offensive issue preclusion against a party who already had its full and fair shot, even when asserted by a plaintiff who was a stranger to the first suit."
+  },
+  {
+    "id": "civpro-erie-018",
+    "subject": "Civil Procedure",
+    "subtopic": "Erie Doctrine",
+    "tier": "MED",
+    "stem": "A plaintiff filed a personal-injury action in federal district court in State A based on diversity jurisdiction. State A had a statute requiring any plaintiff suing for personal injury to file, within 90 days of commencing suit, a sworn certificate of merit from a qualified expert attesting the claim had a good-faith factual and legal basis; failure to timely file the certificate resulted in mandatory dismissal under state law. No Federal Rule of Civil Procedure directly addressed certificates of merit. The plaintiff did not file a certificate of merit within 90 days, and the defendant moved to dismiss under the state statute. The plaintiff argued that federal pleading rules alone governed the sufficiency of her complaint.",
+    "call": "Should the federal court apply the State A certificate-of-merit requirement?",
+    "choices": {
+      "A": "No, because the Federal Rules of Civil Procedure occupy the field of pleading requirements in every diversity case, displacing any conflicting state pleading rule.",
+      "B": "Yes, because no Federal Rule directly conflicts with the requirement, and it reflects a substantive state policy closely tied to the claim's viability, making it outcome-determinative in the sense relevant to the Erie analysis.",
+      "C": "No, because state law can never require anything beyond the pleading of a short and plain statement in a federal diversity action.",
+      "D": "Yes, because the Rules Enabling Act requires federal courts to apply state procedural rules whenever the underlying claim is based on state law."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. No Federal Rule actually addresses certificates of merit, so there is no direct collision at the first step of the analysis; the 'occupy the field' framing overstates the Federal Rules' displacement of state law absent an actual conflict.",
+      "B": "Correct. Where no Federal Rule directly conflicts with the state requirement, the court asks whether applying or ignoring the state rule would be outcome-determinative and whether the rule is bound up with substantive rights. A certificate-of-merit requirement tied to mandatory dismissal is the kind of state policy closely bound up with the claim's substantive viability that must be applied to avoid forum-shopping and inequitable administration of the laws.",
+      "C": "Wrong. This is an overstated absolutist rule; federal courts in diversity routinely apply substantive state-law prerequisites to a claim alongside the federal procedural pleading standard — the two operate on different questions.",
+      "D": "Wrong. This misstates the Rules Enabling Act, which authorizes the Federal Rules and requires that they not abridge, enlarge, or modify substantive rights; it does not itself command applying state procedural rules whenever a claim arises under state law."
+    },
+    "trap": "Tests the two-step framework: first check for a direct collision with a Federal Rule, none here, then run the substantive and outcome-determinative analysis, under which certificate-of-merit statutes are routinely treated as substantive and applied by federal courts sitting in diversity."
+  },
+  {
+    "id": "civpro-classaction-019",
+    "subject": "Civil Procedure",
+    "subtopic": "Class Actions",
+    "tier": "LOW",
+    "stem": "A group of forty consumers sued a phone manufacturer in federal court, seeking to certify a class of all purchasers of a particular phone model who were charged an undisclosed $15 processing fee not listed in the phone's advertised price. Each class member's claim depended on the same standardized sales terms and the same allegedly deceptive advertisement used nationwide, and the fee amount was identical for every purchaser. The named plaintiffs had each personally paid the fee and asserted the same legal theory as every other class member. The manufacturer opposed certification, arguing that with only forty known purchasers, joining them all as individual plaintiffs would not be especially difficult.",
+    "call": "Is the numerosity requirement for class certification likely satisfied?",
+    "choices": {
+      "A": "Yes, because forty class members automatically satisfies numerosity as a matter of law.",
+      "B": "No, because numerosity requires at least one hundred class members in every federal class action.",
+      "C": "It depends on whether joinder of all forty members is impracticable, not on the raw number alone.",
+      "D": "No, because numerosity cannot be satisfied when the exact number of class members is already known."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. There is no fixed numeric threshold that automatically satisfies numerosity; courts assess whether joinder of all members is impracticable given the specific circumstances, such as geographic dispersion, size of individual claims, and ease of identifying members, not a bright-line count.",
+      "B": "Wrong. This invents a fake bright-line rule; no rule sets a hundred-member floor, and classes with fewer members have been certified where joinder was shown to be impracticable.",
+      "C": "Correct. Numerosity turns on whether joinder of all individual members is impracticable under the circumstances, a fact-specific inquiry considering factors like the number of members, geographic dispersal, and the size of individual claims, not a fixed headcount in either direction.",
+      "D": "Wrong. This is overstated; knowing the exact number of class members doesn't defeat numerosity — impracticability of joinder, not mere ascertainability, is the test, and even a known, modest-sized group can satisfy it if joinder would still be unwieldy."
+    },
+    "trap": "Tests whether the examinee knows numerosity is a flexible, impracticability-of-joinder standard rather than a specific headcount. Both the instinct that forty is automatically enough and the instinct that a hundred-plus is required are wrong; the honest answer depends on practicability factors beyond the raw number."
+  }
+]

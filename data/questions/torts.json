@@ -1,0 +1,486 @@
+[
+  {
+    "id": "torts-negduty-001",
+    "subject": "Torts",
+    "subtopic": "Negligence — Duty & Breach",
+    "tier": "HIGH",
+    "stem": "A shopper slipped on a grape in a supermarket's produce aisle and broke her hip. When employees arrived, they found the grape discolored, flattened, and streaked with dirty tracks that matched the tread pattern of the store's shopping carts, suggesting carts had rolled over it multiple times before the fall. The supermarket's written policy required aisle inspections every 30 minutes, and the inspection log, kept by an assistant manager, showed the produce aisle had last been checked 10 minutes before the shopper fell. No employee testified to seeing the grape on the floor before the accident, and store security cameras did not cover that section of the aisle. The shopper sued the supermarket for negligence, seeking damages for her medical expenses and lost wages. At trial, she offered only the facts described above, without any additional expert testimony on how long produce debris typically remains on a store floor before being flattened and tracked over.",
+    "call": "Is the shopper likely to prevail?",
+    "choices": {
+      "A": "Yes, because the supermarket is strictly liable for dangerous conditions on its premises.",
+      "B": "Yes, because the condition of the grape and the cart tracks permit an inference that it had been on the floor long enough to be discovered.",
+      "C": "No, because the inspection log establishes that the supermarket exercised reasonable care as a matter of law.",
+      "D": "No, because the shopper failed to show any employee actually knew the grape was on the floor."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong standard — a store owner owes invitees a duty of reasonable care, not strict liability, for conditions on the premises.",
+      "B": "Correct — constructive notice may be inferred from the condition of the hazard itself; a discolored, flattened, tracked-through grape permits a jury to find it sat there long enough that reasonable inspection would have caught it.",
+      "C": "Compliance with an internal inspection policy is evidence of due care, not conclusive proof of it as a matter of law — a jury could still find the grape predated the last inspection.",
+      "D": "Actual knowledge is not required; constructive notice inferred from the condition of the hazard suffices."
+    },
+    "trap": "The trap is choice (C): treating a store's own internal policy compliance as legally conclusive. Policy compliance is only evidence of reasonable care — the jury still weighs it against physical evidence of how long the hazard existed. Students who conflate 'followed our own procedure' with 'exercised reasonable care as a matter of law' fall for this."
+  },
+  {
+    "id": "torts-negduty-002",
+    "subject": "Torts",
+    "subtopic": "Negligence — Duty & Breach",
+    "tier": "HIGH",
+    "stem": "A city ordinance required all landlords to install a working smoke detector in every residential unit. A landlord never installed one in a tenant's apartment. One night, an intruder broke into the tenant's apartment while the tenant was asleep. Startled awake by the noise, the tenant leapt out of bed in the dark, tripped over a suitcase near the foot of the bed, and fractured a wrist. The intruder fled without taking anything or touching the tenant. The tenant sued the landlord for negligence, arguing that a working smoke detector would have awakened her earlier and that the landlord's violation of the ordinance was negligence per se. The jurisdiction follows the majority approach to statutory violations in negligence cases.",
+    "call": "Is the tenant's negligence per se argument likely to succeed?",
+    "choices": {
+      "A": "Yes, because violation of a safety ordinance conclusively establishes duty and breach in a negligence action.",
+      "B": "Yes, because the landlord's violation was the actual cause of the tenant's fall and injury.",
+      "C": "No, because the ordinance was designed to protect against fire hazards, not intrusions by burglars, so the harm falls outside the statute's intended scope.",
+      "D": "No, because ordinances impose only regulatory penalties and cannot be borrowed to establish a standard of care in a private lawsuit."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Incomplete — even where negligence per se applies, the doctrine still requires that the plaintiff be within the class of persons the statute protects and that the harm be of the type the statute was meant to prevent; this framing skips that requirement entirely.",
+      "B": "Mixes up causation with negligence per se; even if the violation was a cause-in-fact of the fall, per se treatment also requires the harm suffered to be within the type of risk the statute was designed to prevent, which is not satisfied here.",
+      "C": "Correct — a statute's protections extend only to the class of risks and persons it was designed to address; a smoke-detector ordinance protects against fire-related harm, not injuries from a burglary, so negligence per se doesn't apply.",
+      "D": "Misstates the law — statutes are routinely borrowed as the standard of care in negligence actions via negligence per se; the doctrine's limitation here is the class-of-risk requirement, not an absolute bar on using ordinances."
+    },
+    "trap": "The trap is choice (A): assuming any statutory violation automatically establishes negligence per se. A half-prepared examinee sees 'landlord violated an ordinance' and stops there, missing that the statute's protective purpose must match the type of harm suffered — a fire-safety statute doesn't cover injuries from being startled by a burglar."
+  },
+  {
+    "id": "torts-negduty-003",
+    "subject": "Torts",
+    "subtopic": "Negligence — Duty & Breach",
+    "tier": "HIGH",
+    "stem": "A homeowner invited a neighbor over for coffee, as the two frequently did on weekend mornings. The homeowner's back porch had a step with a rotted board that sagged underfoot; the homeowner had noticed the soft spot the week before while carrying out the trash but had not yet gotten around to repairing it, and he said nothing to the neighbor about it before she arrived. While leaving after their visit, the neighbor stepped on the rotted board, which gave way beneath her, and she fell and broke her wrist on the porch railing. The board's rot was concealed beneath old paint and was not visible without close inspection, and the neighbor had no reason to suspect the step was unsafe when she used it. The neighbor sued the homeowner for negligence.",
+    "call": "Is the homeowner likely liable?",
+    "choices": {
+      "A": "Yes, because a landowner owes a social guest a duty to warn of known dangers that are not obvious to the guest.",
+      "B": "Yes, because a landowner owes every entrant on the property, regardless of status, a duty to inspect for and repair hazards.",
+      "C": "No, because a landowner owes a social guest no duty beyond refraining from willful or wanton injury.",
+      "D": "No, because the neighbor was a licensee, and licensees take the property as they find it, hazards included."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct — under the common-law status categories, a landowner owes a licensee (social guest) a duty to warn of known dangers that are not obvious or likely to be discovered, which matches these facts exactly.",
+      "B": "Overstates the duty — a duty to inspect for and repair unknown hazards is owed to invitees (business visitors), not licensees; this conflates the two categories.",
+      "C": "Understates the duty — 'no duty beyond avoiding willful or wanton injury' describes the traditional rule for undiscovered trespassers, not licensees.",
+      "D": "Understates the duty owed to a licensee — while licensees generally take conditions as they find them, that rule yields when the landowner knows of a concealed danger and fails to warn, as here."
+    },
+    "trap": "The trap is splitting between choices (B) and (D): overshooting into the invitee duty to inspect, or undershooting into the trespasser 'take it as you find it' rule. The correct duty to a licensee sits in between — warn of known, non-obvious dangers — and examinees who don't keep the three landowner categories straight default to one of the wrong ends."
+  },
+  {
+    "id": "torts-negcause-001",
+    "subject": "Torts",
+    "subtopic": "Negligence — Causation",
+    "tier": "HIGH",
+    "stem": "A rancher was clearing dry brush on his land and negligently let the burn pile spread beyond a firebreak he had cut around it, starting a wildfire that began moving toward a neighbor's barn on the adjoining property. Independently, and with no connection to the rancher's fire, a lightning strike ignited a second wildfire on adjacent public land that same afternoon during a dry thunderstorm. Fanned by strong winds, the two fires merged into a single blaze before reaching the barn and burned it to the ground before firefighters could respond. Fire investigators later determined, based on the burn patterns and available fuel load, that either fire alone, unaided by the other, had sufficient heat and fuel to have destroyed the barn by the time the combined fire arrived. The barn owner sued the rancher for negligence.",
+    "call": "Can the barn owner establish that the rancher's negligence was the factual cause of the barn's destruction?",
+    "choices": {
+      "A": "No, because the barn owner cannot show the fire would not have occurred but for the rancher's negligence, since the lightning fire alone was sufficient to destroy the barn.",
+      "B": "No, because the natural lightning fire was an unforeseeable, independent intervening cause that breaks the chain of factual causation.",
+      "C": "Yes, but only if the rancher's fire reached the barn before the lightning fire did.",
+      "D": "Yes, because when two forces combine to cause harm and either would have been sufficient alone, each is deemed a substantial factor in causing the harm."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Correctly identifies that the but-for test fails on these facts but reaches the wrong conclusion — courts apply the substantial factor test precisely to fill this gap when two independently sufficient causes merge.",
+      "B": "Mischaracterizes the doctrine — the lightning fire isn't analyzed as an intervening cause of the rancher's conduct; the issue is two independent forces merging, and the substantial factor test, not foreseeability of an intervening cause, resolves the causation question.",
+      "C": "Introduces an irrelevant timing requirement; the substantial factor test applies when independently sufficient causes combine to produce the harm, regardless of which cause physically arrived first.",
+      "D": "Correct — where two forces combine and either alone would have been sufficient to cause the harm, the but-for test breaks down, and each is treated as a substantial factor in causing the harm."
+    },
+    "trap": "The trap is choice (A): correctly spotting that but-for causation fails, then wrongly concluding the plaintiff loses. This forgets that the substantial factor test exists specifically for merging, independently-sufficient causes, and lets each negligent actor still be held a legal cause."
+  },
+  {
+    "id": "torts-negcause-002",
+    "subject": "Torts",
+    "subtopic": "Negligence — Causation",
+    "tier": "HIGH",
+    "stem": "Two hunters, hunting together in the same clearing but firing their own shotguns independently at what they each mistakenly believed was a deer in the brush, both negligently fired in the direction of a hiker walking on a marked trail at the same moment. A single pellet struck the hiker in the eye, causing permanent blindness in that eye. Both hunters admitted they fired toward the trail without first confirming their target, and investigators recovered pellets from only one shot pattern in the hiker's vicinity. Ballistic testing could not determine which hunter's shotgun fired the pellet that actually caused the injury, since both hunters used the same gauge shotgun and identical commercially available ammunition. The hiker sued both hunters for negligence.",
+    "call": "How will a court most likely resolve the causation issue?",
+    "choices": {
+      "A": "The hiker's claim fails against both hunters because she cannot prove which one's shot caused her injury.",
+      "B": "The burden shifts to each hunter to prove that his shot did not cause the injury, and each is liable unless he meets that burden.",
+      "C": "Both hunters are liable only if the hiker proves they were acting pursuant to an agreement or common plan at the time of the shooting.",
+      "D": "The hiker must apportion damages equally between the hunters regardless of fault, since causation cannot be established."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "States the ordinary but-for causation rule but ignores the alternative liability doctrine, which applies precisely when multiple negligent defendants make it impossible for the plaintiff to prove which one caused the harm.",
+      "B": "Correct — under alternative liability, once the plaintiff shows all defendants acted negligently and that one of them caused the harm but proof of which one is impossible, the burden shifts to each defendant to prove his conduct was not the cause.",
+      "C": "Concert of action is a related but distinct theory requiring an agreement or common plan; independent, uncoordinated negligent shooters don't need to show a joint venture for alternative liability to apply.",
+      "D": "Misstates the doctrine — the burden-shifting rule lets a defendant escape liability entirely by proving he did not cause the harm; it is not an automatic equal split regardless of fault."
+    },
+    "trap": "The trap is choice (A): applying ordinary but-for causation and concluding the plaintiff loses because she cannot identify the specific shooter — missing that alternative liability exists for exactly this fact pattern, where a small number of negligent defendants makes identification impossible through no fault of the plaintiff."
+  },
+  {
+    "id": "torts-negcause-003",
+    "subject": "Torts",
+    "subtopic": "Negligence — Causation",
+    "tier": "HIGH",
+    "stem": "A valet parking company's attendant left a customer's car running and unlocked, with the keys in the ignition, in a public lot in a neighborhood with a well-documented high rate of car theft, while the attendant went inside the adjacent restaurant to retrieve a claim ticket he had forgotten to bring out. Ten minutes later, a thief walked past, noticed the running car, got in, and drove off. Three blocks away, while fleeing at high speed after noticing a police cruiser pull out behind him, the thief ran a red light at a busy intersection and struck a pedestrian who was lawfully crossing in a marked crosswalk, causing serious injuries. The pedestrian sued the valet company for negligence.",
+    "call": "Is the valet company's negligence in leaving the car running and unlocked likely to be treated as the proximate cause of the pedestrian's injuries?",
+    "choices": {
+      "A": "Yes, because the theft and the thief's subsequent reckless flight were within the foreseeable risk created by leaving a running, unlocked car in a high-theft area.",
+      "B": "No, because a thief's criminal act of stealing a car is always a superseding cause that cuts off the liability of a prior negligent actor.",
+      "C": "No, because the pedestrian was outside the zone of danger created by the valet company's conduct at the parking lot.",
+      "D": "Yes, but only if the valet company could have specifically foreseen that this particular thief would run a red light while fleeing police."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct — where a defendant's negligence creates a foreseeable risk that a third party will commit a crime facilitated by that negligence, the criminal act and the reasonably foreseeable consequences of the ensuing flight are not superseding.",
+      "B": "Overstates the rule — criminal acts of third parties are not automatically superseding; when the defendant's own negligence creates the foreseeable opportunity for the crime, the criminal act can fall within the scope of the created risk.",
+      "C": "Zone-of-danger analysis is used for bystander emotional distress duty questions, not for proximate cause in a foreseeable chain of physical-injury events; the pedestrian blocks away can still be within the scope of proximate cause.",
+      "D": "Sets too demanding a standard — proximate cause requires that the general type of harm and general manner of occurrence be foreseeable, not that the defendant foresee the exact identity or precise conduct of the thief."
+    },
+    "trap": "The trap is choice (B): the categorical belief that criminal acts always supersede prior negligence. The actual rule turns on whether the defendant's negligence created the very risk that materialized — leaving keys in an unlocked, running car in a high-theft area creates exactly the risk of theft and reckless flight that occurred."
+  },
+  {
+    "id": "torts-negdam-001",
+    "subject": "Torts",
+    "subtopic": "Negligence — Damages & Defenses",
+    "tier": "HIGH",
+    "stem": "A driver approaching a residential intersection failed to stop at a clearly posted stop sign and struck a motorcyclist who was lawfully traveling through the intersection on the cross street but who was riding 15 miles per hour over the posted speed limit at the time of the collision. The impact threw the motorcyclist from her bike, causing a broken leg and a shoulder injury that required surgery. Both parties were found to have been negligent. At trial, a jury found the driver 70% at fault for failing to stop and the motorcyclist 30% at fault for speeding, and found the motorcyclist's total damages, including medical expenses and lost wages, to be $100,000. The jurisdiction has adopted a pure comparative negligence system.",
+    "call": "How much can the motorcyclist recover from the driver?",
+    "choices": {
+      "A": "Nothing, because the motorcyclist's own negligence in speeding bars any recovery under comparative negligence principles.",
+      "B": "$30,000, because a plaintiff who is also at fault may recover only the percentage of damages equal to her own share of fault.",
+      "C": "$70,000, because the motorcyclist's recovery is reduced by her own percentage of fault.",
+      "D": "$100,000, because comparative negligence only affects a plaintiff's recovery when her fault exceeds the defendant's."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Describes contributory negligence, the old common-law total bar, not comparative negligence — this jurisdiction has replaced that rule entirely.",
+      "B": "Inverts the calculation — this awards the plaintiff only her own fault share rather than reducing total damages by her fault share (which leaves her the defendant's share).",
+      "C": "Correct — under pure comparative negligence, the plaintiff's recovery is reduced by her own percentage of fault ($100,000 minus 30% = $70,000), with no threshold bar regardless of her fault share.",
+      "D": "Describes the 51%-bar feature of modified comparative negligence, not pure comparative negligence, under which recovery is always reduced proportionally even when fault is low."
+    },
+    "trap": "The trap is choice (D): importing the modified comparative negligence 'more than 50% fault bars recovery' threshold into a jurisdiction that has adopted pure comparative negligence. Under pure comparative negligence, damages are always reduced proportionally by the plaintiff's fault — there is no threshold that leaves recovery untouched."
+  },
+  {
+    "id": "torts-negdam-002",
+    "subject": "Torts",
+    "subtopic": "Negligence — Damages & Defenses",
+    "tier": "HIGH",
+    "stem": "A spectator attended a professional baseball game and sat in an unscreened seat along the third-base line, an area known to be exposed to foul balls. The back of her ticket stated, in small print, that the team was not responsible for injuries from balls entering the stands. During the game, a foul ball flew into the stands and struck the spectator, breaking her nose. The stadium had screened seating available directly behind home plate but not along the baselines, consistent with the practice of most ballparks. The spectator sued the team for negligence in failing to screen the area where she sat.",
+    "call": "Is the team likely to prevail on an assumption of risk defense?",
+    "choices": {
+      "A": "No, because a disclaimer printed on the back of a ticket is never sufficient to establish assumption of risk.",
+      "B": "No, because the spectator did not subjectively know that this particular foul ball would come toward her seat.",
+      "C": "Yes, but only because the ticket's disclaimer language expressly and conspicuously warned her of the risk.",
+      "D": "Yes, because getting hit by a foul ball is an inherent, well-known risk of attending a baseball game from an unscreened seat, and the team's practice was consistent with industry custom."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Overstates the rule — ticket disclaimers can be relevant evidence in some contexts, but the outcome here doesn't depend on the disclaimer at all, since the real doctrine at work is primary assumption of risk.",
+      "B": "Misstates the doctrine — assumption of risk for an inherent sports risk doesn't require the plaintiff to have foreseen the specific ball; general awareness of the well-known risk of spectating from that vantage point suffices.",
+      "C": "Reaches the right outcome for the wrong reason — the operative doctrine is primary/implied assumption of risk from the inherent nature of the sport, which does not depend on any contractual disclaimer language.",
+      "D": "Correct — courts treat being struck by a foul ball from an unscreened seat as a primary, inherent risk of attending a baseball game, for which the team owes no duty to eliminate as long as it screens the most dangerous seats consistent with custom."
+    },
+    "trap": "The trap is choice (C): a correct conclusion resting on the wrong reasoning. Examinees who know 'assumption of risk' often reach for express-assumption/exculpatory-clause analysis and credit the ticket disclaimer, when the actual doctrine is primary assumption of risk arising from the inherent nature of the sport, independent of any disclaimer."
+  },
+  {
+    "id": "torts-negdam-003",
+    "subject": "Torts",
+    "subtopic": "Negligence — Damages & Defenses",
+    "tier": "HIGH",
+    "stem": "A delivery driver, while backing his truck out of a loading zone without checking his mirrors, negligently backed into a pedestrian who was standing at a nearby bus stop waiting for the bus, causing what would ordinarily be a minor bruise to most people who suffered a similar low-speed impact. The pedestrian, unbeknownst to the driver and unknown even to the pedestrian herself before this incident, suffered from a rare blood-clotting disorder, and the bruise triggered a severe clot that traveled to her leg, requiring emergency surgery and ultimately leaving her with a permanent leg impairment. The pedestrian sued the driver for negligence. The driver conceded he was negligent and that the collision caused the initial bruise, but argued he should not be liable for the extraordinary, unforeseeable severity of the resulting injury.",
+    "call": "Is the driver liable for the full extent of the pedestrian's injuries, including the permanent impairment?",
+    "choices": {
+      "A": "Yes, because a defendant takes the plaintiff as he finds her and is liable for the full extent of injury even if its severity was unforeseeable.",
+      "B": "No, because the driver could not have foreseen the extent of harm to a plaintiff with a pre-existing condition unknown to him.",
+      "C": "No, because proximate cause requires that the specific type and severity of injury be a foreseeable result of the defendant's conduct.",
+      "D": "Yes, but only for the value of the injury an ordinary pedestrian would have suffered, with the excess borne by the plaintiff."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct — the eggshell-plaintiff rule holds a negligent defendant liable for the full extent of harm even where the plaintiff's own unusual vulnerability made the injury far more severe than foreseeable, so long as some impact or injury was foreseeable.",
+      "B": "States the general foreseeability requirement but misapplies it to the extent-of-harm question, which the eggshell rule specifically removes from ordinary foreseeability limits.",
+      "C": "Correctly requires that the type of injury (impact or bruising) be foreseeable, but wrongly extends that requirement to the severity of the injury, which need not be foreseeable under the eggshell rule.",
+      "D": "Describes a proportional-liability approach that is not the law; the eggshell rule imposes full liability for the unforeseeable extent of harm, not just a foreseeable baseline amount."
+    },
+    "trap": "The trap is choice (C): correctly stating that the type of harm must be foreseeable, then wrongly applying that requirement to the extent or severity of harm — exactly the distinction the eggshell-skull rule exists to test."
+  },
+  {
+    "id": "torts-prodliab-001",
+    "subject": "Torts",
+    "subtopic": "Products Liability",
+    "tier": "HIGH",
+    "stem": "A consumer bought a sealed jar of pickles from a grocery store. While eating a pickle at home three weeks later, she bit down on a shard of glass embedded inside it and chipped a tooth. The jar had been sealed with a tamper-evident lid that was intact when she opened it, and there was no evidence anyone had opened or resealed the jar after it left the packing plant. The manufacturer's expert testified that its quality-control process could not entirely rule out a foreign object entering a jar during sealing. The consumer sued the manufacturer under a theory of strict products liability.",
+    "call": "Is the consumer likely to prevail?",
+    "choices": {
+      "A": "No, because the consumer cannot show that the manufacturer failed to exercise reasonable care in its quality-control process.",
+      "B": "Yes, because the intact tamper-evident seal and absence of any post-sale tampering support an inference that the defect existed when the jar left the manufacturer's control.",
+      "C": "No, because strict products liability does not apply to manufacturing defects in sealed food products.",
+      "D": "Yes, because a manufacturer is an insurer against all injuries caused by its products regardless of when a defect arose."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Describes the negligence standard of reasonable care, which is not required for a strict liability claim; the consumer need only prove the product was defective when it left the defendant's control, not that the manufacturer was careless.",
+      "B": "Correct — circumstantial evidence, such as an intact tamper-evident seal and no evidence of intermediate tampering, supports the inference required for strict products liability: that the defect existed when the product left the manufacturer's control.",
+      "C": "Misstates the law — manufacturing defects in food products are a classic, frequent basis for strict products liability claims.",
+      "D": "Overstates the doctrine — strict liability is not unlimited insurance; the plaintiff must still prove the defect existed when the product left the defendant's control, which the seal evidence supports here, but liability isn't automatic regardless of that showing."
+    },
+    "trap": "The trap is choice (D): reaching the correct outcome (liability) but through a legally wrong, absolutist justification — treating strict liability as automatic insurer-like liability instead of requiring proof that the defect existed at the time the product left the defendant's control."
+  },
+  {
+    "id": "torts-prodliab-002",
+    "subject": "Torts",
+    "subtopic": "Products Liability",
+    "tier": "HIGH",
+    "stem": "A manufacturer sold a table saw with a blade guard that automatically retracted only when cutting through wood, leaving the spinning blade exposed whenever the saw was idle between cuts. A woodworker's hand slipped and struck the exposed blade during a pause between cuts, severing two fingers. At trial, the plaintiff's expert testified that a readily available blade-guard technology, used by several competitors at a comparable cost, would have kept the blade covered at all times except when actively cutting, and would have prevented this injury without reducing the saw's cutting function. The manufacturer's expert testified that its guard design met the relevant industry practice at the time of sale.",
+    "call": "Under a risk-utility analysis, is the woodworker likely to establish that the saw was defectively designed?",
+    "choices": {
+      "A": "No, because the manufacturer's compliance with prevailing industry practice conclusively establishes that the design was not defective.",
+      "B": "No, because the plaintiff's own carelessness in letting his hand slip was the sole cause of the injury.",
+      "C": "Yes, because a feasible, cost-comparable alternative design existed that would have reduced the risk without impairing the product's utility.",
+      "D": "Yes, because any product that can cause severe injury is defectively designed regardless of feasible alternatives."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Overstates the effect of industry compliance — like custom evidence in negligence, conformity to industry practice is relevant evidence of non-defectiveness but is not conclusive under the risk-utility test.",
+      "B": "Conflates the plaintiff's comparative fault with the separate question of whether the product was defectively designed; even a careless user can recover if the design was unreasonably dangerous and a safer feasible alternative existed.",
+      "C": "Correct — the risk-utility test asks whether a reasonable alternative design was available that would have reduced the foreseeable risk without significantly impairing utility or increasing cost, and these facts establish exactly that.",
+      "D": "Describes an absolute-liability standard, not the risk-utility test that governs typical design-defect claims for complex products like power tools."
+    },
+    "trap": "The trap is choice (A): treating industry-custom compliance as a complete defense, the same overreach students make in negligence when they forget custom is 'evidence, not conclusive' — here wrongly assuming it fully insulates the manufacturer from a design-defect claim."
+  },
+  {
+    "id": "torts-prodliab-003",
+    "subject": "Torts",
+    "subtopic": "Products Liability",
+    "tier": "HIGH",
+    "stem": "A pharmaceutical manufacturer sold a prescription anti-seizure medication carrying a known risk of causing severe dizziness in a small percentage of patients. The manufacturer included a detailed warning about this risk in the package insert provided to physicians and in materials sent to pharmacies, but the warning was not printed on the pill bottle label given directly to patients. A patient's physician, aware of the risk from the manufacturer's materials, prescribed the drug anyway without personally warning the patient about the dizziness risk. The patient took the medication, became severely dizzy while driving, and crashed her car. The patient sued the manufacturer for failure to warn.",
+    "call": "Is the manufacturer likely liable to the patient for failure to warn?",
+    "choices": {
+      "A": "Yes, because a manufacturer of a prescription drug must warn the patient directly on the product label regardless of any warning given to the prescribing physician.",
+      "B": "No, because the patient's own physician was negligent in failing to pass along the warning to her.",
+      "C": "Yes, because the crash while driving was outside the scope of risks the manufacturer's warning was intended to prevent.",
+      "D": "No, because the manufacturer satisfied its duty to warn by adequately informing the prescribing physician, who serves as a learned intermediary between the manufacturer and the patient."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Misstates the rule for prescription drugs — under the learned intermediary doctrine, the manufacturer's duty to warn runs to the prescribing physician, not directly to the patient, because the physician is positioned to evaluate risks and communicate them.",
+      "B": "The physician's potential negligence toward the patient is a separate malpractice question and doesn't establish or negate the manufacturer's own duty; it isn't the reason the manufacturer avoids failure-to-warn liability here.",
+      "C": "Incorrectly narrows the scope of risk — dizziness leading to a driving accident is squarely within the type of harm the dizziness warning was meant to prevent, so this isn't a scope-of-risk problem.",
+      "D": "Correct — the learned intermediary doctrine discharges a prescription drug manufacturer's duty to warn once it adequately informs the prescribing physician, shifting responsibility for patient communication to the physician."
+    },
+    "trap": "The trap is choice (A): assuming prescription drug manufacturers must always warn the end consumer directly, the way over-the-counter product manufacturers must — missing the learned intermediary doctrine's distinct rule for prescription medications."
+  },
+  {
+    "id": "torts-inttort-001",
+    "subject": "Torts",
+    "subtopic": "Intentional Torts & Defenses",
+    "tier": "MED",
+    "stem": "During a heated argument over a spilled drink in a crowded bar, one patron drew back his arm and threw a punch at another patron, intending to hit him squarely in the face. The intended target saw the punch coming and ducked out of the way at the last second, and the punch instead sailed past him and struck a bystander who was standing nearby waiting to order a drink, breaking the bystander's nose and knocking him to the floor. The patron who threw the punch had no intent to touch the bystander in any way and had not even realized, given the crowd, that the bystander was standing close enough to be hit. The bystander sued the patron who threw the punch for battery.",
+    "call": "Is the patron who threw the punch liable to the bystander for battery?",
+    "choices": {
+      "A": "Yes, because the intent to cause a harmful contact with the intended target transfers to the bystander who was actually struck.",
+      "B": "No, because the patron never intended to make any contact with the bystander.",
+      "C": "No, because battery requires that the defendant intend to cause contact with the specific person actually harmed.",
+      "D": "Yes, but only if the patron should have realized the bystander was standing close enough to be struck."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct — transferred intent applies both between torts and between victims; the intent to commit battery against the intended target transfers to the unintended victim actually struck, so the identity mismatch is not a defense.",
+      "B": "This is the intuitive but incorrect answer — it is exactly what transferred intent overrides, since actual intent to touch the plaintiff specifically is not required.",
+      "C": "Misstates the intent requirement — battery requires only intent to cause the contact (or apprehension of it), not intent to contact that specific plaintiff, and transferred intent independently forecloses this argument.",
+      "D": "Imports a negligence-style foreseeability requirement into an intentional tort; transferred intent battery does not require the defendant to have foreseen striking the actual victim."
+    },
+    "trap": "The trap is choices (B) and (C), both appealing to the intuition that you can't batter someone you didn't mean to touch. That intuition is exactly what transferred intent overrides — the question rewards recognizing that intent to commit the tort transfers automatically to an unintended victim."
+  },
+  {
+    "id": "torts-inttort-002",
+    "subject": "Torts",
+    "subtopic": "Intentional Torts & Defenses",
+    "tier": "MED",
+    "stem": "A homeowner confronted a trespasser who had wandered onto his porch late at night and appeared to be trying the front door handle, rattling it as if testing whether it was locked. The trespasser was unarmed, made no threatening gestures, and said nothing when the startled homeowner flipped on the porch light and shouted at him to leave the property immediately. The trespasser turned without responding and began walking away slowly down the front path toward the street, moving at an ordinary pace with his hands visible at his sides. Rather than simply watching him go or calling the police, the homeowner grabbed a metal flashlight from just inside the doorway, ran up behind the retreating trespasser, and struck him twice in the back of the head, fracturing his skull and causing a serious brain injury. The trespasser sued the homeowner for battery, and the homeowner raised self-defense and defense of property as his only asserted defenses at trial.",
+    "call": "Is the homeowner's self-defense claim likely to succeed?",
+    "choices": {
+      "A": "Yes, because a landowner may use reasonable force to eject a trespasser who has not yet left the property.",
+      "B": "No, because the force used was excessive in relation to any threat posed, and the trespasser no longer posed a threat once he began leaving.",
+      "C": "No, because self-defense is never available against an unarmed trespasser.",
+      "D": "Yes, because deadly force is always justified to repel a nighttime intrusion onto a homeowner's property."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Conflates the privilege to use reasonable force to eject a trespasser with the far greater force actually used here; even that privilege requires the force be reasonable and necessary, which striking a retreating, unarmed, non-threatening person with a flashlight is not.",
+      "B": "Correct — self-defense and defense-of-property privileges are limited to force reasonably necessary to address an actual or apparent threat; once the trespasser was unarmed, non-threatening, and retreating, no threat justified force capable of causing serious injury.",
+      "C": "Overstates the rule — self-defense can apply against an unarmed person if there is a reasonable apprehension of harmful contact, but that's not why this defense fails; it fails because the force used was excessive and any threat had already passed.",
+      "D": "Misstates the law — serious or deadly force is privileged only in response to a genuine threat of serious harm, not automatically for any nighttime property intrusion, and certainly not against a retreating, unarmed trespasser."
+    },
+    "trap": "The trap is choice (D): invoking an absolutist 'protect your home at night' rule that overstates how much force a homeowner may use. The actual doctrine still requires proportionality to an active, genuine threat, which had already dissipated once the trespasser retreated unarmed."
+  },
+  {
+    "id": "torts-strictliab-001",
+    "subject": "Torts",
+    "subtopic": "Strict Liability",
+    "tier": "MED",
+    "stem": "A licensed demolition company used carefully measured charges of dynamite to bring down an old six-story building in a densely developed urban area. Before the blast, the company obtained all required municipal permits, hired a structural engineer to calculate the charge size, and followed every applicable safety regulation governing urban blasting operations, including notifying nearby property owners in advance. Despite these precautions, the detonation caused ground vibrations that traveled farther than typical for a blast of that size and type, cracking the foundation of a house located two full blocks away. An engineering consultant later confirmed that the distance and severity of the damage were unusual compared to similar demolitions using comparable explosive quantities, though the consultant could not identify any specific error in the company's methodology. The homeowner, whose foundation now required extensive structural repair, sued the demolition company to recover the cost of fixing the damage caused by the vibrations.",
+    "call": "Is the demolition company liable to the homeowner?",
+    "choices": {
+      "A": "No, because the company exercised reasonable care and complied with all applicable safety regulations.",
+      "B": "No, because the homeowner cannot recover unless the company was negligent in the manner it conducted the blasting.",
+      "C": "Yes, because blasting is an abnormally dangerous activity for which one who engages in it is strictly liable for resulting harm, regardless of the care exercised.",
+      "D": "Yes, but only if the homeowner can show the vibrations were a foreseeable consequence of a reasonable person's blasting operation."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "States a negligence-style defense that is irrelevant to strict liability; reasonable care and regulatory compliance do not excuse harm caused by an abnormally dangerous activity.",
+      "B": "Misstates the governing standard — strict liability, not negligence, applies to abnormally dangerous activities like blasting, so proof of negligent conduct is not required.",
+      "C": "Correct — blasting is a classic abnormally dangerous activity; those who engage in it are strictly liable for resulting physical harm to nearby property even when every precaution is taken.",
+      "D": "Imports a negligence-style foreseeability-of-conduct requirement that doesn't belong in strict liability analysis; what matters is that the type of harm falls within the risk that makes the activity abnormally dangerous, not whether a reasonable blaster would have foreseen this precise outcome."
+    },
+    "trap": "The trap is choice (A): the recurring 'but I was careful' defense that works in negligence but is irrelevant to strict liability for abnormally dangerous activities — the entire point of the doctrine is that due care is not a defense."
+  },
+  {
+    "id": "torts-strictliab-002",
+    "subject": "Torts",
+    "subtopic": "Strict Liability",
+    "tier": "MED",
+    "stem": "A privately owned zoo kept a full-grown Bengal tiger in an outdoor enclosure as part of its public exhibition of exotic animals, drawing hundreds of visitors each week. The enclosure featured reinforced fencing that exceeded state and industry safety standards for large-carnivore containment. During a severe overnight storm with high winds, the tiger discovered and repeatedly pushed against a latch on a service gate until the mechanism, weakened by the storm's force, gave way, allowing the animal to escape into a neighboring property. Once loose, the tiger mauled a gardener who was working there early the next morning, causing severe injuries. The zoo had no prior history of this or any other animal escaping its enclosures, and zoo staff had inspected the very latch that failed just one week earlier, finding it fully secure and functioning properly at that time. The gardener sued the zoo to recover for his injuries.",
+    "call": "Is the zoo liable to the gardener?",
+    "choices": {
+      "A": "Yes, because a keeper of a wild animal is strictly liable for harm caused by the animal's dangerous propensities, regardless of the precautions taken.",
+      "B": "No, because the zoo exercised reasonable care in maintaining and inspecting the enclosure.",
+      "C": "No, because the gardener was not on the zoo's own property when he was injured.",
+      "D": "Yes, but only because the zoo had actual knowledge that this particular tiger had dangerous propensities."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct — keepers of wild animals are strictly liable for harm caused by the animal's dangerous propensities to anyone injured, without regard to the precautions taken to prevent escape; reasonable care is not a defense.",
+      "B": "Describes a negligence-style defense that is irrelevant to strict liability for wild animals; the doctrine applies regardless of how careful the keeper was.",
+      "C": "Misstates the scope of liability — strict liability for a wild animal's dangerous propensities is not limited to injuries occurring on the keeper's own property, and extends to harm the escaped animal causes elsewhere.",
+      "D": "Misapplies the known-dangerous-propensity requirement, which governs domestic animals; a tiger is a wild animal as a matter of law, so strict liability attaches based on the species' inherently dangerous nature, without needing proof this individual animal previously showed dangerous behavior."
+    },
+    "trap": "The trap is choice (D): importing the domestic-animal rule (liability only upon proof of known dangerous propensities) into a wild-animal case, where liability attaches automatically based on the species' inherent nature regardless of the individual animal's history."
+  },
+  {
+    "id": "torts-vicarious-001",
+    "subject": "Torts",
+    "subtopic": "Vicarious Liability & Joint Tortfeasors",
+    "tier": "MED",
+    "stem": "A pizza delivery driver, employed full-time by a local pizzeria, picked up an order and set out to deliver it to a customer's house across town, following the route his GPS navigation app recommended. Partway through the trip, the driver noticed a shortcut through a quiet residential street that his own knowledge of the neighborhood told him would save about three minutes compared to the app's suggested route, so he turned onto it and continued driving directly toward the customer's address without stopping for any personal errands. While traveling down this residential street, still carrying the hot pizza toward its destination, he failed to stop at a marked stop sign and collided with another car, seriously injuring its driver. The injured driver later sued the pizzeria, arguing that it should be held liable for the collision under the theory of respondeat superior because the delivery driver was acting within the scope of his employment at the time.",
+    "call": "Is the pizzeria likely liable for the injured driver's harm?",
+    "choices": {
+      "A": "No, because the delivery driver deviated from his usual route, taking him outside the scope of his employment.",
+      "B": "No, because running a stop sign was an intentional violation of law that the pizzeria never authorized.",
+      "C": "Yes, because employers are strictly liable for all torts committed by employees during working hours.",
+      "D": "Yes, because taking a minor shortcut while still working toward completing the delivery was a slight deviation within the scope of employment, not an abandonment of it."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Overstates the significance of a minor route deviation — courts distinguish a slight 'detour' (still in scope) from a substantial 'frolic' (outside scope), and a three-minute shortcut taken while still actively completing an assigned delivery is a detour, not an abandonment of employment.",
+      "B": "Misunderstands respondeat superior — an employer can be vicariously liable for an employee's negligent conduct performed within the scope of employment even if it violates the law; the employer need not have authorized the specific unlawful act.",
+      "C": "Overstates the doctrine as absolute liability for anything occurring 'during working hours,' when the actual test is whether the conduct was within the scope of employment, which excludes a true frolic.",
+      "D": "Correct — a minor deviation made while still substantially furthering the employer's business remains within the scope of employment, unlike a significant departure for personal purposes, which would cut off vicarious liability."
+    },
+    "trap": "The trap is choice (A): treating any deviation from the 'usual route' as automatically outside the scope of employment. The actual test turns on the degree of the deviation — a slight detour versus a substantial frolic — not on whether the employee departed from routine at all."
+  },
+  {
+    "id": "torts-vicarious-002",
+    "subject": "Torts",
+    "subtopic": "Vicarious Liability & Joint Tortfeasors",
+    "tier": "MED",
+    "stem": "Two chemical factories, owned and operated by entirely different companies with no business relationship, sat on opposite banks of the same river roughly a mile apart. Acting completely independently and without any coordination, communication, or agreement between them, each factory discharged industrial pollutants into the river as part of its normal manufacturing process. Environmental testing later showed that each factory's discharge, considered on its own, was too dilute to have harmed the river's fish population. However, the two discharges combined downstream in concentrations that proved lethal, causing a massive fish kill that wiped out a commercial fishing operation's entire catch for the season. Despite extensive water-sampling and expert analysis, scientists testified that they could not reliably determine what percentage of the combined toxic concentration came from each individual factory's discharge. The fishing operation, having lost its season's income, sued both factories together seeking to recover its full economic losses.",
+    "call": "How is liability most likely to be allocated between the two factories?",
+    "choices": {
+      "A": "Each factory is liable only for the portion of harm scientifically attributable to its own discharge.",
+      "B": "Both factories are jointly and severally liable for the entire harm, because their independent acts combined to produce a single, indivisible injury that cannot reasonably be apportioned.",
+      "C": "Neither factory is liable, because there was no concerted action or agreement between them to pollute the river.",
+      "D": "Only the factory whose discharge volume was larger is liable, since it more likely contributed the greater share of harm."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Describes the correct rule for divisible harms with an ascertainable basis for apportionment, but these facts specify the harm cannot be apportioned, which triggers joint and several liability instead.",
+      "B": "Correct — when independent tortfeasors' acts combine to cause a single, indivisible harm that cannot reasonably be apportioned, each is jointly and severally liable for the entire harm, even absent any agreement or concerted action.",
+      "C": "Misstates the law — joint and several liability for an indivisible harm does not require concerted action or an agreement; it applies to independently acting tortfeasors whose separate acts combine to cause harm neither could have caused alone.",
+      "D": "Introduces an arbitrary volume-based rule with no basis in the doctrine; relative discharge volume is not the standard, and the facts state apportionment isn't possible at all."
+    },
+    "trap": "The trap is choice (C): assuming joint and several liability requires the defendants to have acted together or agreed to act. This confuses joint tortfeasors causing an indivisible harm (which can include independent actors) with concert of action (which does require agreement) — only the former is at issue here."
+  },
+  {
+    "id": "torts-defam-001",
+    "subject": "Torts",
+    "subtopic": "Defamation",
+    "tier": "LOW",
+    "stem": "A restaurant critic wrote in a widely read newspaper column that a local chef 'clearly has no idea what he's doing in a kitchen' and that his signature dish 'tastes like it was thrown together by someone who has never cooked professionally.' The chef, who had worked as a professional chef for fifteen years, sued the critic for defamation, alleging the statements damaged his professional reputation and caused a drop in reservations at his restaurant. The chef did not present evidence of any specific financial losses beyond the drop in reservations.",
+    "call": "Is the chef likely to prevail on his defamation claim?",
+    "choices": {
+      "A": "No, because statements of opinion about the quality of food or cooking can never form the basis of a defamation claim.",
+      "B": "No, because the chef failed to prove special damages, which are required in every defamation action.",
+      "C": "Yes, because the statements can reasonably be understood as asserting the chef lacks basic professional competence, which is defamatory per se and does not require proof of special damages.",
+      "D": "Yes, because any negative public statement about a person's profession automatically qualifies as defamation per se."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Overstates the opinion defense — pure opinion is protected, but a statement phrased as opinion that implies undisclosed defamatory facts, as here, can still be actionable; the label 'opinion' is not an automatic shield.",
+      "B": "Misstates the special damages requirement — statements impugning a person's competence in his trade or profession fall within a defamation per se category, for which damages are presumed and special damages need not be separately proven.",
+      "C": "Correct — accusations that a professional lacks basic competence in his trade fall into a traditional defamation per se category, for which the law presumes damages without requiring proof of specific pecuniary loss.",
+      "D": "Overstates the rule — not every negative professional statement is per se defamatory; the per se categories are limited (e.g., professional incompetence, crime, loathsome disease, unchastity), so this sweeping framing is inaccurate even though the specific facts here happen to qualify."
+    },
+    "trap": "The trap is choice (B): assuming defamation always requires proof of special, pecuniary damages. This misses that statements falling into the traditional defamation per se categories, including harm to one's trade or profession, dispense with that requirement and presume damages instead."
+  },
+  {
+    "id": "torts-privacy-001",
+    "subject": "Torts",
+    "subtopic": "Privacy Torts",
+    "tier": "LOW",
+    "stem": "A regional beverage company used a photograph of a well-known local marathon runner, taken by a freelance photographer at a public charity race, in a print advertisement promoting its new sports drink. The advertisement, which the company placed in regional magazines and on highway billboards throughout the area, included the runner's clearly recognizable face and her race bib number, and its text implied that she personally used and endorsed the product. The company never contacted the runner, never asked for her permission to use the photograph commercially, and never offered to pay her for the use of her image. The runner had never endorsed any beverage brand in her career and had, in fact, previously turned down several sponsorship offers from other companies because she preferred to keep her amateur running unaffiliated with any commercial product. After the ads appeared, she sued the beverage company, seeking damages for the unauthorized commercial use of her identity.",
+    "call": "What is the runner's best claim against the beverage company?",
+    "choices": {
+      "A": "Appropriation of likeness, because the company used her identifiable image for commercial advantage without her consent.",
+      "B": "Intrusion upon seclusion, because the company obtained and used a photograph of her without her knowledge.",
+      "C": "Public disclosure of private facts, because the advertisement revealed information about her running career to the public.",
+      "D": "Defamation, because the advertisement falsely implied she endorsed a product she does not support."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct — appropriation of likeness protects against the unauthorized commercial use of a person's identifiable name, image, or likeness for the defendant's advantage, exactly what occurred when the company used her recognizable photo in advertising without consent.",
+      "B": "Misapplies intrusion — that tort requires an offensive intrusion into a private matter, such as surveillance or prying, not the later commercial use of a photo lawfully taken at a public event by a third party.",
+      "C": "Misapplies public disclosure — that tort requires disclosure of private, non-public facts, but the runner's participation in a public marathon is not a private fact; the wrong here is commercial use of her image, not disclosure of a secret.",
+      "D": "The false endorsement implication overlaps somewhat with defamation, but appropriation of likeness is the better-fitting and more direct claim for unauthorized commercial use of an identifiable image, and defamation would additionally require proof the implied endorsement was reputationally harmful."
+    },
+    "trap": "The trap is choice (C): reflexively picking a privacy tort that sounds like it fits because the ad 'revealed' something about the runner — but public disclosure requires private facts, and running a public marathon is inherently public. The actual wrong is unauthorized commercial exploitation of her identity, which is appropriation."
+  },
+  {
+    "id": "torts-nuisance-001",
+    "subject": "Torts",
+    "subtopic": "Nuisance",
+    "tier": "LOW",
+    "stem": "A hog farm had operated in a rural area for twenty years, producing odors that carried across neighboring fields on windy days. Five years ago, a real estate developer built a residential subdivision on adjacent land that had previously been vacant, and homeowners moved in with full knowledge that the farm was operating nearby. Several homeowners have since sued the farm for private nuisance, alleging the odors substantially interfere with their ability to enjoy their yards and open windows. The farm operates using standard industry practices for odor control, and relocating would cost far more than the value of the affected homes combined.",
+    "call": "Is the hog farm's twenty-year operation and the homeowners' awareness of it when they moved in likely to bar their nuisance claim?",
+    "choices": {
+      "A": "Yes, because a plaintiff who moves into an area with knowledge of an existing use is always barred from bringing a nuisance claim against that use.",
+      "B": "Yes, because the farm's compliance with standard industry practices for odor control conclusively establishes that the interference is not unreasonable.",
+      "C": "No, because coming to the nuisance is only one factor a court weighs in the reasonableness balancing and does not automatically defeat an otherwise valid nuisance claim.",
+      "D": "No, because the relative cost of relocating the farm compared to the value of the homes is irrelevant to a private nuisance analysis."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Overstates the coming-to-the-nuisance doctrine — while relevant, it is not an automatic, complete bar to recovery under the majority approach; it is one factor in the reasonableness balancing test.",
+      "B": "Overstates the effect of industry-standard compliance — like custom evidence generally, it is relevant to reasonableness but is not conclusive, especially where the interference remains substantial.",
+      "C": "Correct — courts balance the gravity of the harm against the utility of the conduct, considering factors including who was there first, but coming to the nuisance does not automatically defeat the claim.",
+      "D": "Incorrectly excludes a relevant factor — the relative cost and utility of the defendant's operation compared to the harm is central to the reasonableness balancing in a private nuisance analysis, not irrelevant."
+    },
+    "trap": "The trap is choice (A): treating 'coming to the nuisance' as an absolute bar. Many examinees recall the phrase but not that it functions as one weighed factor in the overall reasonableness balancing test, not a categorical defense."
+  },
+  {
+    "id": "torts-misrep-001",
+    "subject": "Torts",
+    "subtopic": "Misrepresentation & Economic Torts",
+    "tier": "LOW",
+    "stem": "An accounting firm prepared an audited financial statement for a manufacturing company, negligently overstating the company's assets due to a careless failure to verify inventory records. The manufacturing company provided the audited statement to a bank as part of a loan application, which the accounting firm knew would happen, since audits of this kind are routinely used to secure financing. Relying on the statement, the bank extended a large loan. The manufacturing company later went bankrupt, the assets were far less than reported, and the bank was unable to recover the loan amount. The bank sued the accounting firm for negligent misrepresentation.",
+    "call": "Is the bank likely to prevail against the accounting firm?",
+    "choices": {
+      "A": "No, because the accounting firm owed no duty of care to the bank, since there was no contractual privity between them.",
+      "B": "Yes, because the accounting firm knew the audit would be used by a lender for financing purposes, placing the bank within the limited class of persons to whom the firm owed a duty of care.",
+      "C": "No, because negligent misrepresentation claims are available only to parties in a fiduciary relationship with the defendant.",
+      "D": "Yes, because any party who foreseeably relies on a negligently prepared financial statement may recover, regardless of whether the defendant knew of that reliance."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Overstates the privity requirement — while courts historically limited negligent misrepresentation liability along something like a privity line, the modern majority rule extends the duty beyond strict privity to a known or intended class of relying third parties, which fits the bank here.",
+      "B": "Correct — negligent misrepresentation liability to third parties is generally limited to persons or a class of persons the defendant knew or should have known would receive and rely on the information for the type of transaction that occurred, which matches the bank's use of the audit for a loan.",
+      "C": "Misstates the law — a fiduciary relationship is not required for negligent misrepresentation; the duty can run to non-fiduciary third parties within the foreseen class of reliance, as here.",
+      "D": "Overstates the scope of duty — negligent misrepresentation is deliberately narrower than ordinary negligence and does not extend to any foreseeable relier; it is limited to a known or intended class of persons and transactions, unlike broader foreseeability-based negligence duties."
+    },
+    "trap": "The trap is choice (D): importing an ordinary negligence 'foreseeable plaintiff' standard into negligent misrepresentation, which actually uses a narrower 'known or intended class' limitation on duty to third parties — a deliberate policy limit to avoid indeterminate liability for economic loss."
+  }
+]

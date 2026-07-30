@@ -1,0 +1,420 @@
+[
+  {
+    "id": "evidence-relevance-403-001",
+    "subject": "Evidence",
+    "subtopic": "Relevance & 403",
+    "tier": "HIGH",
+    "stem": "A defendant was charged with murder after his wife was found dead in their home from a single gunshot wound to the head. The defendant admitted at trial that he shot his wife but claimed the gun discharged accidentally during a struggle over the weapon. The medical examiner testified about the cause and manner of death based on the autopsy. The prosecution then sought to introduce eight color photographs taken during the autopsy showing the wound track, powder burns, and the position of internal organs after dissection. The defense objected, arguing the photographs were unnecessary because the defendant did not dispute that his wife died from the gunshot wound and the medical examiner's testimony alone was sufficient. The prosecution responded that the photographs would help the jury understand testimony about the bullet's trajectory, which bore on whether the shooting was accidental or intentional.",
+    "call": "Should the court admit the photographs?",
+    "choices": {
+      "A": "No, because the defendant's stipulation to the cause of death renders the photographs irrelevant.",
+      "B": "Yes, because the photographs illustrate bullet trajectory relevant to intent and their probative value is not substantially outweighed by unfair prejudice.",
+      "C": "No, because photographs of autopsy dissection are inherently more prejudicial than probative as a matter of law.",
+      "D": "Yes, because relevant evidence is admissible unless it is the sole basis for the verdict."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Incorrect. Relevance does not depend on whether an element is contested; the prosecution may still prove intent through demonstrative evidence under FRE 401. The narrow stipulation rule of Old Chief v. United States applies mainly to prior-conviction status evidence, not to disputed elements like intent or accident.",
+      "B": "Correct. The photographs are probative of trajectory and intent, and nothing on these facts (e.g., an excessive number of images or staged content) shows unfair prejudice substantially outweighs that value under FRE 403.",
+      "C": "Incorrect. FRE 403 requires individualized, case-by-case balancing; there is no categorical rule excluding autopsy photographs merely because they are graphic.",
+      "D": "Incorrect. This misstates the FRE 403 standard, which asks whether unfair prejudice substantially outweighs probative value, not whether the evidence is the sole basis for a verdict."
+    },
+    "trap": "A half-prepared examinee sees 'defendant admitted the shooting' and assumes the cause-of-death photos become irrelevant once stipulated, confusing this with the narrow Old Chief rule limited to prior-conviction status evidence. The prosecution may still prove intent and manner through relevant, non-cumulative evidence, subject only to FRE 403 balancing."
+  },
+  {
+    "id": "evidence-relevance-403-002",
+    "subject": "Evidence",
+    "subtopic": "Relevance & 403",
+    "tier": "HIGH",
+    "stem": "A pedestrian was struck by a car while crossing at an unmarked intersection with a broken traffic signal. She sued the city, alleging the intersection was unreasonably dangerous. Two weeks after the accident, the city installed a new traffic signal with pedestrian countdown timers at the intersection. At trial, the city argued the intersection was reasonably safe as designed and that no additional signal was necessary given the traffic volume there. The pedestrian sought to introduce evidence of the post-accident signal installation, arguing it was relevant to whether a safer design was feasible, since the city had disputed feasibility rather than simply denying general negligence. The city objected, arguing that evidence of the new signal was barred as a subsequent remedial measure and would improperly suggest the city was negligent for not installing it sooner.",
+    "call": "Is evidence of the new traffic signal admissible?",
+    "choices": {
+      "A": "No, because subsequent remedial measures are never admissible to prove negligence in any circumstance.",
+      "B": "Yes, because subsequent remedial measures are always admissible against government defendants in premises cases.",
+      "C": "No, because the pedestrian must first prove the city owned the intersection before offering the evidence.",
+      "D": "Yes, because the city controverted feasibility of precautionary measures, triggering an exception to the exclusion."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Incorrect. FRE 407 bars subsequent remedial measures to prove negligence, but the rule has recognized exceptions, including feasibility of precautionary measures when controverted; an absolute 'never' misstates the rule.",
+      "B": "Incorrect. FRE 407 applies regardless of whether the defendant is a government entity; there is no blanket exception for government defendants in premises cases.",
+      "C": "Incorrect. Ownership or control of the intersection is not disputed on these facts and is not a precondition to the feasibility exception under FRE 407.",
+      "D": "Correct. By arguing that a safer design was not necessary or feasible, the city put feasibility of precautionary measures in issue, opening the door to the subsequent remedial measure under the exception recognized in FRE 407."
+    },
+    "trap": "The trap is treating FRE 407 as an absolute bar. When a defendant disputes feasibility, not just general due care, the evidence becomes admissible for that limited purpose, and a well-prepared examinee must recognize the city's design-adequacy argument as controverting feasibility rather than simply denying negligence."
+  },
+  {
+    "id": "evidence-character-habit-001",
+    "subject": "Evidence",
+    "subtopic": "Character Evidence & Habit",
+    "tier": "HIGH",
+    "stem": "A truck driver was involved in a collision at a rural intersection controlled by a stop sign. The other driver sued, alleging the truck driver ran the stop sign without stopping. At trial, the truck driver sought to testify that for the three years he had driven that same delivery route, he stopped completely at that particular stop sign every single day before proceeding, a practice he followed regardless of traffic conditions and could not recall ever varying. Three coworkers who occasionally rode along with him were prepared to testify to the same routine. The plaintiff objected that this testimony was inadmissible character evidence offered to show the truck driver was a careful person who therefore probably was not negligent on the day of the accident.",
+    "call": "Should the court admit the testimony?",
+    "choices": {
+      "A": "Yes, because it describes a specific, regular response to a particular situation admissible as habit.",
+      "B": "No, because character evidence may not be used to prove conduct on a particular occasion.",
+      "C": "Yes, but only if corroborated by an eyewitness to the actual collision.",
+      "D": "No, because habit evidence requires expert testimony to establish a consistent practice."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. FRE 406 allows evidence of a person's habit, a specific, semi-automatic response to a particular repeated situation, to prove conduct in conformity on a specific occasion, without corroboration or an eyewitness to the event itself.",
+      "B": "Incorrect. This states the general character-propensity rule of FRE 404(a), but the testimony here is habit, not character; habit evidence is treated differently and is admissible for exactly this purpose under FRE 406.",
+      "C": "Incorrect. FRE 406 does not require corroboration by an eyewitness to the collision before habit evidence may be admitted.",
+      "D": "Incorrect. Lay witnesses, including the actor himself, may testify to habit; expert testimony is not required to establish a consistent practice."
+    },
+    "trap": "The trap is the surface resemblance to inadmissible propensity character evidence ('careful person'). The distinguishing feature is specificity and regularity tied to a particular recurring situation, which converts the testimony into admissible habit evidence under FRE 406 rather than barred character evidence under FRE 404(a)."
+  },
+  {
+    "id": "evidence-character-habit-002",
+    "subject": "Evidence",
+    "subtopic": "Character Evidence & Habit",
+    "tier": "HIGH",
+    "stem": "A defendant was charged with aggravated battery after a bar fight. He claimed he acted in self-defense because the alleged victim attacked him first. At trial, defense counsel called a witness who testified, based on the victim's reputation in the community, that the victim was known as a violent and aggressive person. On cross-examination, the prosecutor asked the witness whether she had heard that the victim had been arrested twice for disorderly conduct, in order to test the basis for her reputation testimony. Defense counsel objected that the question was improper impeachment through specific instances of conduct, since specific instances could not have been offered on direct examination to prove the victim's character trait.",
+    "call": "Should the court permit the prosecutor's question?",
+    "choices": {
+      "A": "No, because specific instances of conduct may never be inquired into on cross-examination of a character witness.",
+      "B": "No, because the arrests did not result in convictions and are therefore inadmissible.",
+      "C": "Yes, because once a reputation witness is offered, cross-examination may test her knowledge with specific instances.",
+      "D": "Yes, because the prosecution may always introduce specific instances of the victim's misconduct to rebut a self-defense claim."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Incorrect. FRE 405(a) permits inquiry into relevant specific instances of conduct on cross-examination of a reputation or opinion witness to test the basis of that testimony, even though such instances could not be proved on direct.",
+      "B": "Incorrect. A conviction is not required; the question tests the witness's knowledge of the victim's reputation, and an arrest may properly be inquired about if the examiner has a good-faith basis for asking.",
+      "C": "Correct. Under FRE 405(a), cross-examination of a character witness may probe specific instances of conduct relevant to the trait testified about, to test the witness's basis of knowledge, a different rule than the direct-examination limitation.",
+      "D": "Incorrect. This overstates the rule; specific instances come in only through cross-examination of a character witness to test her knowledge, not as freestanding substantive evidence the prosecution may offer on direct."
+    },
+    "trap": "The trap is conflating the direct-examination limitation (reputation or opinion only) with the cross-examination rule, which does allow specific-instance inquiry to test the witness's basis of knowledge. Many examinees wrongly extend the direct-exam restriction to bar all specific-instance questions entirely."
+  },
+  {
+    "id": "evidence-other-acts-001",
+    "subject": "Evidence",
+    "subtopic": "Other Acts (404(b))",
+    "tier": "HIGH",
+    "stem": "A defendant was charged with robbing a credit union using a distinctive method: he wore a green surgical mask, handed the teller a note demanding 'unmarked twenties only,' and exited through a rear stairwell rather than the front door. The defendant denied being the robber and claimed mistaken identity, noting that no witness could identify his face. The prosecution sought to introduce evidence that the defendant had committed a robbery at a different bank eighteen months earlier using the identical method: a green surgical mask, a note demanding unmarked twenties, and an exit through a rear stairwell. The defendant had been convicted of that earlier robbery. The defense objected that the evidence was inadmissible propensity evidence merely showing he was a person who robs banks.",
+    "call": "Is evidence of the earlier robbery admissible?",
+    "choices": {
+      "A": "No, because a prior conviction may only be used to impeach the defendant's credibility if he testifies.",
+      "B": "Yes, because the distinctive shared method is probative of identity apart from general propensity.",
+      "C": "No, because propensity evidence is barred regardless of any non-character purpose offered.",
+      "D": "Yes, because any prior conviction for the same type of crime is automatically admissible."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Incorrect. This describes FRE 609 impeachment, a different use of prior convictions; the prosecution is not impeaching the defendant's credibility here but offering the earlier crime for a substantive, non-character purpose.",
+      "B": "Correct. FRE 404(b) bars evidence of other crimes to prove propensity but permits it for other purposes such as identity, particularly where a shared method is so distinctive that it marks both acts as the handiwork of the same person.",
+      "C": "Incorrect. FRE 404(b)(2) expressly permits other-act evidence for non-propensity purposes like identity, motive, or knowledge; the rule bars only the propensity inference, not every use of the evidence.",
+      "D": "Incorrect. There is no automatic admissibility rule; FRE 404(b) still requires a proper non-propensity purpose, and the evidence remains subject to FRE 403 balancing."
+    },
+    "trap": "The trap is stopping at 'this is a prior conviction for a similar crime' and assuming it is barred propensity evidence. The distinctive, signature-like similarity between the two crimes is what elevates the evidence into permissible identity evidence under FRE 404(b), a distinction examinees miss when they don't require genuine distinctiveness beyond mere similarity."
+  },
+  {
+    "id": "evidence-other-acts-002",
+    "subject": "Evidence",
+    "subtopic": "Other Acts (404(b))",
+    "tier": "HIGH",
+    "stem": "A defendant was charged with mail fraud for selling counterfeit designer watches to online customers. His defense was that he genuinely believed the watches were authentic and did not knowingly deceive anyone. The prosecution sought to introduce evidence that two years earlier, the defendant had sold counterfeit designer handbags and, when a purchaser confronted him, admitted in a recorded phone call that he knew the handbags were fake. The prosecution argued this evidence proved the defendant's knowledge and absence of mistake regarding the watches. Defense counsel conceded the evidence fit within a recognized non-propensity purpose but argued the court still needed to weigh the risk that the jury would use it to conclude the defendant was simply a dishonest person prone to fraud.",
+    "call": "How should the court proceed in deciding whether to admit the evidence?",
+    "choices": {
+      "A": "Admit it automatically, because evidence fitting a 404(b) purpose is admissible without further inquiry.",
+      "B": "Exclude it automatically, because prior fraudulent conduct is inherently too prejudicial to admit.",
+      "C": "Admit it only if the earlier conduct resulted in a criminal conviction.",
+      "D": "Weigh its probative value on knowledge against the risk of unfair prejudice before admitting it."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Incorrect. Fitting a proper non-propensity purpose under FRE 404(b)(2) is necessary but not sufficient; the evidence remains subject to the FRE 403 balancing the defense correctly identified.",
+      "B": "Incorrect. There is no per se exclusion of prior fraud evidence; exclusion is not automatic and depends on individualized FRE 403 balancing.",
+      "C": "Incorrect. A conviction is not required for other-act evidence under FRE 404(b); the court may consider uncharged or unconvicted conduct so long as sufficient evidence supports a finding the act occurred.",
+      "D": "Correct. Even where evidence satisfies a permitted non-propensity purpose such as knowledge or absence of mistake under FRE 404(b)(2), the court must still conduct the FRE 403 balancing test before admitting it."
+    },
+    "trap": "The trap is treating identification of a valid 404(b) purpose as the end of the analysis. Examinees often forget that clearing the propensity bar only opens the door to the FRE 403 balancing step, which remains a separate and necessary gatekeeping requirement."
+  },
+  {
+    "id": "evidence-hearsay-nonhearsay-001",
+    "subject": "Evidence",
+    "subtopic": "Hearsay — Non-Hearsay & Exemptions",
+    "tier": "HIGH",
+    "stem": "A pedestrian sued a property owner after slipping on a wet floor in the lobby of an office building. At trial, the property owner testified that, ten minutes before the fall, he told the building's janitor, 'Put up the yellow caution cones near the entrance because the floor is wet from the rain.' The property owner offered his own statement not to prove that the floor was actually wet, but to show that he had taken reasonable steps to warn of the hazard, in response to the pedestrian's claim that the owner was negligent for failing to warn visitors of the condition. The pedestrian's attorney objected that the statement was inadmissible hearsay because the property owner was essentially testifying to his own out-of-court statement to prove the truth of what it asserted.",
+    "call": "Should the court overrule the hearsay objection?",
+    "choices": {
+      "A": "Yes, because the statement is offered to show notice and that a warning was given, not for the truth of the matter asserted.",
+      "B": "Yes, because a party's own statement offered by that party is admissible as a statement against interest.",
+      "C": "No, because a declarant cannot offer his own out-of-court statement through his own testimony.",
+      "D": "No, because instructions to an employee are inadmissible hearsay regardless of the purpose offered."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. The statement is relevant simply because it was made, to show a warning was issued and steps were taken, not to prove the floor was actually wet; because it is not offered for its truth, it is not hearsay at all under FRE 801(c).",
+      "B": "Incorrect. A statement against interest under FRE 804(b)(3) requires the declarant's unavailability and a statement contrary to interest at the time made; this instruction was not against the owner's interest when spoken, and the owner is available and testifying.",
+      "C": "Incorrect. No rule bars a declarant from testifying to his own prior out-of-court statement; the relevant question is always whether the statement is hearsay, which turns on the purpose for which it is offered, not who is offering it.",
+      "D": "Incorrect. Instructions or directives are not barred categorically; here the statement is non-hearsay because it is offered for its effect, that a warning occurred, not its truth."
+    },
+    "trap": "The trap is assuming any out-of-court statement offered by its own speaker is automatically a hearsay problem needing an exception like statement against interest. The correct move is recognizing the statement is not offered for the truth of the matter asserted at all, making it non-hearsay by definition under FRE 801(c)."
+  },
+  {
+    "id": "evidence-hearsay-nonhearsay-002",
+    "subject": "Evidence",
+    "subtopic": "Hearsay — Non-Hearsay & Exemptions",
+    "tier": "HIGH",
+    "stem": "A customer sued a retail store after slipping on a spilled liquid near the dairy section. At trial, the customer sought to introduce testimony from another shopper who overheard a store stock clerk say to a coworker, immediately after the fall, 'I saw that spill twenty minutes ago and never mopped it up because I got busy with a delivery.' The clerk had since been fired for an unrelated reason and did not testify at trial. The store objected that the statement was inadmissible hearsay, arguing that only statements made by supervisors with authority to speak for the company could bind the store, and that the clerk's personal admission of fault could not be attributed to his employer.",
+    "call": "Is the clerk's statement admissible against the store?",
+    "choices": {
+      "A": "No, because the clerk lacked authority to make admissions on behalf of the store.",
+      "B": "No, because the clerk was no longer employed by the store at the time of trial.",
+      "C": "Yes, because it is an employee's statement on a matter within the scope of employment made during the employment relationship.",
+      "D": "Yes, because it qualifies as a co-conspirator statement made during and in furtherance of a common scheme."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Incorrect. FRE 801(d)(2)(D) does not require the employee to have speaking authority for the employer; it requires only that the statement concern a matter within the scope of employment and be made while the employment relationship existed.",
+      "B": "Incorrect. What matters is whether the clerk was employed when he made the statement, not whether he is still employed at the time of trial; his later firing for unrelated reasons is irrelevant to admissibility.",
+      "C": "Correct. The clerk's statement about the spill he was responsible for cleaning was made during his employment and concerned a matter within the scope of that employment, satisfying FRE 801(d)(2)(D), an admission attributable to the employer as an opposing party.",
+      "D": "Incorrect. There is no conspiracy or joint scheme here; FRE 801(d)(2)(E) requires a conspiracy and a statement in furtherance of it, which does not fit a routine negligence case."
+    },
+    "trap": "The trap is the store's argument conflating agent admissions under FRE 801(d)(2)(D), which need no speaking authority and no unavailability, with formal corporate admissions requiring an authorized spokesperson. Examinees who don't know the scope-of-employment standard often also wrongly assume post-employment termination strips the statement's admissibility."
+  },
+  {
+    "id": "evidence-hearsay-exceptions-001",
+    "subject": "Evidence",
+    "subtopic": "Hearsay — Exceptions",
+    "tier": "HIGH",
+    "stem": "Immediately following a two-car collision at an intersection, a bystander who had been walking nearby ran to the scene, saw the wreckage, and stood shaking for several minutes before a police officer arrived. When the officer asked what happened, the bystander, still visibly trembling and speaking in a rushed, disjointed voice about ninety seconds after witnessing the impact, exclaimed, 'The blue car ran the red light and slammed right into the other one!' The bystander was unavailable at trial due to a subsequent move overseas. The plaintiff offered the officer's testimony about the bystander's statement to prove the blue car ran the light. The defense objected on hearsay grounds, noting that the statement was made after the accident had already occurred and was not simultaneous with the collision itself.",
+    "call": "Is the bystander's statement admissible?",
+    "choices": {
+      "A": "No, because the statement was not made simultaneously with the event it described.",
+      "B": "Yes, because it was made while the bystander was still under the stress of the startling collision.",
+      "C": "No, because the bystander's unavailability at trial was not established with sufficient proof.",
+      "D": "Yes, because a present sense impression allows a short lapse between the event and the statement."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Incorrect. This states the contemporaneity requirement for present sense impressions, an inapplicable exception here; excited utterance, which fits these facts, tolerates a lapse of time so long as the declarant remains under the stress of the startling event.",
+      "B": "Correct. The bystander's statement, made while still trembling and speaking in a rushed manner about the collision she had just witnessed, qualifies as an excited utterance under FRE 803(2), which does not require strict contemporaneity, only that the stress of the event persisted.",
+      "C": "Incorrect. Excited utterance, unlike some hearsay exceptions, does not require the declarant to be unavailable; her availability status is simply irrelevant to this exception.",
+      "D": "Incorrect. A present sense impression under FRE 803(1) requires the statement to be made while perceiving the event or immediately thereafter; the bystander did not perceive the collision itself, and the facts better fit excited utterance's more forgiving timing standard."
+    },
+    "trap": "The trap is picking present sense impression because the statement came relatively soon after the event, without noticing the declarant did not perceive the collision as it happened and was still visibly under stress, facts that push the analysis to excited utterance rather than present sense impression's strict immediacy requirement."
+  },
+  {
+    "id": "evidence-hearsay-exceptions-002",
+    "subject": "Evidence",
+    "subtopic": "Hearsay — Exceptions",
+    "tier": "HIGH",
+    "stem": "A woman was shot during a home invasion and rushed to the hospital, where she was stabilized in surgery. Twelve hours later, still hospitalized, a nurse informed her that she had developed a severe infection and might not survive. Believing she was about to die from the infection, the woman calmly told the nurse, 'My ex-boyfriend is the one who shot me, he'd been threatening me for weeks.' She ultimately recovered from both the gunshot wound and the infection. Eight months later, before the defendant's trial, she suffered an unrelated stroke that left her permanently unable to testify. The defendant was charged with attempted murder, since the woman had survived. At trial, the prosecution offered the nurse's testimony about the woman's statement, and the defense objected on hearsay grounds.",
+    "call": "Is the nurse's testimony about the woman's statement admissible?",
+    "choices": {
+      "A": "No, because a dying declaration requires that the declarant actually die from the injury described in the statement.",
+      "B": "Yes, because the declarant believed death was imminent and is now unavailable to testify at trial.",
+      "C": "Yes, because the statement was made under the continuing stress of the startling home invasion and shooting.",
+      "D": "No, because the exception applies only to homicide prosecutions and civil cases, and this defendant is charged with attempted murder."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Incorrect. FRE 804(b)(2) requires only a belief that death was imminent when the statement was made; actual death is not required, and the woman's ultimate survival does not itself defeat the exception.",
+      "B": "Incorrect, though close. Belief of imminent death and current unavailability are indeed elements of FRE 804(b)(2), but the rule further limits the exception to homicide prosecutions and civil cases; an attempted murder charge, where the victim survived, is neither, so the exception fails regardless of how well those other elements are met.",
+      "C": "Incorrect. FRE 803(2) requires the statement to be made while the declarant remained under the stress of the startling event; twelve hours had passed, and the calm statement was prompted by a new stressor, the infection diagnosis, not the immediate shock of the shooting.",
+      "D": "Correct. FRE 804(b)(2) limits the dying declaration exception to homicide prosecutions and civil cases. Because the victim survived and the defendant is charged with attempted murder rather than homicide, the exception is categorically unavailable regardless of the declarant's belief in her impending death or her current unavailability."
+    },
+    "trap": "The trap is verifying the belief-of-imminent-death and unavailability elements and stopping there. FRE 804(b)(2)'s little-known scope limitation, homicide prosecutions and civil cases only, knocks out the exception even when every other element is textbook-perfect, a distinction examinees who only memorize 'belief of impending death' consistently miss."
+  },
+  {
+    "id": "evidence-impeachment-001",
+    "subject": "Evidence",
+    "subtopic": "Impeachment & Rehabilitation",
+    "tier": "HIGH",
+    "stem": "A defendant charged with burglary testified in his own defense, denying any involvement. On cross-examination, the prosecution sought to impeach him with evidence that four years earlier he had been convicted of aggravated assault, a felony punishable by more than one year in prison that did not involve any element of dishonesty or false statement. Defense counsel objected, arguing that admitting the conviction would unfairly suggest to the jury that the defendant was a violent person likely to have committed the burglary. The prosecution argued that felony convictions are always admissible to impeach any witness who chooses to testify, regardless of the nature of the underlying crime.",
+    "call": "What standard governs whether the conviction may be used to impeach the defendant?",
+    "choices": {
+      "A": "The conviction is admissible only if its probative value outweighs its prejudicial effect to the defendant.",
+      "B": "The conviction is automatically admissible because it is a felony punishable by more than one year.",
+      "C": "The conviction is inadmissible because aggravated assault does not involve dishonesty or false statement.",
+      "D": "The conviction is admissible only if the prosecution first proves the defendant has no other felony convictions."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Under FRE 609(a)(1)(B), a felony conviction not involving dishonesty or false statement, when used to impeach a criminal defendant specifically, is admissible only if the probative value outweighs its prejudicial effect to that defendant, a heightened, defense-favorable balancing test different from ordinary FRE 403.",
+      "B": "Incorrect. This ignores the special balancing requirement that applies when the witness being impeached is the criminal defendant; automatic admissibility describes only crimen falsi convictions under FRE 609(a)(2), not ordinary felonies.",
+      "C": "Incorrect. Convictions lacking a dishonesty element are not automatically inadmissible; they may still be used to impeach under the balancing track of FRE 609(a)(1), just not the automatic track reserved for crimen falsi offenses.",
+      "D": "Incorrect. FRE 609 imposes no such threshold requirement about the defendant's other convictions before admitting a qualifying conviction."
+    },
+    "trap": "The trap is applying ordinary FRE 403, where prejudice must substantially outweigh probative value and ties favor admission, instead of recognizing that FRE 609(a)(1)(B) flips and heightens the test specifically for a testifying criminal defendant, requiring probative value to outweigh prejudice."
+  },
+  {
+    "id": "evidence-impeachment-002",
+    "subject": "Evidence",
+    "subtopic": "Impeachment & Rehabilitation",
+    "tier": "HIGH",
+    "stem": "A witness testified for the plaintiff in a personal injury trial that the traffic light was red for the defendant driver at the time of the collision. On cross-examination, defense counsel asked the witness whether she had told a claims adjuster three days after the accident that she 'did not actually see the color of the light.' The witness denied ever saying that. Defense counsel did not ask the witness any further questions about the statement but later sought to call the claims adjuster to testify that the witness had, in fact, told him she never saw the light's color. Plaintiff's counsel objected that the claims adjuster's testimony was inadmissible because the witness had already denied the statement and the matter was collateral.",
+    "call": "Should the court permit the claims adjuster's testimony?",
+    "choices": {
+      "A": "No, because extrinsic evidence of a prior inconsistent statement is never admissible after the witness denies it.",
+      "B": "No, because the adjuster's statement was never reduced to a signed writing by the witness.",
+      "C": "Yes, because the statement is inconsistent with material testimony and the witness has already had a chance to address it.",
+      "D": "Yes, because impeachment by prior inconsistent statement never requires a foundation on cross-examination."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Incorrect. This overstates the rule; FRE 613(b) allows extrinsic evidence of a prior inconsistent statement so long as the witness is afforded an opportunity to explain or deny it, the opposing party may examine her about it, and the matter is not collateral. A denial does not itself bar extrinsic proof.",
+      "B": "Incorrect. Nothing in FRE 613 requires the prior statement to have been in a signed writing; an oral statement to a claims adjuster is a proper basis for impeachment by prior inconsistent statement.",
+      "C": "Correct. Because whether the witness actually saw the light is material to the case rather than collateral, and because the witness was already confronted with the statement and denied it, extrinsic evidence of the inconsistency is admissible under FRE 613(b).",
+      "D": "Incorrect. While FRE 613(a) does not require disclosing the statement's contents before cross-examining the witness about it, extrinsic evidence still requires that the witness be given an opportunity to explain or deny it; that foundation was satisfied here, but the premise that none is ever required is wrong."
+    },
+    "trap": "The trap is assuming a flat denial on cross-examination automatically forecloses extrinsic proof, or confusing the collateral-matter bar, which does prevent extrinsic evidence on side issues, with this scenario, where the light color goes to the heart of liability, a material fact for which extrinsic impeachment is permitted."
+  },
+  {
+    "id": "evidence-opinion-expert-001",
+    "subject": "Evidence",
+    "subtopic": "Opinion & Expert Testimony",
+    "tier": "HIGH",
+    "stem": "A bystander witnessed a car swerve across three lanes of traffic before crashing into a guardrail. At trial, the bystander testified that, based on what she observed, the driver appeared to be intoxicated: his car weaved erratically, he had trouble maintaining a single lane, and his speech was slurred when she spoke with him after the crash. The bystander then further testified that, in her opinion, the driver's blood alcohol concentration at the time was approximately 0.15, a conclusion she based on comparing his behavior to a chart of typical intoxication symptoms she had once seen in a magazine article. Defense counsel objected to both portions of the testimony as improper opinion testimony from a lay witness.",
+    "call": "How should the court rule on the objections?",
+    "choices": {
+      "A": "Overrule both objections, because any witness may offer an opinion about apparent intoxication.",
+      "B": "Overrule the objection to the intoxication opinion but sustain the objection to the specific blood alcohol estimate.",
+      "C": "Sustain both objections, because intoxication may only be established through expert toxicology testimony.",
+      "D": "Sustain the objection to the intoxication opinion but overrule the objection to the blood alcohol estimate."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Incorrect. While lay opinion about apparent intoxication is proper, estimating a precise blood alcohol concentration from a magazine chart requires specialized knowledge outside ordinary experience, which FRE 701(c) excludes from lay opinion testimony.",
+      "B": "Correct. Under FRE 701, a lay witness may offer an opinion rationally based on her own perception that is helpful to understanding her testimony, such as the swerving and slurred speech; but a numeric blood alcohol estimate derived from outside technical material requires specialized knowledge that must come from a qualified expert under FRE 702.",
+      "C": "Incorrect. General lay opinion testimony about apparent intoxication based on personal observation is routinely admissible without an expert; expert toxicology testimony is not required for this common, everyday-experience-based opinion.",
+      "D": "Incorrect. This reverses the correct result; the intoxication opinion based on personal observation is the proper lay opinion, while the precise numeric estimate is the one requiring expert qualification."
+    },
+    "trap": "The trap is treating 'intoxication' as a single all-or-nothing category. A witness may rationally infer intoxication generally from her own senses under FRE 701, but a specific, chart-derived numeric estimate crosses into specialized knowledge under FRE 702 that a lay witness is not qualified to give."
+  },
+  {
+    "id": "evidence-opinion-expert-002",
+    "subject": "Evidence",
+    "subtopic": "Opinion & Expert Testimony",
+    "tier": "HIGH",
+    "stem": "In a products liability suit alleging that a chemical in a household cleaner caused the plaintiff's respiratory illness, the plaintiff's expert was a tenured professor of toxicology with over thirty years of experience and dozens of peer-reviewed publications in unrelated areas of toxicology. To reach her causation opinion in this case, however, she used a proprietary diagnostic method she had personally developed but never published, tested, or subjected to peer review, and for which no known error rate existed. The defendant moved to exclude her testimony, arguing the methodology was unreliable. The plaintiff responded that the expert's extensive credentials and decades of experience in the field of toxicology were more than sufficient to establish the reliability of her opinion.",
+    "call": "How should the court rule on the motion to exclude?",
+    "choices": {
+      "A": "Deny the motion, because an expert with such extensive credentials is presumed to use reliable methods.",
+      "B": "Deny the motion, because challenges to methodology go to weight, not admissibility, once a witness is qualified.",
+      "C": "Grant the motion, because the expert lacks a relevant advanced degree in the precise sub-field at issue.",
+      "D": "Grant the motion, because the methodology itself lacks testing, peer review, or a known error rate."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Incorrect. Impressive credentials establish only that the witness is qualified to testify as an expert; they do not substitute for the independent reliability inquiry into the methodology the expert actually used to reach her opinion.",
+      "B": "Incorrect. While some methodological disputes go to weight, threshold reliability of the underlying methodology is a gatekeeping admissibility question for the court, not merely a credibility issue left entirely to the jury; an untested, unreviewed, error-rate-free method can be excluded outright.",
+      "C": "Incorrect. The problem is not a mismatch between the expert's credentials and the subject matter; she is well-qualified generally. The flaw is that her specific methodology in this case was never tested or validated, a distinct reliability defect.",
+      "D": "Correct. Even a highly qualified expert's testimony must rest on a reliable methodology; the absence of testing, peer review, publication, or a known error rate are core reliability factors, and their absence here supports excluding the opinion regardless of the expert's credentials."
+    },
+    "trap": "The trap is equating a witness's impressive qualifications with reliable methodology. The two-step analysis under FRE 702 first asks whether the witness is qualified, then independently asks whether the methodology actually applied is reliable; sterling credentials cannot cure a novel, untested technique."
+  },
+  {
+    "id": "evidence-presentation-001",
+    "subject": "Evidence",
+    "subtopic": "Presentation of Evidence",
+    "tier": "MED",
+    "stem": "An accountant testified about her review of a company's expense ledgers from three years earlier. On direct examination, she was unable to recall the exact totals for a particular quarter. Plaintiff's counsel handed her a summary spreadsheet she had personally prepared at the time of her original review, and after looking at it silently for a moment, she stated, 'Now I remember, the total was $142,000.' She then set the spreadsheet aside and continued testifying from memory. Plaintiff's counsel moved to have the spreadsheet itself admitted and published to the jury as an exhibit. Defense counsel objected to admitting the spreadsheet as an exhibit.",
+    "call": "How should the court rule on the motion to admit the spreadsheet as an exhibit?",
+    "choices": {
+      "A": "Sustain the objection, because a writing used only to refresh a witness's present recollection is not received as an exhibit for the proponent.",
+      "B": "Overrule the objection, because any document a witness reviews on the stand is automatically admitted as evidence.",
+      "C": "Sustain the objection, because the spreadsheet is inadmissible hearsay with no applicable exception.",
+      "D": "Overrule the objection, because the witness's testimony independently authenticated the spreadsheet as a business record."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Under FRE 612, once a writing successfully refreshes a witness's present recollection and she testifies from that refreshed memory, the writing itself is not received as an exhibit by the party who used it to refresh; only the adverse party may choose to introduce it, typically for impeachment.",
+      "B": "Incorrect. Documents used to refresh recollection are not automatically admitted; FRE 612 specifically withholds the writing from becoming an exhibit at the proponent's request once it has served its refreshing function.",
+      "C": "Incorrect. The hearsay analysis is beside the point because the spreadsheet was used only to refresh recollection, not offered as substantive proof of its contents; the accountant testified from her own refreshed memory rather than reading the document into evidence.",
+      "D": "Incorrect. Because the witness testified from refreshed independent memory rather than reading from the document as a past recollection recorded, the business records exception is not the operative basis, and FRE 612 controls the exhibit question here, not authentication."
+    },
+    "trap": "The trap is confusing recorded recollection under FRE 803(5), where the document may be read into evidence but not received as an exhibit unless offered by an adverse party, with refreshing recollection under FRE 612, where memory is actually restored. Under either theory the exhibit doesn't go to the jury at the proponent's request, but examinees often think successful refreshing earns automatic admission of the prop itself."
+  },
+  {
+    "id": "evidence-confrontation-001",
+    "subject": "Evidence",
+    "subtopic": "Confrontation Clause",
+    "tier": "MED",
+    "stem": "A woman went to the police station two days after an altercation with her boyfriend and, in a calm, formal interview with a detective, described in detail how he had struck her during an argument. The interview was recorded and used to build a criminal case against the boyfriend for battery. By the time of trial, the woman refused to testify, and the prosecution successfully argued that her recorded statement qualified as an excited utterance exception to the hearsay rule given her demeanor during the interview. Defense counsel had never had any opportunity to cross-examine her about the statement. The defendant objected that admitting the recording, even if it fit a hearsay exception, would violate his constitutional rights.",
+    "call": "Should the court admit the recorded statement over the defendant's objection?",
+    "choices": {
+      "A": "Yes, because satisfying a firmly rooted hearsay exception is sufficient to overcome any confrontation objection.",
+      "B": "Yes, because the woman's unavailability alone satisfies the confrontation requirement regardless of prior cross-examination.",
+      "C": "No, because the statement was testimonial and the defendant never had a prior opportunity to cross-examine her.",
+      "D": "No, because recorded statements to police are always inadmissible under the confrontation clause."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Incorrect. Under Crawford v. Washington, fitting a hearsay exception, even a well-established one, does not satisfy the Confrontation Clause when the statement is testimonial; reliability under the hearsay rules is no longer the touchstone for testimonial statements.",
+      "B": "Incorrect. Unavailability is only half of the constitutional requirement; Crawford also requires that the defendant had a prior opportunity to cross-examine the declarant about the testimonial statement, which never occurred here.",
+      "C": "Correct. A formal police-station interview conducted after any emergency has ended is testimonial under Crawford and its progeny, and admitting it against the defendant violates the Confrontation Clause because he never had a prior opportunity to cross-examine the declarant, regardless of any hearsay exception the statement might satisfy.",
+      "D": "Incorrect. Not all statements to police are testimonial; statements made during an ongoing emergency, such as a 911 call describing an attack in progress, are generally non-testimonial under Davis v. Washington and remain subject only to ordinary hearsay analysis."
+    },
+    "trap": "The trap is stopping the analysis once a hearsay exception is satisfied. Crawford severed the historical link between hearsay reliability and the Confrontation Clause for testimonial statements, so even a rock-solid exception cannot save a testimonial, uncross-examined statement offered against a criminal defendant."
+  },
+  {
+    "id": "evidence-privileges-001",
+    "subject": "Evidence",
+    "subtopic": "Privileges",
+    "tier": "LOW",
+    "stem": "A businessman met with his attorney to discuss his defense strategy in a pending breach of contract lawsuit. He invited his longtime friend and fellow business partner, who had no role in the litigation and no expertise relevant to the case, to sit in on the meeting because he wanted a second set of ears. The attorney did not object to the friend's presence. During the meeting, the businessman fully described the weaknesses in his case and his settlement strategy. Opposing counsel later learned of the friend's presence and sought to depose him about what he heard during the meeting. The businessman moved to quash the deposition, asserting attorney-client privilege.",
+    "call": "Should the court grant the motion to quash?",
+    "choices": {
+      "A": "Yes, because the friend was accompanied by the client's attorney and is therefore covered by the privilege.",
+      "B": "No, because the friend's presence as an unnecessary third party defeated the confidentiality the privilege requires.",
+      "C": "Yes, because attorney-client privilege protects any conversation that takes place in an attorney's office.",
+      "D": "No, because attorney-client privilege does not apply to discussions of settlement strategy."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Incorrect. Mere presence during a meeting with the attorney does not itself bring a third party's presence within the privilege; the privilege requires that a third party's presence be necessary to further the legal representation, such as an interpreter or an agent assisting counsel, which the friend was not.",
+      "B": "Correct. Attorney-client privilege protects only confidential communications; the presence of a third party who is not necessary to facilitate the legal consultation destroys the required confidentiality, so the client waived the privilege as to statements made in the friend's presence, and the friend may be deposed about what he heard.",
+      "C": "Incorrect. Location alone does not create privilege; a conversation held in an attorney's office is only privileged if it is a confidential communication between attorney and client, which the presence of an unnecessary third party negates.",
+      "D": "Incorrect. Discussion of case weaknesses and settlement strategy is precisely the kind of legal-advice communication the privilege is designed to protect; the problem here is not subject matter but the destruction of confidentiality by an unnecessary third party's presence."
+    },
+    "trap": "The trap is assuming any conversation with one's attorney about the case is automatically privileged. The doctrine turns on confidentiality, and inviting a friend along who serves no role in the representation destroys that confidentiality just as surely as discussing the case in a public hallway."
+  },
+  {
+    "id": "evidence-writings-best-evidence-001",
+    "subject": "Evidence",
+    "subtopic": "Writings & Best Evidence",
+    "tier": "LOW",
+    "stem": "A tenant sued her landlord for breach of a written repair agreement. She testified that she had signed a handwritten note with the landlord promising to fix the roof within thirty days, but the original note had since been lost when she moved apartments. Before losing it, she had taken a clear photograph of the note on her phone, which accurately reproduced the entire text. At trial, she sought to introduce the photograph to prove the contents of the note. The landlord objected, arguing that only the original handwritten note could be used to prove its contents and that the photograph was inadmissible secondary evidence. No dispute was raised about whether the photograph accurately depicted the original note.",
+    "call": "Should the court admit the photograph to prove the contents of the note?",
+    "choices": {
+      "A": "No, because only the original writing may ever be used to prove the contents of a document.",
+      "B": "No, because the tenant failed to explain how the note was lost in sufficient detail.",
+      "C": "Yes, because the best evidence rule applies only to writings signed by both parties.",
+      "D": "Yes, because a duplicate is admissible to the same extent as an original absent a genuine authenticity dispute."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Incorrect. FRE 1004 permits proof of a writing's contents by other evidence, including testimony, when the original is lost or destroyed without bad faith by the proponent; the rule is not an absolute requirement of the original in every case.",
+      "B": "Incorrect. FRE 1004 requires only that the original be shown to be lost or destroyed without the proponent's bad faith; it does not impose a heightened requirement to detail the exact circumstances of the loss.",
+      "C": "Incorrect. The best evidence rule under FRE 1002 applies whenever the contents of a writing are what is sought to be proved, regardless of whether the writing was signed by both parties or signed at all.",
+      "D": "Correct. FRE 1003 makes a duplicate, such as an accurate photograph, admissible to the same extent as the original unless a genuine question is raised about the original's authenticity or it would be unfair to admit the duplicate; neither concern is present here, and the note is independently lost, satisfying FRE 1004 as an alternative path."
+    },
+    "trap": "The trap is treating the best evidence rule as requiring the literal original writing whenever a document's contents are in play. Between FRE 1003's duplicate rule and FRE 1004's exception for lost originals, a party has multiple valid paths around a missing original absent a genuine authenticity dispute or bad-faith loss."
+  },
+  {
+    "id": "evidence-judicial-notice-001",
+    "subject": "Evidence",
+    "subtopic": "Judicial Notice & Presumptions",
+    "tier": "LOW",
+    "stem": "In a civil breach of contract suit, the plaintiff sought to prove that the defendant received a properly stamped, addressed cancellation notice that plaintiff's office mailed via first-class mail. Plaintiff introduced testimony from an office clerk about the company's routine mailing procedures, which gave rise to a presumption that the defendant received the letter. The defendant then testified unequivocally that she never received any such letter at her address. Plaintiff argued that, because of the presumption of receipt, the jury should be instructed that it must find the defendant received the letter unless the defendant proved by a preponderance of the evidence that she did not receive it.",
+    "call": "How should the court instruct the jury regarding the presumption of receipt?",
+    "choices": {
+      "A": "The presumption disappears once the defendant offered credible evidence of non-receipt, leaving receipt for the jury to decide on all the evidence.",
+      "B": "The jury must find the defendant received the letter because the presumption shifts the burden of proof to her.",
+      "C": "The jury must disregard the defendant's testimony because it is inherently less credible than the mailing evidence.",
+      "D": "The presumption is irrebuttable once the plaintiff establishes proper mailing procedures were followed."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Under the default federal 'bursting bubble' approach in FRE 301, a presumption shifts only the burden of production, not persuasion; once the defendant introduced evidence sufficient to support a finding of non-receipt, the presumption disappears entirely, and the jury simply weighs all the evidence to decide the fact of receipt.",
+      "B": "Incorrect. This describes a burden-shifting approach some states apply, but it is not the federal default; under FRE 301, a presumption in a civil case ordinarily shifts only the burden of production, not the ultimate burden of persuasion, once rebuttal evidence appears.",
+      "C": "Incorrect. There is no rule making a party's denial testimony inherently less credible than presumption-supporting evidence; credibility determinations remain entirely for the jury once the presumption has burst.",
+      "D": "Incorrect. Presumptions in civil cases are rebuttable by definition; proper mailing procedure evidence creates a presumption that can be overcome by credible contrary evidence, it is not conclusive or irrebuttable."
+    },
+    "trap": "The trap is assuming a presumption permanently locks in the presumed fact unless the opponent affirmatively disproves it by a preponderance of the evidence. The federal bursting bubble theory of FRE 301 is far weaker: a presumption fills an evidentiary gap and vanishes once the opponent produces evidence that could support a contrary finding, leaving the jury to decide the fact on the merits."
+  }
+]

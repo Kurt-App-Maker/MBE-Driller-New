@@ -1,0 +1,420 @@
+[
+  {
+    "id": "conlaw-state-action-001",
+    "subject": "Constitutional Law",
+    "subtopic": "State Action",
+    "tier": "HIGH",
+    "stem": "A private university received about 40% of its operating budget from state grants and was subject to extensive state regulation of its academic accreditation, including periodic site visits by state education officials. The university's student newspaper, funded entirely by student activity fees, staffed by student volunteers, and operated independently of any university administrator's editorial oversight, refused to publish a letter to the editor criticizing the university's tuition increases, citing its own longstanding editorial policy against publishing letters about internal university finances. The student who wrote the letter sued the newspaper in federal court, alleging that the refusal to publish violated her First Amendment free speech rights. The newspaper moved to dismiss the suit for failure to state a constitutional claim.",
+    "call": "How should the court rule on the motion to dismiss?",
+    "choices": {
+      "A": "Deny the motion, because the university's heavy state funding transforms all of its affiliated organizations into state actors.",
+      "B": "Deny the motion, because a student newspaper performs a traditional and exclusive public function of disseminating news.",
+      "C": "Grant the motion, because the newspaper's editorial decisions are not fairly attributable to the state merely from university funding and regulation.",
+      "D": "Grant the motion, because the First Amendment only restricts action by Congress, not by universities or their affiliates."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. Government funding and regulation of an institution do not automatically convert every affiliated private entity into a state actor; the entanglement must be tied to the specific conduct challenged.",
+      "B": "Wrong. Publishing news is not a function traditionally and exclusively reserved to the state, so the public-function test for state action does not apply here.",
+      "C": "Correct. Under the state action doctrine, private conduct is attributable to the state only when the state compelled or was significantly entangled in the specific decision at issue; general funding and accreditation oversight of the university do not make the student newspaper's independent editorial judgment state action.",
+      "D": "Wrong as a categorical statement of doctrine; the First Amendment applies to all levels of government, not just Congress, but that is not why the motion should be granted here."
+    },
+    "trap": "The trap is treating heavy state funding of the university as automatically satisfying state action for anything the university or its affiliates do. The correct analysis requires a nexus between the state and the specific challenged conduct (editorial choice), not just general institutional entanglement, which the facts deliberately overstate to bait the entwinement theory."
+  },
+  {
+    "id": "conlaw-state-action-002",
+    "subject": "Constitutional Law",
+    "subtopic": "State Action",
+    "tier": "HIGH",
+    "stem": "A city leased a building it owned to a private restaurant under a 20-year lease negotiated at market rate. The lease required the restaurant to maintain the building's historic facade and permitted the city to terminate the lease if the restaurant violated local health codes, but otherwise left the restaurant's daily operations entirely to its own management. The restaurant, which was physically located inside a building attached to, and sharing an entrance with, a public parking garage operated and staffed by city employees, refused to serve a customer because of his national origin. The customer sued the restaurant in state court, alleging a violation of the Equal Protection Clause. The restaurant moved to dismiss, arguing that as a private business, it was not bound by the Fourteenth Amendment.",
+    "call": "Is the customer's equal protection claim against the restaurant likely to succeed?",
+    "choices": {
+      "A": "Yes, because the restaurant's physical integration into a publicly owned and operated building constitutes significant state involvement in the discriminatory conduct.",
+      "B": "Yes, because any business operating under a lease from a government landlord automatically becomes a state actor.",
+      "C": "No, because the Equal Protection Clause never applies to privately owned businesses regardless of their relationship to government property.",
+      "D": "No, because the city's role was limited to a routine commercial landlord-tenant relationship with no connection to the restaurant's service decisions."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Where a private business is a physical and functional part of a publicly owned and operated facility, courts have found sufficient symbiotic entanglement between the government and the private entity to treat the private conduct as state action.",
+      "B": "Wrong. A mere government landlord-tenant lease alone is insufficient to create state action; the outcome here depends on the deeper physical and operational integration with the public facility, not the lease itself.",
+      "C": "Wrong. This overstates the rule; state action can attach to private conduct when there is sufficient government entanglement, symbiotic relationship, or public function involved.",
+      "D": "Wrong on these facts. The restaurant's integration into a city-operated public facility went beyond an ordinary commercial lease, supplying the entanglement needed for state action."
+    },
+    "trap": "A half-prepared examinee may default to 'private business equals no state action' and miss that physical and operational integration into a government-run facility can itself supply the required nexus, distinct from the weaker 'mere lessee' scenario in choice D."
+  },
+  {
+    "id": "conlaw-pdp-001",
+    "subject": "Constitutional Law",
+    "subtopic": "Procedural Due Process",
+    "tier": "HIGH",
+    "stem": "A state agency licensed hair braiding businesses and could suspend a license for health code violations. State regulations provided that upon receiving a complaint, an inspector would investigate and could immediately suspend a license if the inspector found an imminent health hazard, with a hearing to be held within 10 days after suspension. An inspector suspended a braider's license after finding unsanitary equipment, effective immediately, shutting down her business. The braider requested a hearing, which was held nine days later, and her license was reinstated after the hearing revealed the equipment had already been sanitized. The braider then sued, claiming the immediate suspension without a pre-suspension hearing violated due process.",
+    "call": "Is the braider's due process claim likely to succeed?",
+    "choices": {
+      "A": "Yes, because due process always requires a hearing before any property interest can be suspended, regardless of urgency.",
+      "B": "Yes, because the state failed to provide notice of the specific charges before suspending the license.",
+      "C": "No, because a licensed business has no protected property interest until a full hearing has been completed.",
+      "D": "No, because the risk of an imminent health hazard justified immediate suspension followed by a prompt post-deprivation hearing."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. Due process is flexible; the Mathews v. Eldridge balancing test allows postponement of a hearing until after deprivation when there is a strong public interest in immediate action, such as an imminent health hazard.",
+      "B": "Wrong on these facts. The stem does not indicate any failure of notice; the sole due process question presented is the timing of the hearing relative to an emergency suspension.",
+      "C": "Wrong. A license to operate a business is a protected property interest once granted, and due process attaches to its deprivation from that point, not only after a hearing.",
+      "D": "Correct. Under the Mathews balancing test, weighing the private interest, risk of erroneous deprivation, and the government's interest, an emergency threat to public health justifies immediate suspension followed by a prompt post-deprivation hearing, which occurred here within nine days."
+    },
+    "trap": "The trap is applying an absolute pre-deprivation hearing rule (choice A) instead of recognizing that emergency circumstances shift the Mathews calculus to permit swift action followed by a prompt post-deprivation hearing. The 10-day/nine-day timing detail is there to confirm the hearing was in fact prompt."
+  },
+  {
+    "id": "conlaw-pdp-002",
+    "subject": "Constitutional Law",
+    "subtopic": "Procedural Due Process",
+    "tier": "HIGH",
+    "stem": "A public high school's written disciplinary policy stated that suspensions of 10 days or fewer would be preceded only by an informal conference with the principal, at which the student could hear the charges and respond. A student was accused of cheating on an exam based on a teacher's observation. The principal met with the student for five minutes, told him the charge, and let him give his side of the story before imposing a five-day suspension. The student, who denied cheating, sued the school district, arguing that due process required a formal hearing with the right to call and cross-examine witnesses before any suspension.",
+    "call": "Is the student likely to prevail on his due process claim?",
+    "choices": {
+      "A": "Yes, because any suspension from a public school requires a formal adversarial hearing with witness cross-examination.",
+      "B": "Yes, because the school failed to provide the student with a neutral decision-maker independent of the accusing teacher.",
+      "C": "No, because students have no property interest in continued public education that triggers due process protections.",
+      "D": "No, because a short-term suspension only requires notice of the charges and an informal opportunity to respond before an impartial official."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. For short-term suspensions, due process requires only notice and an informal opportunity to be heard, not a full trial-type hearing with cross-examination.",
+      "B": "Wrong on these facts. The principal, not the accusing teacher, made the decision, and nothing suggests the principal lacked impartiality; the facts show a standard informal conference procedure was followed.",
+      "C": "Wrong. Students have a property interest in public education created by state law guaranteeing access to schooling, so due process does apply; the issue is what process is due, not whether any is due.",
+      "D": "Correct. Under the minimal due process standard for short-term student suspensions, notice of the charges and an informal give-and-take with the decision-maker before suspension satisfies due process; formal hearing procedures are not required."
+    },
+    "trap": "The trap is choice C, which wrongly denies any property interest exists, and choice A, which overcorrects by demanding a formal hearing. The correct answer requires recognizing both that a property interest exists and that only minimal informal process is due for a short suspension."
+  },
+  {
+    "id": "conlaw-sdp-001",
+    "subject": "Constitutional Law",
+    "subtopic": "Substantive Due Process",
+    "tier": "HIGH",
+    "stem": "A state legislature passed a statute requiring any person seeking to marry to first complete a 12-hour financial literacy course, administered only at three state offices located in the state's largest city, and obtain a certificate of completion before a marriage license would issue anywhere in the state. The stated purpose was to reduce divorce rates linked to financial disputes. A couple who lived several hours from the city and wished to marry immediately, without time or means to complete the course, sued the state in federal court, seeking an injunction against enforcement of the certificate requirement, arguing that conditioning issuance of a marriage license on completing the course unconstitutionally burdened their right to marry.",
+    "call": "What is the couple's strongest argument for why the statute is unconstitutional?",
+    "choices": {
+      "A": "The statute violates procedural due process because it fails to provide a hearing before denying the marriage license.",
+      "B": "The statute violates substantive due process because it directly and substantially burdens the fundamental right to marry without satisfying strict scrutiny.",
+      "C": "The statute violates equal protection because it treats prospective spouses differently based on their financial literacy.",
+      "D": "The statute violates the Privileges and Immunities Clause because it burdens a right of state citizenship."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. The couple's objection is not to a lack of procedure but to the existence of the substantive requirement itself; no hearing would cure the underlying burden on their right to marry.",
+      "B": "Correct. Marriage is a fundamental right protected by substantive due process; a mandatory course and waiting period imposed on all applicants as a precondition to marrying directly and substantially burdens that right, triggering strict scrutiny, which a generalized interest in reducing divorce is unlikely to satisfy given the availability of less restrictive means.",
+      "C": "Wrong. This is not a classification-based equal protection problem; the requirement applies uniformly to all marriage applicants rather than singling out a suspect or quasi-suspect class.",
+      "D": "Wrong. The Privileges and Immunities Clause of Article IV protects against discrimination by one state against another state's citizens; it is not the doctrine that governs a uniformly applied in-state marriage precondition."
+    },
+    "trap": "The trap is choosing equal protection (C) because the fact pattern superficially involves differential treatment based on course completion, when the real, uniformly applied burden is on the fundamental right to marry itself, which is properly analyzed as substantive due process with strict scrutiny."
+  },
+  {
+    "id": "conlaw-sdp-002",
+    "subject": "Constitutional Law",
+    "subtopic": "Substantive Due Process",
+    "tier": "HIGH",
+    "stem": "A state enacted a statute requiring all commercial truck drivers to submit to a mandatory drug test every six months as a condition of maintaining their commercial driving license, with results reported to a state database accessible by employers and renewal of the license conditioned on a negative result. A truck driver with fifteen years of accident-free driving challenged the statute in federal court, seeking a declaratory judgment that the mandatory testing violated his substantive due process right to bodily autonomy and informational privacy. The state defended the law as necessary to promote highway safety, citing statewide data showing that impaired commercial drivers caused a disproportionate share of highway fatalities each year.",
+    "call": "What is the most likely outcome of the driver's substantive due process challenge?",
+    "choices": {
+      "A": "The driver will win, because mandatory drug testing infringes an interest in bodily integrity that receives strict scrutiny.",
+      "B": "The driver will win, because the state failed to obtain individualized suspicion before testing him.",
+      "C": "The driver will lose, because commercial drivers waive all constitutional protections by accepting a state-issued license.",
+      "D": "The driver will lose, because economic and safety regulations of licensed commercial activity are reviewed under rational basis review, which the statute satisfies."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. Bodily integrity interests implicated by routine licensing regulation of a commercial activity are not among the narrow category of fundamental rights (such as marriage, procreation, or refusal of unwanted medical treatment) that trigger strict scrutiny; the interest here is regulated as part of licensing a safety-sensitive occupation.",
+      "B": "Wrong. Individualized suspicion is a Fourth Amendment search-and-seizure concept, not the governing substantive due process standard for a licensing condition, and is not the basis for the correct disposition here.",
+      "C": "Wrong. Accepting a license does not waive all constitutional protections; the correct reasoning is that the regulation survives the applicable level of scrutiny, not that rights were waived.",
+      "D": "Correct. Regulation of a licensed commercial activity for safety purposes is reviewed under rational basis review because no fundamental right or suspect classification is substantially burdened; requiring periodic drug testing of commercial drivers is rationally related to the legitimate interest in highway safety."
+    },
+    "trap": "The trap is invoking strict scrutiny for any claim styled as 'bodily autonomy' (choice A), when courts treat safety-based licensing conditions on a regulated commercial activity as ordinary economic/safety regulation subject to rational basis review, not a fundamental-rights case."
+  },
+  {
+    "id": "conlaw-ep-001",
+    "subject": "Constitutional Law",
+    "subtopic": "Equal Protection",
+    "tier": "HIGH",
+    "stem": "A state statute provided that unmarried mothers could obtain state survivor benefits for their children automatically upon the mother's death, but unmarried fathers could obtain the same benefits for their children only if the father had formally acknowledged paternity in a signed writing filed with the state before the child's birth. An unmarried father, whose child's mother had died in a car accident and who had never filed a written acknowledgment despite having lived with the child continuously and provided the family's sole financial support for over eight years, applied for benefits on his child's behalf and was denied solely because no pre-birth filing existed. He sued the state agency administering the program, arguing the statute's differing treatment of unmarried mothers and unmarried fathers violated the Equal Protection Clause.",
+    "call": "What level of scrutiny should the court apply, and is the father likely to prevail?",
+    "choices": {
+      "A": "Rational basis review applies, and the father will lose, because parentage classifications are economic in nature.",
+      "B": "Intermediate scrutiny applies, and the father is likely to prevail because the blanket filing requirement is not substantially related to the state's interest in accurate proof of parentage.",
+      "C": "Strict scrutiny applies, and the father is likely to prevail because legitimacy classifications involving children are inherently suspect.",
+      "D": "Intermediate scrutiny applies, and the father will lose, because the state has an important interest in ensuring accurate parentage determinations."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. Classifications based on sex, including differing proof requirements for unmarried mothers versus unmarried fathers, receive intermediate scrutiny, not rational basis.",
+      "B": "Correct. Sex-based classifications receive intermediate scrutiny, requiring the classification be substantially related to an important government interest; while accurate parentage proof is an important interest, an inflexible pre-birth filing requirement that categorically forecloses a father who has an established, demonstrable relationship with his child is not substantially related to that interest.",
+      "C": "Wrong. Legitimacy and parentage classifications based on sex receive intermediate, not strict, scrutiny.",
+      "D": "Wrong conclusion under the correct standard. Although the state's interest is important, the rigid, no-exceptions filing rule is not substantially related to it given the father's demonstrated actual relationship, so intermediate scrutiny is not satisfied."
+    },
+    "trap": "The trap is picking strict scrutiny (C) by conflating this with a suspect classification like race, or defaulting to rational basis (A) by treating benefits eligibility as mere economic regulation. Sex-based distinctions between unmarried mothers and fathers is the doctrinal trigger for intermediate scrutiny, and the further trap is finding the law satisfies that scrutiny (D) despite its rigid, overinclusive/underinclusive design."
+  },
+  {
+    "id": "conlaw-ep-002",
+    "subject": "Constitutional Law",
+    "subtopic": "Equal Protection",
+    "tier": "HIGH",
+    "stem": "A city council enacted a zoning ordinance requiring special use permits for group homes housing more than four unrelated individuals with intellectual disabilities, while imposing no such permit requirement on other group living arrangements of similar size, such as fraternity houses, boarding houses, or nursing homes located in the same residential district. A group home operator applied for a permit to open an eight-resident home for adults with intellectual disabilities and was denied after a public hearing at which neighbors voiced generalized fears about declining property values and unspecified safety concerns, though the city's own staff report found no evidence suggesting the home would pose any added risk to the neighborhood. The operator sued the city, alleging that the ordinance's disparate treatment of homes for people with intellectual disabilities violated the Equal Protection Clause.",
+    "call": "What is the best analysis of the operator's equal protection claim?",
+    "choices": {
+      "A": "Strict scrutiny applies because intellectual disability is a suspect classification, and the ordinance fails because it is not narrowly tailored.",
+      "B": "Rational basis review applies, but the ordinance fails because it rests on unsubstantiated fears and negative attitudes rather than a legitimate, rationally related justification.",
+      "C": "Rational basis review applies, and the ordinance survives because zoning decisions are presumed valid legislative judgments.",
+      "D": "Intermediate scrutiny applies because disability classifications, like sex classifications, require an exceedingly persuasive justification."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. Disability is not a suspect classification; the Supreme Court has held that classifications based on intellectual disability receive rational basis review, not strict scrutiny.",
+      "B": "Correct. Although disability classifications ordinarily receive only rational basis review, the ordinance singling out this group without evidence of any legitimate distinguishing concern, resting instead on unsubstantiated community fears, fails even the deferential rational basis standard because such fears are not a legitimate government interest.",
+      "C": "Wrong outcome. While rational basis review is the correct standard, mere unsubstantiated fear or dislike of a group cannot supply the required rational basis, so the ordinance does not survive despite the deferential standard.",
+      "D": "Wrong. Disability classifications do not receive intermediate scrutiny; that heightened standard is reserved for classifications such as sex and legitimacy."
+    },
+    "trap": "The trap is assuming any classification affecting a vulnerable group automatically triggers heightened scrutiny (A or D). Disability classifications get only rational basis review, but the additional twist is that rational basis is not a rubber stamp: a law motivated by irrational prejudice or unsubstantiated fear fails even that deferential standard, which the student must apply correctly in choice B."
+  },
+  {
+    "id": "conlaw-ep-003",
+    "subject": "Constitutional Law",
+    "subtopic": "Equal Protection",
+    "tier": "HIGH",
+    "stem": "A state statute required applicants for a state-issued license to practice veterinary medicine to be United States citizens, and categorically denied licenses to lawful permanent residents regardless of their qualifications, with no case-by-case waiver process available. A lawful permanent resident who had lived in the state for six years, graduated from an accredited veterinary school, and passed all required licensing examinations applied for a license and was denied solely because she was not a citizen. She sued the state licensing board in federal court, alleging that the blanket citizenship requirement violated the Equal Protection Clause. The state defended the requirement by asserting a general interest in ensuring that licensed professionals were accountable to the state.",
+    "call": "What level of scrutiny applies, and is the applicant likely to prevail?",
+    "choices": {
+      "A": "Rational basis review applies, and she will lose, because states have broad authority to regulate entry into any licensed profession.",
+      "B": "Intermediate scrutiny applies, and she will lose, because the state's interest in professional accountability is important and closely related to the citizenship requirement.",
+      "C": "Strict scrutiny applies, but she will lose, because ensuring professional competence and accountability is a compelling interest achieved through narrowly tailored means.",
+      "D": "Strict scrutiny applies, and she is likely to prevail, because state alienage classifications outside the narrow political-function exception must satisfy strict scrutiny, which a blanket citizenship bar on veterinary licensure does not."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. Unlike federal alienage classifications, which receive only rational basis review because of the federal government's plenary power over immigration, state alienage classifications generally receive strict scrutiny.",
+      "B": "Wrong. Intermediate scrutiny governs classifications such as sex and legitimacy, not state alienage classifications, which receive strict scrutiny unless a narrow political-function exception applies.",
+      "C": "Wrong conclusion under the correct standard. Strict scrutiny does apply, but a blanket citizenship requirement for a private commercial profession like veterinary medicine is not narrowly tailored to a compelling interest, since the profession falls outside the narrow political-function exception covering roles such as voting, jury service, or police work.",
+      "D": "Correct. State classifications based on alienage receive strict scrutiny unless the classification falls within the narrow political-function exception for roles integral to self-government; veterinary licensure is an ordinary private profession outside that exception, so the blanket citizenship bar must satisfy strict scrutiny, which it fails to do given the availability of narrower means such as individualized accountability requirements."
+    },
+    "trap": "The trap is assuming alienage classifications always get only rational basis review, importing the deferential standard used for federal immigration-related classifications into a state-law context where strict scrutiny is the default. The secondary trap is choice C, which correctly identifies strict scrutiny but wrongly assumes the political-function exception or narrow tailoring rescues a blanket, profession-wide citizenship bar."
+  },
+  {
+    "id": "conlaw-speech-001",
+    "subject": "Constitutional Law",
+    "subtopic": "First Amendment — Speech & Press",
+    "tier": "HIGH",
+    "stem": "A city ordinance prohibited the posting of any signs on utility poles located along public streets, citing traffic-safety and aesthetic concerns, and applied equally to political campaign signs, garage sale notices, lost-pet flyers, and commercial advertisements, regardless of who posted them or why. A political candidate was cited and fined $75 for stapling dozens of campaign signs to utility poles throughout the city in the weeks before an election, after receiving a warning from a code enforcement officer. She challenged the ordinance in federal court, arguing it violated her free speech rights, and sought a preliminary injunction against its enforcement pending trial. The city had never selectively enforced the ordinance and consistently removed all types of signs it found on poles regardless of subject matter.",
+    "call": "Is the ordinance likely to survive the candidate's First Amendment challenge?",
+    "choices": {
+      "A": "Yes, because it is a content-neutral time, place, or manner restriction that is narrowly tailored to serve significant government interests and leaves open ample alternative channels.",
+      "B": "Yes, because political speech on public property receives no First Amendment protection outside designated public forums.",
+      "C": "No, because the ordinance is a content-based restriction on political speech that cannot survive strict scrutiny.",
+      "D": "No, because a total ban on a category of expression in a public forum is a per se unconstitutional prior restraint."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. The ordinance applies to all signs regardless of subject matter, making it content-neutral; a content-neutral restriction on the use of public property need only be narrowly tailored to a significant government interest, such as traffic safety and aesthetics, and leave open alternative channels of communication, which a ban limited to utility poles does.",
+      "B": "Wrong. Political speech is core protected speech, and public streets and their appurtenances are traditional public forums where some speech protection applies; the ordinance survives because it is a valid content-neutral regulation, not because political speech lacks any protection.",
+      "C": "Wrong. The ordinance is content-neutral, not content-based, because it draws no distinctions based on the topic or viewpoint of the message; it bans all signs on poles regardless of subject.",
+      "D": "Wrong. A prior restraint involves a licensing or permitting scheme requiring advance government approval before speech occurs; a content-neutral ban on a specific method of posting signs on government property is not a prior restraint."
+    },
+    "trap": "The trap is calling this a content-based restriction or a prior restraint simply because it burdens political campaign speech and takes the form of a 'ban.' The dispositive fact, buried in the last sentence, is that the ordinance applies uniformly to all sign content and is enforced without regard to subject matter, making it a content-neutral time/place/manner regulation subject to intermediate scrutiny, not strict scrutiny."
+  },
+  {
+    "id": "conlaw-speech-002",
+    "subject": "Constitutional Law",
+    "subtopic": "First Amendment — Speech & Press",
+    "tier": "HIGH",
+    "stem": "A public university adopted a policy prohibiting students from displaying any signs or banners depicting national flags other than the national flag of the United States in dormitory windows facing the street, after several international students displayed their home countries' flags following a controversial international incident that generated hundreds of complaints to campus administrators and anonymous threats of violence against those students. University police increased patrols near the dormitory but did not identify or discipline anyone making the threats. A graduate student who displayed a foreign flag in solidarity, entirely unrelated to the incident, was ordered by a resident advisor to remove it under the new policy. He sued the university in federal court, claiming the policy violated his free speech rights.",
+    "call": "Is the university's policy likely to survive the student's First Amendment challenge?",
+    "choices": {
+      "A": "Yes, because a university dormitory is a nonpublic forum where any reasonable, viewpoint-neutral restriction is permitted.",
+      "B": "Yes, because the threats of violence directed at students displaying foreign flags created a heckler's veto that justified the ban.",
+      "C": "No, because the policy is a content-based restriction singling out a category of symbolic expression and cannot survive strict scrutiny merely to avoid the reactions of a hostile audience.",
+      "D": "No, because dormitory windows are traditional public forums where content-based restrictions are always prohibited."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. Even in a nonpublic forum, restrictions must be viewpoint-neutral and reasonable; but more fundamentally, this policy singles out flag-related content specifically, which is a content-based distinction requiring more than the low nonpublic-forum standard, and the university's own justification reveals it targeted a particular subject matter.",
+      "B": "Wrong. The government may not suppress protected speech merely because it provokes a hostile reaction from others; suppressing the speaker rather than controlling the threatening audience is the classic impermissible heckler's veto.",
+      "C": "Correct. The policy targets a specific subject matter of symbolic expression, foreign flags, making it content-based; content-based restrictions require strict scrutiny, and suppressing speech to avoid the reactions of a hostile audience is not a compelling justification, so the policy fails.",
+      "D": "Wrong. Dormitory windows are not traditional public forums like streets and parks, and the rule that content-based restrictions are 'always prohibited' overstates the doctrine, which allows content-based restrictions in rare cases satisfying strict scrutiny; the reasoning here fails for a different reason than forum type."
+    },
+    "trap": "The trap is choice D's tempting absolutist conclusion reached through the wrong forum analysis, and choice A's assumption that any nonpublic-forum label ends the inquiry. The actual issue is that the restriction targets a specific subject (foreign flags) rather than being generally applicable, making it content-based regardless of forum classification, and the university's justification is an impermissible heckler's veto."
+  },
+  {
+    "id": "conlaw-religion-001",
+    "subject": "Constitutional Law",
+    "subtopic": "First Amendment — Religion",
+    "tier": "HIGH",
+    "stem": "A state statute of general applicability prohibited the possession or use of any wild bird feathers in any commercial or noncommercial activity, enacted after extensive legislative hearings to protect endangered bird populations from poaching, and applied uniformly to hunters, collectors, taxidermists, and hobbyists alike, with no exceptions written into the text. A religious congregation that used eagle feathers in a central weekly ritual, a practice followed by adherents for generations, was cited by state wildlife officers for possessing feathers obtained decades earlier, well before the statute's enactment, and now faced criminal fines. The congregation sued the state in federal court, seeking an exemption from the statute for its religious use of the feathers and arguing the law violated its free exercise rights under the First Amendment.",
+    "call": "Is the congregation likely to obtain a constitutionally required exemption from the statute?",
+    "choices": {
+      "A": "Yes, because any burden on a sincerely held religious practice triggers strict scrutiny regardless of the law's general applicability.",
+      "B": "Yes, because the statute lacks a secular purpose and therefore violates the Establishment Clause.",
+      "C": "No, because a neutral law of general applicability that incidentally burdens religious practice does not violate the Free Exercise Clause even without an exemption.",
+      "D": "No, because religious use of animal parts is categorically excluded from First Amendment protection."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. Under the Free Exercise Clause, a neutral, generally applicable law that incidentally burdens religious conduct does not receive strict scrutiny; the government need not grant religious exemptions from such laws, so long as they are not targeted at religion.",
+      "B": "Wrong doctrine. This is a free exercise question about a burden on religious conduct, not an establishment question about government endorsement of religion; the statute has an obvious secular purpose (wildlife conservation) that has nothing to do with the Establishment Clause.",
+      "C": "Correct. A neutral law of general applicability, such as a ban on wild bird feathers enacted to protect endangered species, that incidentally burdens a religious practice does not violate the Free Exercise Clause, and no constitutionally compelled exemption is required, even though the burden falls on a sincere and long-standing religious ritual.",
+      "D": "Wrong. There is no categorical exclusion of religious use of animal parts from First Amendment coverage; the correct reasoning is that the law is neutral and generally applicable, not that the practice itself falls outside the Amendment's scope."
+    },
+    "trap": "The trap is assuming any sincere religious burden triggers strict scrutiny (A), the pre-Smith standard. Under current doctrine, a neutral, generally applicable law needs only a rational basis even though it burdens religious practice, and the congregation's free exercise claim fails despite the sincerity and centrality of the practice."
+  },
+  {
+    "id": "conlaw-religion-002",
+    "subject": "Constitutional Law",
+    "subtopic": "First Amendment — Religion",
+    "tier": "HIGH",
+    "stem": "A state legislature enacted a program providing tuition vouchers redeemable at any accredited private school chosen by parents, including religiously affiliated schools, as part of a broader school-choice initiative made available to all families in the state regardless of income and regardless of whether the family had previously attended public school. Under the program, parents alone selected which school would receive the voucher funds after receiving a neutral list of every accredited school, religious and secular, participating in the program; the state played no role in selecting, recommending, or steering funds toward any particular school. A group of taxpayers sued the state in federal court, arguing that the program's inclusion of religious schools, at which roughly 90% of participating families ultimately enrolled their children, violated the Establishment Clause.",
+    "call": "Is the voucher program likely to survive the Establishment Clause challenge?",
+    "choices": {
+      "A": "No, because a program under which the overwhelming majority of funds end up at religious schools has the primary effect of advancing religion.",
+      "B": "No, because any government funding that reaches a religious institution, regardless of the mechanism, constitutes an establishment of religion.",
+      "C": "Yes, because the funds reach religious schools only as a result of the genuine, independent choices of private individuals among a range of secular and religious options.",
+      "D": "Yes, because the Establishment Clause does not apply to state legislatures, only to Congress."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. Under governing doctrine, a neutral aid program that provides assistance directly to a broad class of citizens who then direct the aid to the school of their choosing does not violate the Establishment Clause merely because a large percentage of recipients choose religious schools; the constitutional focus is on the neutrality of the program and the genuineness of private choice, not the ultimate statistical distribution.",
+      "B": "Wrong. This overstates the rule; neutral, generally available aid that reaches religious institutions only through independent private choice does not automatically establish religion.",
+      "C": "Correct. Where government aid is neutral toward religion and reaches religious schools only as a result of the genuine and independent choices of private individuals, among options that include both religious and secular schools, the program does not have the forbidden effect of government advancement of religion under the Establishment Clause.",
+      "D": "Wrong as a matter of basic doctrine; the Establishment Clause applies to the states through incorporation via the Fourteenth Amendment, so this is a legally incorrect reason even though it points to the correct outcome."
+    },
+    "trap": "The trap is fixating on the 90% statistic (A) and treating the ultimate destination of funds as dispositive, when the Establishment Clause analysis for neutral aid programs turns on the neutrality of the program's eligibility criteria and the presence of genuine private choice, not on how recipients in fact use that choice."
+  },
+  {
+    "id": "conlaw-justic-001",
+    "subject": "Constitutional Law",
+    "subtopic": "Justiciability",
+    "tier": "MED",
+    "stem": "A state legislature passed a bill requiring all new commercial buildings to install solar panels covering at least 30% of roof area, with the requirement set to take effect in exactly two years to give the construction industry time to adjust its designs and supply chains. Before the effective date, a trade association representing dozens of commercial developers sued in federal court, seeking a declaratory judgment that the statute was an unconstitutional taking, and submitted evidence that its members were already redesigning projects and renegotiating financing to account for the future requirement. No developer had yet been denied a permit or cited for noncompliance, and the requirement would not apply retroactively to any building permitted before the effective date.",
+    "call": "How should the federal court rule on the state's motion to dismiss the suit?",
+    "choices": {
+      "A": "Deny the motion, because the association has associational standing to sue on behalf of its members' economic interests.",
+      "B": "Deny the motion, because the case presents a live controversy ripe for review given the statute's definite effective date and concrete compliance costs already being incurred in planning.",
+      "C": "Grant the motion, because the claim is not ripe, as the requirement has not yet taken effect and no developer has suffered any concrete enforcement action or injury.",
+      "D": "Grant the motion, because takings claims may only be raised as a defense to an enforcement action, never through a pre-enforcement declaratory suit."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Not the best answer. Associational standing is a plausible doctrine but does not address the deeper ripeness problem; even if standing exists, the claim must also be ripe, and this choice doesn't resolve that threshold issue.",
+      "B": "Correct. A pre-enforcement challenge is ripe where the statute has a definite effective date, its application is purely legal and does not depend on further factual development, and regulated parties face concrete, imminent compliance costs and planning burdens; developers must now plan and budget for the requirement, creating a genuine present controversy despite the statute not yet being enforced.",
+      "C": "Wrong on these facts. Ripeness does not require waiting for an actual enforcement action when the statute's application is purely a legal question and the regulated parties face concrete, imminent hardship from having to comply or alter their conduct now; the definite effective date and quantified 30% requirement make this fit for pre-enforcement review.",
+      "D": "Wrong. Pre-enforcement declaratory judgment actions are a well-established vehicle for challenging regulations, including takings claims, before enforcement, provided the claim is otherwise ripe; there is no categorical bar."
+    },
+    "trap": "The trap is treating the absence of an actual permit denial as automatically fatal to ripeness (C), when a definite effective date, a purely legal question, and imminent concrete compliance burdens can make a pre-enforcement challenge ripe. The question requires distinguishing genuine ripeness fitness from an overbroad 'wait until enforced' rule."
+  },
+  {
+    "id": "conlaw-sop-001",
+    "subject": "Constitutional Law",
+    "subtopic": "Separation of Powers",
+    "tier": "MED",
+    "stem": "Congress passed a statute creating an independent agency to regulate interstate securities trading, staggering the terms of its five commissioners across seven-year terms, and providing that a commissioner could be removed by the President only for inefficiency, neglect of duty, or malfeasance in office. The agency was authorized to issue binding trading regulations and to adjudicate enforcement actions through its own administrative proceedings. Three years after appointing one of the commissioners, the President sent her a letter attempting to remove her without citing any of the three statutory grounds, stating simply that he wanted someone who shared his general regulatory philosophy. The commissioner refused to leave her post and sued in federal court for a declaration that the removal was invalid and that she remained lawfully in office.",
+    "call": "Is the commissioner likely to prevail?",
+    "choices": {
+      "A": "Yes, because Congress may constitutionally limit the President's removal power over commissioners of a multimember independent agency exercising quasi-legislative and quasi-judicial functions.",
+      "B": "Yes, because the President may never remove any officer of the United States without the advice and consent of the Senate.",
+      "C": "No, because the President possesses an unrestricted constitutional power to remove any executive branch officer at will.",
+      "D": "No, because removal restrictions on agency officials are valid only when the agency performs purely legislative functions."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Congress may constitutionally place good-cause removal restrictions on commissioners of multimember independent agencies that exercise quasi-legislative and quasi-judicial functions, so the President's removal without citing any statutory ground is invalid, and the commissioner remains in office.",
+      "B": "Wrong. Senate advice and consent is required for appointment, not removal; this misstates the applicable doctrine governing removal power.",
+      "C": "Wrong. While the President has broad removal power over purely executive officers, that power is not unrestricted for commissioners of independent multimember agencies performing quasi-legislative and quasi-judicial functions, where Congress may impose good-cause removal protections.",
+      "D": "Wrong. The removal restriction is valid because the agency exercises quasi-legislative and quasi-judicial functions in a multimember structure, not because it performs purely legislative functions, which an agency, as part of the executive branch, cannot do."
+    },
+    "trap": "The trap is applying the general rule of unrestricted presidential removal power for purely executive officials (C) to a multimember independent agency, where the quasi-legislative/quasi-judicial character of the agency's functions permits Congress to validly restrict removal to good cause, distinguishing it from purely executive officers."
+  },
+  {
+    "id": "conlaw-fed-001",
+    "subject": "Constitutional Law",
+    "subtopic": "Federalism & Preemption",
+    "tier": "MED",
+    "stem": "Congress enacted a comprehensive federal statute regulating the labeling of pesticide products, including detailed, exhaustive requirements for warning language, hazard symbols, and application instructions, and expressly stated in the statute's findings that its purpose was to establish uniform national labeling standards for pesticides so that manufacturers would not face a patchwork of inconsistent rules across the country. The statute contained no provision expressly addressing whether states could impose additional labeling requirements of their own. A state legislature, concerned about a locally prevalent crop pest, passed a law requiring an additional warning label on pesticide products sold within the state beyond what federal law required. A pesticide manufacturer that fully complied with federal law but not the additional state requirement was sued by the state for violating the state labeling law.",
+    "call": "Is the state labeling law likely to be preempted?",
+    "choices": {
+      "A": "Yes, because the comprehensive scope and stated purpose of the federal statute reflect an intent to occupy the field of pesticide labeling, leaving no room for additional state regulation.",
+      "B": "Yes, because any federal regulation of a product automatically preempts all state regulation of the same product under the Supremacy Clause.",
+      "C": "No, because Congress did not include an express preemption clause in the statute, and without express language, preemption can never be found.",
+      "D": "No, because states retain an independent constitutional police power to regulate health and safety that no federal statute can preempt."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Even without an express preemption clause, field preemption may be inferred where the comprehensiveness of the federal scheme and Congress's stated purpose to establish uniform national standards indicate an intent to occupy the entire field, leaving no room for supplementary state regulation such as the additional state warning label.",
+      "B": "Wrong. Preemption is not automatic merely because Congress regulates in an area; the analysis requires examining whether Congress intended to occupy the field, whether the state law directly conflicts with the federal law, or whether compliance with both is impossible.",
+      "C": "Wrong. Field preemption and conflict preemption can be implied from the structure, comprehensiveness, and purpose of a federal statute even absent an express preemption clause; express preemption is not the only route.",
+      "D": "Wrong. State police powers, while broad, are still subject to preemption under the Supremacy Clause when Congress validly occupies a field or a state law conflicts with federal law; the police power is not an absolute shield against preemption."
+    },
+    "trap": "The trap is requiring an express preemption clause before finding preemption (C), when field preemption can be implied from the comprehensiveness and stated uniformity purpose of the federal scheme. The reflexive 'states always keep police power' answer (D) ignores that the Supremacy Clause overrides even legitimate state police power when field preemption applies."
+  },
+  {
+    "id": "conlaw-commerce-001",
+    "subject": "Constitutional Law",
+    "subtopic": "Commerce Clause & Congressional Powers",
+    "tier": "MED",
+    "stem": "Congress passed a statute making it a federal crime to possess a firearm within 500 feet of any building used as a childcare facility, based on congressional findings that gun violence near childcare facilities increased parental costs for alternative care arrangements and diminished interstate travel to areas perceived as unsafe, thereby affecting interstate commerce. The statute contained no requirement that the firearm itself had traveled in interstate commerce and did not require a case-by-case showing of any connection to commerce. A defendant convicted under the statute for possessing a firearm near a daycare center challenged the statute as exceeding Congress's Commerce Clause power.",
+    "call": "Is the defendant's challenge likely to succeed?",
+    "choices": {
+      "A": "Yes, because the statute regulates noneconomic conduct with only an attenuated link to interstate commerce, resting on a chain of inferences Congress cannot use to aggregate a substantial effect.",
+      "B": "Yes, because Congress may never regulate firearm possession under any of its enumerated powers.",
+      "C": "No, because Congress made express findings connecting the conduct to interstate commerce, and such findings are conclusive on judicial review.",
+      "D": "No, because gun possession near childcare facilities substantially affects interstate commerce when the conduct is aggregated nationwide."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Simple possession of a firearm near a childcare facility is noneconomic conduct; where the connection to interstate commerce depends on a long chain of speculative inferences (violence affects costs, which affects travel, which affects commerce) rather than a direct economic effect, and the statute lacks a jurisdictional element tying the firearm to interstate commerce, the regulation exceeds the commerce power even considering aggregation.",
+      "B": "Wrong. Congress may regulate firearms under the Commerce Clause in some circumstances, such as when the statute includes a jurisdictional hook tying the specific weapon to interstate commerce, or when regulating genuinely economic activity; this is an overstatement of the limits on federal power.",
+      "C": "Wrong. Congressional findings are relevant but not conclusive; courts independently assess whether the regulated activity substantially affects interstate commerce, especially for noneconomic conduct.",
+      "D": "Wrong. Aggregation principles apply to economic activity with a substantial effect on commerce; simple possession of a firearm in a local area is not economic activity, so the aggregation principle used for regulating, for example, homegrown agricultural production does not extend to this noneconomic conduct."
+    },
+    "trap": "The trap is applying the aggregation principle (D) as if it rescues any regulated conduct nationwide, when aggregation under the Commerce Clause applies to economic activity; noneconomic conduct like simple firearm possession, especially without a jurisdictional hook linking the specific weapon to commerce, falls outside Congress's commerce power even in the aggregate."
+  },
+  {
+    "id": "conlaw-takings-001",
+    "subject": "Constitutional Law",
+    "subtopic": "Takings & Contracts Clause",
+    "tier": "LOW",
+    "stem": "A city council enacted an ordinance requiring any landowner seeking approval to subdivide a residential lot to dedicate a strip of land along the property's border to the city for a public pedestrian pathway. The city's planning report showed that the proposed subdivision would increase pedestrian traffic in the area by an amount roughly proportional to the size of the dedicated strip requested, and the pathway would directly serve the new residents' need for safe walking access to a nearby school. A landowner denied subdivision approval after refusing to dedicate the strip sued, claiming the dedication requirement was an uncompensated taking of her property.",
+    "call": "Is the landowner likely to prevail on her takings claim?",
+    "choices": {
+      "A": "Yes, because any government-mandated dedication of private land as a condition of a permit constitutes a per se taking requiring compensation.",
+      "B": "Yes, because the city failed to show an essential nexus between the dedication and a legitimate government interest.",
+      "C": "No, because the dedication requirement is roughly proportional to the projected impact of the subdivision and serves the same interest the development would burden.",
+      "D": "No, because takings claims may never be brought against conditions attached to discretionary land use permits."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. Exactions conditioning development approval on a land dedication are not automatically a per se taking; they are analyzed under the essential-nexus and rough-proportionality framework and are valid if that framework is satisfied.",
+      "B": "Wrong on these facts. There is a clear essential nexus here: the pathway dedication relates directly to pedestrian access needs generated by the subdivision, so the nexus requirement is satisfied, not lacking.",
+      "C": "Correct. Land-use exactions survive takings scrutiny where there is an essential nexus between the condition and a legitimate government interest, and the scope of the exaction is roughly proportional to the projected impact of the proposed development; the planning report's proportionality showing satisfies this standard.",
+      "D": "Wrong. Takings challenges to exactions conditioning permit approval are a well-recognized category of claim, evaluated under the nexus/proportionality test, not categorically barred."
+    },
+    "trap": "The trap is treating any land dedication condition as a per se taking (A), when the correct framework asks whether there is an essential nexus and rough proportionality between the exaction and the development's impact; here both are satisfied, so no taking occurs despite the uncompensated land dedication."
+  },
+  {
+    "id": "conlaw-pi-001",
+    "subject": "Constitutional Law",
+    "subtopic": "Privileges & Immunities",
+    "tier": "LOW",
+    "stem": "A state required a commercial fishing license to harvest oysters from state waters and charged in-state residents $50 for the annual license while charging out-of-state residents $2,000 for the identical license, a forty-fold difference enacted after a sudden increase in out-of-state commercial fishing activity. The state defended the disparity by citing its ownership of the oyster beds as a public trust resource held for the benefit of its own citizens and its interest in conserving the resource from over-harvesting. A commercial fisherman who lived in a neighboring state and had fished the same waters commercially for over a decade under the previous lower fee, relying on that income to support his family, refused to pay the increased fee and challenged the fee differential as unconstitutional.",
+    "call": "What is the fisherman's best constitutional argument?",
+    "choices": {
+      "A": "The fee differential violates the dormant Commerce Clause because it discriminates against out-of-state economic actors without justification.",
+      "B": "The fee differential violates the Privileges and Immunities Clause of Article IV because commercial fishing is a fundamental economic livelihood, and the state's justification does not show a substantial reason for treating nonresidents so differently.",
+      "C": "The fee differential violates equal protection because state citizenship is a suspect classification requiring strict scrutiny.",
+      "D": "The fee differential violates the Contracts Clause because it retroactively impairs the fisherman's existing license agreement with the state."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Not the best answer. While dormant Commerce Clause arguments about discrimination against out-of-state economic actors are plausible in some contexts, ownership of a natural resource can supply a market-participant-like defense in Commerce Clause analysis; the more precise and traditionally applicable doctrine for a nonresident individual excluded from earning a livelihood is Article IV Privileges and Immunities, which directly targets discrimination against nonresidents in fundamental economic pursuits.",
+      "B": "Correct. The Privileges and Immunities Clause of Article IV protects nonresidents from discrimination by another state regarding fundamental rights, including the pursuit of a livelihood such as commercial fishing; a state must show a substantial reason for the discrimination and that the degree of discrimination bears a close relation to that reason, and a forty-fold fee disparity for a resource historically shared is unlikely to be justified merely by asserting resource ownership.",
+      "C": "Wrong. State citizenship or residency is not a suspect classification for ordinary equal protection purposes in this context; the doctrine specifically designed to address discrimination against nonresidents in fundamental economic activities is the Privileges and Immunities Clause of Article IV, not equal protection strict scrutiny.",
+      "D": "Wrong. The Contracts Clause protects against state impairment of existing contractual obligations; a change in a licensing fee schedule going forward is a regulatory change, not an impairment of a specific contract, making this the wrong doctrinal fit."
+    },
+    "trap": "The trap is grabbing the dormant Commerce Clause (A) as the reflexive answer to any interstate economic discrimination, when a nonresident individual's exclusion from earning a livelihood is the paradigm fact pattern for the Article IV Privileges and Immunities Clause, which is analytically distinct and does not admit a market-participant exception the way the dormant Commerce Clause does."
+  }
+]

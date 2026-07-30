@@ -1,0 +1,442 @@
+[
+  {
+    "id": "contracts-offer-revocation-001",
+    "subject": "Contracts",
+    "subtopic": "Offer & Acceptance",
+    "tier": "HIGH",
+    "stem": "On June 1, a homeowner mailed a painter a signed letter offering to paint the homeowner's house for $2,000, stating, 'This offer will remain open for two weeks.' The painter did not pay anything for this promise. On June 5, the homeowner decided to hire a neighbor's painting company instead, and that afternoon the homeowner mailed the painter a letter revoking the offer. The painter had not yet responded and did not learn of the homeowner's decision to hire the neighbor's company. On June 7, before receiving anything further from the homeowner, the painter mailed a letter unconditionally accepting the offer. The painter received the homeowner's revocation letter on June 8. The homeowner received the painter's acceptance letter on June 10. The neighbor's company never actually did the work. Was a contract formed between the homeowner and the painter?",
+    "call": "Was a contract formed between the homeowner and the painter?",
+    "choices": {
+      "A": "Yes, because the offer's declaration that it would remain open for two weeks made it irrevocable during that period.",
+      "B": "Yes, because the painter's acceptance was dispatched before he received the revocation, and acceptance is effective upon mailing.",
+      "C": "No, because the homeowner effectively revoked the offer by deciding to hire the neighbor's company on June 5.",
+      "D": "No, because the homeowner's revocation was effective when she mailed it on June 5, two days before the painter accepted."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. A statement that an offer will stay open does not by itself make it irrevocable; that requires consideration for an option contract (or, for a merchant's signed offer to buy or sell goods, the UCC firm-offer rule). Neither applies to this gratuitous promise, so the offer remained revocable.",
+      "B": "Correct. Under the mailbox rule, a properly addressed acceptance is effective upon dispatch, not receipt. The painter dispatched his acceptance on June 7, before he received the revocation on June 8, so a contract formed on June 7 and the later-received revocation came too late.",
+      "C": "Wrong. This invokes the doctrine that an offer terminates when the offeree learns from a reliable source that the offeror has acted inconsistently with it (e.g., Dickinson v. Dodds indirect revocation). But the painter never learned of the neighbor's hiring before mailing his acceptance, so that doctrine does not apply on these facts.",
+      "D": "Wrong. This misapplies the dispatch rule to a revocation. Unlike acceptances, revocations are effective only upon receipt by the offeree, not upon mailing by the offeror. The revocation therefore did not become effective until June 8, after the contract had already formed."
+    },
+    "trap": "The trap is applying the mailbox rule's dispatch-on-mailing principle symmetrically to both acceptance and revocation. Only acceptance is effective on dispatch; revocation requires receipt. A student who also reaches for the 'open for two weeks' language or the indirect-revocation doctrine has confused a real rule with the wrong facts or the wrong context."
+  },
+  {
+    "id": "contracts-unilateral-offer-002",
+    "subject": "Contracts",
+    "subtopic": "Offer & Acceptance",
+    "tier": "HIGH",
+    "stem": "On March 1, a woman posted flyers stating, 'REWARD: $500 to anyone who finds and returns my stolen bicycle.' A teenager saw the flyer on March 3 and spent March 4 and 5 canvassing local pawn shops, since bicycle thieves in the area often sold stolen bikes to them. Late on March 5, he located the bicycle at a shop and paid the shop $50 to release it to him, planning to return it for the reward. On the morning of March 6, before learning anything from the teenager, the woman took down all the flyers because she had bought a replacement bicycle and no longer cared about the stolen one. The teenager, unaware the flyers had come down, delivered the bicycle to the woman's house on March 7. The woman thanked him but refused to pay, insisting she had withdrawn her offer the day before. Must the woman pay the reward?",
+    "call": "Must the woman pay the reward?",
+    "choices": {
+      "A": "No, because the woman effectively revoked the offer before the teenager returned the bicycle to her.",
+      "B": "No, because a reward offer for a lost item may be revoked at any time before the item is actually delivered to the offeror.",
+      "C": "Yes, because the teenager gave valuable consideration by paying $50 to redeem the bicycle from the pawn shop.",
+      "D": "Yes, because the teenager began performance before the woman tried to revoke, making the offer irrevocable while he finished."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. This states the ordinary revocability rule but ignores the exception that applies once an offeree has begun the invited performance of a unilateral contract: at that point the offer becomes irrevocable for a reasonable time to complete performance, so the woman's March 6 attempt did not effectively terminate it.",
+      "B": "Wrong. This overstates the offeror's freedom to revoke by treating revocability as absolute up until delivery. It ignores the settled exception for offers looking to a unilateral contract once performance has commenced.",
+      "C": "Wrong. This is a right-conclusion, wrong-reason choice. Whether the $50 payment counts as consideration is beside the point; the controlling issue is the revocability of a unilateral-contract offer once performance has begun, not what constitutes consideration.",
+      "D": "Correct. Once an offeree begins the actual performance requested by an offer for a unilateral contract, the offer becomes irrevocable for a reasonable time to allow completion. The teenager's active searching and retrieval of the bicycle was the requested performance itself, not mere preparation, so the woman's later attempt to pull the flyers came too late."
+    },
+    "trap": "The trap is assuming a reward offer stays freely revocable until the moment of delivery. Once the offeree starts performing the very act the offer requested, the offer converts into an option that cannot be revoked while performance is underway. A student might also get pulled toward the $50 payment as a consideration issue, which is a real doctrine but not the one controlling here."
+  },
+  {
+    "id": "contracts-preexisting-duty-001",
+    "subject": "Contracts",
+    "subtopic": "Consideration",
+    "tier": "HIGH",
+    "stem": "A homeowner hired a contractor in a signed writing to renovate her kitchen for $20,000. After the contractor tore out the old flooring, he discovered that the floor joists beneath the kitchen were rotted through, a condition that could not have been seen or reasonably anticipated before demolition began. The contractor told the homeowner that repairing the joists before he could safely continue would require substantial extra labor and materials, and he asked for an additional $3,000 to complete the job. The homeowner, wanting the kitchen finished before a family event, orally agreed to pay the extra amount. The contractor repaired the joists, finished the renovation, and asked to be paid the additional $3,000 along with the original $20,000. The homeowner paid the original $20,000 but refused to pay anything more, telling the contractor he had simply done what the original contract already required. Is the contractor entitled to the additional $3,000?",
+    "call": "Is the contractor entitled to the additional $3,000?",
+    "choices": {
+      "A": "Yes, because the unforeseen structural rot made the extra work a fair and equitable modification, excusing the need for new consideration.",
+      "B": "Yes, because the homeowner's written promise to pay the extra amount is enforceable regardless of consideration.",
+      "C": "No, because the contractor was already under a pre-existing duty to complete the kitchen renovation for the agreed price.",
+      "D": "No, because the modification was never placed in a separate signed writing supported by its own recital of consideration."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. The pre-existing duty rule ordinarily bars enforcement of a modification unsupported by new consideration, but the majority approach recognizes an exception where circumstances neither party anticipated at formation make the modification fair and equitable. Rot hidden beneath the flooring and undiscoverable before demolition is exactly this kind of unanticipated difficulty.",
+      "B": "Wrong. It states an overly broad rule; a bare written promise does not by itself dispense with the consideration requirement for a modification. The homeowner's promise here needed either new consideration or an applicable exception, not merely a writing.",
+      "C": "Wrong. This states the pre-existing duty rule correctly as a general matter but ignores the unforeseen-circumstances exception that fits these facts, so it reaches the wrong result on this record.",
+      "D": "Wrong. There is no requirement that a modification be memorialized in a separate signed writing with its own independent recital of consideration; this invents a formality the doctrine does not impose."
+    },
+    "trap": "The trap is stopping at the pre-existing duty rule the moment a party asks for more money mid-project, without checking whether the added difficulty was genuinely unforeseeable at formation. Rot that could not have been discovered before demolition began is the kind of circumstance that takes a modification outside the ordinary bar."
+  },
+  {
+    "id": "contracts-forbearance-002",
+    "subject": "Contracts",
+    "subtopic": "Consideration",
+    "tier": "HIGH",
+    "stem": "A woman believed, based on advice from a friend who was not a lawyer, that her neighbor's tree roots had cracked her driveway and that she had a viable claim against the neighbor for $4,000 in repair costs. In fact, under state law a landowner has no liability for damage caused by roots from a tree that grew naturally on his own property. The neighbor, wanting to avoid the hassle of a dispute, offered the woman $1,500 to drop any claim, and she signed a release agreeing not to sue in exchange for the $1,500, which the neighbor then paid. Six months later, the neighbor learned that his tree roots could never have supported a legal claim under state law and sued to recover the $1,500, arguing there had been no consideration for the release because the woman never actually had a valid claim. Will the neighbor recover the $1,500 from the woman?",
+    "call": "Will the neighbor recover the $1,500 from the woman?",
+    "choices": {
+      "A": "Yes, because the woman's underlying claim was legally invalid under the governing law on tree root damage.",
+      "B": "Yes, because a release of a legal claim must be supported by a claim that later proves valid to count as consideration.",
+      "C": "No, because the woman held a good-faith, reasonable belief that her claim was valid, which is sufficient consideration for forbearance.",
+      "D": "No, because the neighbor paid the $1,500 voluntarily, without any mistake about the legal merits of the woman's claim at the time."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. It overstates the effect of a claim's ultimate invalidity. Forbearance to sue on a claim can still supply consideration even if the claim later turns out to be invalid, so long as the forbearing party's belief in it was honest and reasonable.",
+      "B": "Wrong. This invents too strict a rule. The law does not require that the underlying claim actually be valid, only that the claimant reasonably and honestly believed it was, in order for forbearance to count as consideration.",
+      "C": "Correct. Forbearance to pursue a claim is valid consideration if the claimant had a good-faith and reasonable belief in the claim's validity, even if the claim turns out to lack merit. The woman's belief, though ultimately mistaken about tree-root law, was honestly and reasonably held, so the release was supported by consideration.",
+      "D": "Wrong. This pulls in the voluntary-payment rule from restitution doctrine, which addresses recovery of payments made under a mistake of fact, but that is not the operative issue here. The release's validity turns on whether the woman's forbearance was supported by consideration, not on whether the neighbor's payment was voluntary."
+    },
+    "trap": "A student who focuses only on whether the claim was legally valid will wrongly conclude there was no consideration once the tree-root defense law comes to light. The actual test asks whether the claimant's belief in the claim was honest and reasonable at the time of forbearance, not whether the claim would have succeeded."
+  },
+  {
+    "id": "contracts-condition-precedent-001",
+    "subject": "Contracts",
+    "subtopic": "Conditions & Performance",
+    "tier": "HIGH",
+    "stem": "A general contractor hired a subcontractor to install electrical wiring in a new office building for $50,000. Their written subcontract provided, 'Subcontractor shall be paid $50,000 within 15 days after Owner pays General Contractor for the electrical work.' The subcontractor completed the wiring on time and to specification. The owner, however, filed for bankruptcy protection before paying the general contractor for any part of the project, and the general contractor has still not been paid by the owner. The subcontractor demanded payment of the $50,000, and the general contractor refused, arguing that the owner's payment was an express condition precedent to its own duty to pay the subcontractor, and that condition had not occurred. Is the general contractor excused from paying the subcontractor?",
+    "call": "Is the general contractor excused from paying the subcontractor?",
+    "choices": {
+      "A": "Yes, because the subcontract clearly and unambiguously made the owner's payment an express condition precedent to the general contractor's duty to pay.",
+      "B": "No, because language merely fixing the time of payment is generally construed as a covenant, not a condition precedent, to avoid forfeiture.",
+      "C": "No, because a subcontractor's substantial performance of the wiring work automatically excuses any express conditions in the subcontract.",
+      "D": "Yes, because the subcontractor assumed the risk of the owner's insolvency by agreeing to a payment schedule tied to the owner's payment."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. Courts do enforce express conditions strictly when the language clearly and unambiguously creates one, but this clause is ambiguous: it reads just as naturally as fixing a payment deadline as it does as shifting the entire risk of the owner's nonpayment to the subcontractor.",
+      "B": "Correct. Because forfeiture is disfavored, ambiguous language that merely sets a time for payment tied to a third event is generally construed as a covenant (a 'pay-when-paid' clause) rather than a condition precedent that could extinguish the duty to pay entirely ('pay-if-paid'). The subcontractor is still owed payment within a reasonable time.",
+      "C": "Wrong. Substantial performance excuses failure to satisfy constructive (implied) conditions, not express conditions that the parties themselves wrote into the contract. It misapplies that doctrine to a different kind of condition.",
+      "D": "Wrong. This assumes, without support in the ambiguous clause, that the subcontractor knowingly agreed to bear the owner's insolvency risk. Courts do not read that risk-shifting result into ambiguous payment-timing language."
+    },
+    "trap": "The trap is treating any 'pay when paid by the owner' clause as an automatic, self-executing condition precedent that lets the general contractor walk away from payment entirely. Absent clear conditional language, courts read such clauses as merely fixing timing, preserving the subcontractor's right to be paid within a reasonable time."
+  },
+  {
+    "id": "contracts-satisfaction-clause-002",
+    "subject": "Contracts",
+    "subtopic": "Conditions & Performance",
+    "tier": "HIGH",
+    "stem": "A homeowner commissioned an artist to create a custom stained-glass window for her foyer, paying $6,000 up front. Their written contract stated the window must be completed 'to the personal satisfaction of the homeowner.' The artist spent three months designing and fabricating the window according to the specifications the homeowner had provided and delivered it on the agreed date. The window matched the agreed design in every respect. Two days later, the homeowner told the artist she was rejecting the window and demanded her money back. In truth, the homeowner had recently seen a similar window offered by another artist for $3,500 and simply wanted to save money, though she told the artist only that she was 'not satisfied' with the look of the piece. The artist sued for breach of contract. Will the artist prevail?",
+    "call": "Will the artist prevail?",
+    "choices": {
+      "A": "Yes, because a personal-satisfaction condition on artwork is judged subjectively, but rejection must still be honest and in good faith.",
+      "B": "Yes, because personal-satisfaction clauses for artistic work are unenforceable as against public policy and treated as mere surplusage.",
+      "C": "No, because a satisfaction clause creates an express condition the promisor may invoke at her own discretion for any reason.",
+      "D": "No, because commercial reasonableness, not personal taste, governs whether the window satisfied the parties' contract."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Where a contract involves personal taste or artistic judgment, satisfaction clauses are judged by a subjective standard, but the party invoking dissatisfaction must do so honestly and in good faith. The homeowner's true motive was price, not genuine dissatisfaction with the work, so her rejection was made in bad faith and did not excuse payment.",
+      "B": "Wrong. Personal-satisfaction clauses are fully enforceable contract terms; nothing renders them void as against public policy, and courts do not treat them as surplusage.",
+      "C": "Wrong. It overstates the subjective standard by dropping its good-faith limitation. A satisfaction clause is not unlimited discretion to reject for any reason at all, including a pretextual one.",
+      "D": "Wrong. Commercial or objective reasonableness governs satisfaction clauses for mechanical or commercial fitness (e.g., machinery meeting operating specifications), not contracts turning on personal aesthetic taste like a custom artwork commission."
+    },
+    "trap": "The trap is thinking a personal-satisfaction clause gives a party unfettered, unreviewable discretion to reject work for any reason (or, in the other direction, mistakenly importing the objective/commercial-reasonableness standard used for mechanical items). The correct rule blends both ideas: subjective taste governs, but the rejection must be genuine and in good faith."
+  },
+  {
+    "id": "contracts-repudiation-001",
+    "subject": "Contracts",
+    "subtopic": "Breach & Anticipatory Repudiation",
+    "tier": "HIGH",
+    "stem": "A manufacturer agreed in writing to build and deliver custom packaging equipment to a buyer by September 1, for $80,000, with $20,000 paid as a deposit. In early July, a fire damaged part of the manufacturer's production floor. The manufacturer's plant manager emailed the buyer: 'Because of the fire, we're not sure we can hit the September 1 date — there's a chance we could be a few weeks late, but we're still working on it.' Rather than responding to ask whether the manufacturer could still perform, the buyer emailed back the same day stating the contract was canceled, demanded return of its $20,000 deposit, and immediately placed an order for comparable equipment from another company at a price $12,000 higher. The manufacturer, whose plant was repaired by July 20 and which could have met the September 1 deadline, refused to return the deposit and refused to pay the $12,000 difference. The buyer sued the manufacturer for breach. Will the buyer prevail?",
+    "call": "Will the buyer prevail?",
+    "choices": {
+      "A": "Yes, because the manufacturer's email made it reasonably certain that it would not deliver the equipment by the contract date.",
+      "B": "Yes, because failing to deliver goods on the exact date specified is a material breach entitling the buyer to cover.",
+      "C": "No, because the buyer never gave the manufacturer written notice of the alleged breach before canceling the contract.",
+      "D": "No, because the manufacturer's vague uncertainty was not a clear, unequivocal repudiation, and the buyer should have sought assurances instead."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. It correctly states the standard for repudiation, an unequivocal statement making clear the party will not perform, but misapplies it here. The manufacturer's email expressed uncertainty and a hope of meeting the deadline, not a definite refusal to perform.",
+      "B": "Wrong. September 1 had not yet arrived when the buyer canceled in July, so there was no actual breach of a delivery date to point to; this choice conflates a completed breach at the due date with anticipatory repudiation before the due date.",
+      "C": "Wrong. There is no general requirement of written notice before canceling for repudiation or breach; this invents a formal prerequisite that doctrine does not impose here.",
+      "D": "Correct. A statement expressing mere doubt or difficulty, without a clear and unequivocal refusal to perform, does not amount to anticipatory repudiation. The buyer's proper course upon receiving an ambiguous statement like this was to demand adequate assurances of performance, not to immediately cancel and cover."
+    },
+    "trap": "The trap is treating any hedge-worded expression of difficulty as if it were a definite repudiation entitling the other side to cancel immediately. Equivocal language about a possible delay triggers only the right to demand adequate assurances; jumping straight to cancellation before the manufacturer even missed the deadline puts the buyer, not the manufacturer, in breach."
+  },
+  {
+    "id": "contracts-retraction-002",
+    "subject": "Contracts",
+    "subtopic": "Breach & Anticipatory Repudiation",
+    "tier": "HIGH",
+    "stem": "A supplier contracted to deliver 1,000 custom-printed t-shirts to a retailer by August 15 for a back-to-school promotion, for $10,000. On July 1, the supplier's owner called the retailer and said unequivocally, 'We're not going to be able to fulfill this order — we're out.' The retailer said nothing in response and took no action. On July 10, the supplier called back and said the problem had been resolved and it could deliver the full order by August 15 as originally promised, and it was in fact ready to perform. The retailer, who in the interim had not contracted with anyone else, had not told the supplier it considered the contract ended, and had not otherwise changed its position, refused to accept the retraction and immediately sued for breach based on the July 1 call, then bought shirts elsewhere at a higher price. Will the retailer succeed in an action for breach based on the July 1 statement?",
+    "call": "Will the retailer succeed in an action for breach based on the July 1 statement?",
+    "choices": {
+      "A": "Yes, because the supplier's July 1 statement was an unequivocal repudiation entitling the retailer to treat the contract as immediately breached.",
+      "B": "Yes, because a repudiating party can never retract a clear, unequivocal repudiation once it has been communicated to the other party.",
+      "C": "No, because the supplier retracted its repudiation before the retailer canceled, sued, or otherwise materially changed position in reliance on it.",
+      "D": "No, because the retailer had a duty to mitigate damages by accepting the retraction instead of purchasing shirts elsewhere."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. The July 1 statement was indeed an unequivocal repudiation, but this choice ignores the supplier's subsequent effective retraction on July 10, which occurred before the retailer took any action in reliance on the repudiation.",
+      "B": "Wrong. It overstates the rule; a repudiation is not permanently locked in the moment it is spoken. A repudiating party may retract it, restoring its duty to perform, as long as the other party has not yet canceled, sued, or detrimentally changed position in reliance.",
+      "C": "Correct. A repudiation can be retracted at any time before the aggrieved party cancels the contract, sues on the repudiation, or otherwise materially changes position in reliance on it. Because the retailer did none of those things before July 10, the supplier's retraction was effective and restored its duty to perform, leaving no breach based on the July 1 statement.",
+      "D": "Wrong. This mislabels the controlling doctrine as a mitigation-of-damages duty. The real question is whether the retraction was timely under the rules governing retraction of repudiation, not whether the retailer failed to minimize its losses."
+    },
+    "trap": "A student who knows that repudiation lets the aggrieved party sue immediately may forget the flip side: the repudiating party can undo it by retracting before the other side relies on it, cancels, or sues. Ten days of silence and inaction by the retailer left the door open for the supplier's retraction to work."
+  },
+  {
+    "id": "contracts-battle-forms-001",
+    "subject": "Contracts",
+    "subtopic": "UCC Formation & Battle of the Forms",
+    "tier": "HIGH",
+    "stem": "A furniture retailer, a merchant, sent a purchase order to a furniture manufacturer, also a merchant, for 200 dining chairs at $80 each, to be delivered within 30 days, with no mention of dispute resolution. The manufacturer mailed back a signed order confirmation restating the quantity, price, and delivery date, but adding a new clause: 'Any dispute arising under this contract shall be resolved exclusively through binding arbitration in the manufacturer's home state.' The retailer never objected to the confirmation, and without further communication the manufacturer shipped and the retailer accepted and paid for all 200 chairs. Six weeks later a dispute arose over alleged defects in twenty of the chairs, and the retailer sued the manufacturer in state court. The manufacturer moved to compel arbitration, relying on the clause in its order confirmation. Will the manufacturer's motion to compel arbitration succeed?",
+    "call": "Will the manufacturer's motion to compel arbitration succeed?",
+    "choices": {
+      "A": "No, because the arbitration clause was a material alteration and did not become part of the contract absent the retailer's express agreement.",
+      "B": "No, because a sale-of-goods contract between merchants is formed only on the exact terms stated in the buyer's original purchase order.",
+      "C": "Yes, because the confirmation was an acceptance, and additional terms proposed by a merchant become part of the contract unless the buyer promptly objects.",
+      "D": "Yes, because the retailer accepted and paid for all 200 chairs without ever objecting to the manufacturer's added arbitration term."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Between merchants, an additional term proposed in an acceptance becomes part of the contract unless it materially alters the deal. A clause forcing exclusive binding arbitration, waiving the right to sue in court, is treated as a material alteration, so it did not become part of the contract without the retailer's express assent, and silent performance is not enough.",
+      "B": "Wrong. This states the common-law mirror-image rule, which requires an acceptance to match the offer exactly. Article 2 displaces that rule for sales of goods, allowing a definite and seasonable acceptance to form a contract even with additional terms, so this answer applies the wrong body of law.",
+      "C": "Wrong. It states the general rule for additional terms between merchants but drops the material-alteration limitation, wrongly implying that any additional term becomes part of the contract as long as the buyer stays silent.",
+      "D": "Wrong. It correctly describes the retailer's conduct but draws the wrong legal conclusion from it. Accepting and paying for goods does not, by itself, manifest assent to a material additional term buried in the seller's confirmation."
+    },
+    "trap": "The trap is stopping at 'between merchants, additional terms come in unless the buyer objects' without checking whether the added term materially alters the bargain. Arbitration clauses, like warranty disclaimers or broad indemnification terms, are classic material alterations that require the other party's express agreement, not mere silence, to become binding."
+  },
+  {
+    "id": "contracts-battle-forms-002",
+    "subject": "Contracts",
+    "subtopic": "UCC Formation & Battle of the Forms",
+    "tier": "HIGH",
+    "stem": "A hardware wholesaler, a merchant, sent a purchase order to a tool manufacturer, also a merchant, for 500 power drills at $40 each. The manufacturer's standard order acknowledgment form, sent back the same week, restated the quantity and price but stated in bold capital letters at the top: 'SELLER'S ACCEPTANCE OF THIS ORDER IS EXPRESSLY CONDITIONED ON BUYER'S ASSENT TO THE ADDITIONAL TERM BELOW,' followed by a clause excluding the manufacturer's liability for any consequential damages. The wholesaler never signed or responded to the acknowledgment. The manufacturer nonetheless shipped the drills, and the wholesaler accepted and paid for them. Forty of the drills later proved defective and caused $15,000 in lost resale profits to the wholesaler. The wholesaler sued for consequential damages, and the manufacturer defended by pointing to the exclusion clause in its acknowledgment. Is the manufacturer's exclusion-of-consequential-damages clause part of the parties' contract?",
+    "call": "Is the manufacturer's exclusion-of-consequential-damages clause part of the parties' contract?",
+    "choices": {
+      "A": "Yes, because between merchants, an additional term in a seller's acceptance becomes part of the contract unless it materially alters it, and this one did.",
+      "B": "No, because the express condition made the acknowledgment a counteroffer, and the resulting contract by conduct includes only matching terms, not the exclusion clause.",
+      "C": "No, because a clause excluding a buyer's consequential lost-profit damages is unconscionable and unenforceable as a matter of law between merchants.",
+      "D": "Yes, because the wholesaler accepted delivery and paid the invoice without objecting to any term in the manufacturer's acknowledgment."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. This applies the ordinary additional-terms analysis for an unconditional acceptance, but the manufacturer's acknowledgment expressly conditioned its acceptance on the wholesaler's assent to the new term. Language like that takes the transaction out of the ordinary additional-term rule entirely.",
+      "B": "Correct. Because the acknowledgment expressly made acceptance conditional on assent to the new term, it operated as a counteroffer, not an acceptance, so no contract formed from the writings alone. The parties' later conduct, shipment, acceptance, and payment, formed a contract consisting only of the terms on which the writings agree plus applicable gap-filler rules, which do not exclude consequential damages.",
+      "C": "Wrong. It overstates the law; clauses excluding consequential damages between merchants are generally enforceable and are not automatically unconscionable, absent facts showing oppression or unfair surprise, which are not present here.",
+      "D": "Wrong. It correctly describes the wholesaler's conduct but draws the wrong conclusion. A contract formed by conduct after a conditional counteroffer includes only terms on which the parties' writings agree, not every term the seller happened to include in its rejected counteroffer."
+    },
+    "trap": "The trap is reflexively applying the familiar 'additional terms between merchants come in unless material' rule without noticing the acknowledgment's express proviso conditioning acceptance on assent. That language shifts the analysis to the counteroffer-and-conduct framework, under which only matching terms survive, not everything printed on the seller's form."
+  },
+  {
+    "id": "contracts-risk-loss-001",
+    "subject": "Contracts",
+    "subtopic": "UCC Performance & Risk of Loss",
+    "tier": "HIGH",
+    "stem": "A seller, a coffee bean merchant, contracted to ship 300 cases of specialty coffee beans to a buyer's warehouse, 'F.O.B. seller's loading dock,' under a contract requiring the beans to be a specific single-origin variety. The seller loaded 300 cases onto a common carrier's truck on Monday, but by mistake, 100 of the cases contained a different, cheaper variety of coffee beans that did not conform to the contract. While the truck was en route, it was in an accident, and the entire shipment, conforming and nonconforming cases alike, was destroyed. The buyer, who had not yet paid, refused to pay any part of the price, arguing that the risk of loss for the nonconforming cases remained on the seller. The seller argued that because the contract was F.O.B. its own loading dock, risk of loss passed to the buyer once the cases were loaded onto the carrier's truck, regardless of conformity. Who bore the risk of loss for the 100 nonconforming cases?",
+    "call": "Who bore the risk of loss for the 100 nonconforming cases?",
+    "choices": {
+      "A": "The buyer bore the risk for all 300 cases, because a shipment contract passes risk once goods reach the carrier, regardless of conformity.",
+      "B": "The seller bore the risk for all 300 cases, because one nonconforming tender defeats the shipment-contract risk allocation for the entire shipment.",
+      "C": "The buyer bore the risk for all 300 cases, because F.O.B. seller's dock terms conclusively fix risk at loading no matter what.",
+      "D": "The seller bore the risk for the 100 nonconforming cases, while the buyer bore the risk for the 200 conforming cases once loaded."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. It states the general shipment-contract rule correctly for conforming goods but wrongly extends it to the nonconforming cases as well. When a tender is nonconforming enough to give the buyer a right to reject, risk of loss for that nonconforming portion does not pass to the buyer at shipment.",
+      "B": "Wrong. It overstates the nonconforming-tender exception by letting it swallow the entire shipment. The exception affects only the nonconforming units; risk for the 200 conforming cases still passed normally to the buyer at loading.",
+      "C": "Wrong. This treats an F.O.B. seller's-dock term as an absolute rule with no exceptions, ignoring the settled carve-out for nonconforming tenders that give the buyer a right to reject.",
+      "D": "Correct. In a shipment contract, risk of loss ordinarily passes to the buyer once conforming goods are duly delivered to the carrier. But when goods are nonconforming enough to give the buyer a right to reject, risk of loss for those nonconforming goods remains on the seller until cure or acceptance. The 200 conforming cases passed risk to the buyer at loading; the 100 nonconforming cases did not."
+    },
+    "trap": "The trap is applying a blanket 'F.O.B. seller's dock means risk passes at loading' rule to the whole shipment without noticing the narrower exception: when goods tendered are nonconforming enough to give the buyer a right to reject, risk on that nonconforming portion stays with the seller until cure or acceptance, even though the shipment-contract default still governs the conforming goods."
+  },
+  {
+    "id": "contracts-installment-002",
+    "subject": "Contracts",
+    "subtopic": "UCC Performance & Risk of Loss",
+    "tier": "HIGH",
+    "stem": "A restaurant chain contracted with a produce distributor for delivery of fresh basil in twelve monthly installments of 200 pounds each, for a seasonal menu item, to be delivered by the first of each month and accepted or rejected installment by installment. In month three, the distributor delivered 200 pounds of basil, but 15 pounds, about 7.5%, showed early wilting that a diner might notice, though the wilted basil remained cosmetically imperfect and fully usable. The restaurant chain, frustrated because a competitor was undercutting its prices, notified the distributor it was rejecting the entire month-three shipment and terminating the whole twelve-month contract, then bought basil from a different supplier at a higher price for the rest of the year. The distributor sued for breach, arguing the restaurant chain had no right to reject the shipment or cancel the whole contract. Will the distributor prevail?",
+    "call": "Will the distributor prevail?",
+    "choices": {
+      "A": "No, because the perfect tender rule lets a buyer reject any installment or shipment that fails to conform exactly to specifications.",
+      "B": "No, because a buyer under an installment contract may cancel the entire contract whenever any single installment is nonconforming in any way.",
+      "C": "Yes, because minor cosmetic wilting in one installment did not substantially impair that installment's value or the value of the whole contract.",
+      "D": "Yes, because the restaurant chain failed to give the distributor written notice and a chance to cure before rejecting the shipment."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. It correctly states the perfect tender rule but applies the wrong rule to these facts. The perfect tender rule governs single-delivery contracts; installment contracts instead use the substantially-impairs standard for both rejecting an installment and canceling the whole agreement.",
+      "B": "Wrong. It overstates the cancellation standard for installment contracts, which requires substantial impairment of the value of the whole contract, a materially higher bar than any nonconformity in a single installment, which is not met here.",
+      "C": "Correct. Under the installment-contract rule, a buyer may reject a single installment only if the nonconformity substantially impairs its value and cannot be cured, and may cancel the entire contract only if the nonconformity substantially impairs the value of the whole contract. Minor, cosmetic wilting in 7.5% of one shipment, while the basil remained usable, meets neither threshold, so the restaurant chain had no right to reject or cancel.",
+      "D": "Wrong. It reaches the right conclusion for the wrong reason. While a seller's right to cure is relevant to installment contracts, the dispositive point here is that the defect never rose to the level of substantial impairment in the first place, not that the restaurant chain skipped a notice formality."
+    },
+    "trap": "The trap is reflexively applying the perfect tender rule, which lets a buyer reject for any nonconformity, forgetting that installment contracts substitute a higher substantial-impairment threshold for rejecting a single shipment, and an even higher one for canceling the entire agreement."
+  },
+  {
+    "id": "contracts-cover-damages-001",
+    "subject": "Contracts",
+    "subtopic": "Remedies & Damages",
+    "tier": "MED",
+    "stem": "An electronics distributor, a seller of goods, contracted to deliver 100 units of a specific tablet model to a retailer for $200 per unit, totaling $20,000, delivery by May 1. The seller failed to deliver, informing the buyer on April 20 that it could not supply the tablets. The market price for that tablet model from other distributors on April 20 was $220 per unit. Rather than shopping around, the buyer's manager, in a rush and without comparing prices, immediately purchased 100 units from the first distributor he found, an out-of-state supplier, at $260 per unit, a price no reasonably prudent buyer would have paid given readily available market alternatives at $220. The buyer sued the seller for damages, seeking the full $6,000 difference between the cover price and the contract price. The seller argued the buyer's damages should be capped at the market-price differential. What is the buyer most likely to recover?",
+    "call": "What is the buyer most likely to recover?",
+    "choices": {
+      "A": "$2,000, because the buyer's cover was not made in good faith or without unreasonable delay, limiting recovery to the market-price measure.",
+      "B": "$6,000, because a buyer who covers in good faith may recover the full cover-contract price difference, regardless of reasonableness.",
+      "C": "$0, because a buyer who fails to cover at the lowest available market price forfeits any right to damages for non-delivery.",
+      "D": "$4,000, because the buyer may split the difference between the market price and the cover price as a reasonable compromise measure."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. A buyer's cover damages are limited to the difference between the cover price and the contract price only when the cover purchase was made in good faith, without unreasonable delay, and in a commercially reasonable manner. Because the manager grabbed the first available supplier without comparison shopping despite readily available market alternatives, the cover purchase falls short of that standard, limiting the buyer to the market-price measure: ($220 minus $200) times 100 units, or $2,000.",
+      "B": "Wrong. It states the cover-damages rule but drops its good-faith and reasonableness requirements, wrongly suggesting a buyer's cover price is recoverable no matter how imprudently the purchase was made.",
+      "C": "Wrong. It overstates the consequence of an unreasonable cover purchase. Failing to cover reasonably does not forfeit all damages; the buyer still falls back on the market-price measure rather than losing its remedy entirely.",
+      "D": "Wrong. There is no 'split the difference' measure of damages in sale-of-goods law; this invents a compromise formula that does not exist in the UCC's remedial scheme."
+    },
+    "trap": "The trap is assuming any actual cover purchase automatically fixes the buyer's damages at the cover price. When the cover purchase itself is not made in good faith and in a commercially reasonable manner, without unreasonable delay, the buyer is not stripped of a remedy, but is instead limited to the market-price differential."
+  },
+  {
+    "id": "contracts-merger-clause-001",
+    "subject": "Contracts",
+    "subtopic": "Parol Evidence & Terms",
+    "tier": "MED",
+    "stem": "An employer and a job candidate negotiated for several weeks over the terms of the candidate's employment. During a phone call, the employer's hiring manager told the candidate, 'if you sign on, we'll also give you a $5,000 signing bonus.' The parties then signed a written employment agreement setting the candidate's salary, job title, and start date, and stating, 'This writing contains the entire agreement between the parties and supersedes all prior negotiations and agreements, oral or written.' The written agreement said nothing about a signing bonus. After starting work, the employee asked about the $5,000 bonus, and the employer refused to pay it, pointing to the written agreement. The employee sued for breach of the oral promise of a signing bonus, seeking to introduce evidence of the hiring manager's phone call statement. Will the employee be permitted to introduce that evidence?",
+    "call": "Will the employee be permitted to introduce that evidence?",
+    "choices": {
+      "A": "Yes, because evidence of a consistent additional term is always admissible under the parol evidence rule if it does not contradict the writing.",
+      "B": "No, because the merger clause shows the parties intended the writing as a complete integration, barring evidence of prior consistent additional terms.",
+      "C": "Yes, because the parol evidence rule bars only evidence of prior agreements that directly contradict an express term of the writing.",
+      "D": "No, because oral promises made during employment negotiations are never enforceable once the parties sign a final written agreement."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. It overstates the rule by ignoring the distinction between partial and complete integrations. Consistent additional terms can come in to supplement a partially integrated writing, but not one the parties intended as a complete and final expression of their agreement.",
+      "B": "Correct. An explicit merger clause is strong evidence that the parties intended the writing to be a complete integration. Once a writing is completely integrated, the parol evidence rule bars evidence of prior or contemporaneous terms even when, like this bonus promise, they are merely additional and do not contradict anything in the writing.",
+      "C": "Wrong. It correctly describes what a partial integration excludes, prior terms that contradict the writing, but incompletely describes a complete integration, which excludes consistent additional terms too, not just contradictory ones.",
+      "D": "Wrong. It states a false categorical rule. Oral promises can remain enforceable in various circumstances, such as when the later writing is not a complete integration; the issue here is integration, not a blanket ban on oral employment promises."
+    },
+    "trap": "The trap is remembering that consistent additional terms are generally admissible, true for partially integrated writings, without accounting for an explicit merger clause, which signals complete integration and excludes even non-contradictory terms like an unmentioned signing bonus."
+  },
+  {
+    "id": "contracts-economic-duress-001",
+    "subject": "Contracts",
+    "subtopic": "Formation Defenses",
+    "tier": "MED",
+    "stem": "A wedding venue owner hired a caterer to provide food for a wedding reception for $15,000, with the wedding date set for June 20. One week before the wedding, with no unforeseen cost increase or supply problem, the caterer called the owner and said, 'Pay me an extra $5,000 by tomorrow, or I walk away from this wedding.' The caterer knew that no other caterer could be found and prepared in time for the June 20 date, and the owner, panicked, signed a written amendment agreeing to pay the additional $5,000. The caterer performed the catering services as originally planned, without any changes to the scope of work. After the wedding, the owner paid the original $15,000 but refused to pay the additional $5,000, and the caterer sued for the balance. Is the $5,000 amendment enforceable?",
+    "call": "Is the $5,000 amendment enforceable?",
+    "choices": {
+      "A": "Yes, because the parties' written amendment increasing the price is a valid, enforceable modification of an existing service contract.",
+      "B": "Yes, because the caterer gave new consideration for the extra $5,000 by promising to still perform as originally agreed.",
+      "C": "No, because a modification of a service contract must be supported by new consideration, and the caterer gave none here.",
+      "D": "No, because the caterer's improper threat to breach left the owner with no reasonable alternative, amounting to economic duress."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. It treats the writing itself as sufficient to validate the modification, ignoring that a modification procured through an improper threat is voidable regardless of whether it was later put in writing.",
+      "B": "Wrong. Promising to perform only what one is already obligated to do under the existing contract is not new consideration under the pre-existing duty rule; the caterer's promise added nothing beyond its original obligation.",
+      "C": "Wrong. Although true that no new consideration was given, this is a right-conclusion, wrong-reason answer. The more precise and controlling problem is that the owner's assent was coerced by an improper threat, which independently voids the modification regardless of consideration analysis.",
+      "D": "Correct. A modification obtained through an improper threat to breach an existing contract, made without any legitimate justification and leaving the other party no reasonable alternative given the time pressure, is unenforceable as procured by economic duress. The caterer's threat, with no unforeseen circumstance behind it, fits this doctrine precisely."
+    },
+    "trap": "A student who spots the missing new consideration may stop there, but the more precise issue is economic duress: an improper threat to breach that leaves the other party no reasonable alternative voids assent to a modification independent of whether consideration was given. This contrasts with a modification prompted by genuinely unforeseen circumstances, which can be enforceable even without new consideration."
+  },
+  {
+    "id": "contracts-frustration-001",
+    "subject": "Contracts",
+    "subtopic": "Discharge & Impracticability",
+    "tier": "MED",
+    "stem": "A company rented rooftop space from a building owner for one evening, July 4, for $8,000, specifically to host clients while watching the city's annual fireworks display, advertised to launch from a barge visible from that rooftop. The written lease stated the space was for 'a private client event on July 4' but did not mention fireworks. During negotiations, the company's event planner told the building owner's leasing agent several times that the whole point of choosing that rooftop was its unobstructed view of the fireworks. Two days before July 4, the city, citing an unrelated drought-related fire risk that arose only that week, canceled the fireworks display entirely. The company still had full, undiminished access to the rooftop on July 4 but no longer wanted it and refused to pay, and the building owner sued for the $8,000. Will the building owner prevail?",
+    "call": "Will the building owner prevail?",
+    "choices": {
+      "A": "Yes, because the company received full, undiminished access to the rooftop exactly as the lease provided on July 4.",
+      "B": "Yes, because frustration of purpose applies only when a contract's specific purpose is expressly written into its terms.",
+      "C": "No, because the fireworks display was the mutually understood purpose of the lease, and its unforeseeable cancellation discharged the duty to pay.",
+      "D": "No, because the city's cancellation of the fireworks display made the company's performance under the lease objectively impossible."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. This is a true fact stated as if it defeated the company's defense, but frustration of purpose applies precisely when performance remains fully possible while the underlying purpose has nonetheless been destroyed; continued access to the rooftop does not itself defeat the defense.",
+      "B": "Wrong. It invents a writing requirement that does not exist. The mutually understood purpose can be established through the parties' communications during negotiations, as it was here, without being written into the lease itself.",
+      "C": "Correct. Frustration of purpose discharges a party's duty when the principal purpose the parties understood as the basis for the contract is substantially destroyed by an unforeseeable, supervening event not caused by and not the risk of the party seeking discharge. Both parties understood the fireworks view as the point of the lease, and its unforeseeable cancellation destroyed that purpose even though the rooftop itself remained available.",
+      "D": "Wrong. This mislabels the doctrine. Impracticability excuses performance that has become objectively impossible or impracticable; here, the company's performance, paying rent for available rooftop access, remained entirely possible. The correct doctrine is frustration of purpose, not impracticability."
+    },
+    "trap": "The trap is confusing frustration of purpose with impracticability, or assuming that because the rooftop remained physically available, nothing excuses payment. Frustration of purpose applies specifically to cases where performance is still possible but its value to one party has been destroyed by an unforeseeable event neither party caused or assumed the risk of."
+  },
+  {
+    "id": "contracts-one-year-rule-001",
+    "subject": "Contracts",
+    "subtopic": "Statute of Frauds",
+    "tier": "LOW",
+    "stem": "On March 1, a software company orally hired a freelance developer to build a custom inventory-management application. The parties agreed the developer would be paid $60,000 upon 'final delivery and acceptance of a fully functioning application,' with no fixed deadline specified in their conversation. Based on the scope of the project, both parties expected the work would likely take about eighteen months, and the developer told the company at the time of hiring that he doubted he could finish any sooner. In fact, the developer worked with unusual speed and delivered a fully functioning application that the company accepted on November 1 of that same year, eight months after the oral agreement. When the company later refused to pay, citing the parties' failure to put the agreement in writing, the developer sued for breach. Is the oral agreement enforceable despite the absence of a writing?",
+    "call": "Is the oral agreement enforceable despite the absence of a writing?",
+    "choices": {
+      "A": "Yes, because the agreement could theoretically be finished within one year of its making, so it fell outside the statute of frauds.",
+      "B": "Yes, because the developer's full performance within eight months removed the agreement from the statute of frauds regardless of its original scope.",
+      "C": "No, because both parties expected at the time of contracting that the project would take about eighteen months to finish.",
+      "D": "No, because the $60,000 payment amount required the agreement to be evidenced by a signed writing under the statute of frauds."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. The one-year provision applies only to agreements that cannot possibly be performed within one year of their making, judged as of the moment of formation and looking only at theoretical possibility, not likelihood. Because the project could in theory have been completed within a year, even though both parties doubted it would be, the agreement never fell within the statute of frauds in the first place, so no writing was required.",
+      "B": "Wrong. It reaches the correct conclusion through the wrong doctrine. The reason this agreement escapes the statute of frauds is that it was theoretically capable of completion within a year at formation, not that the developer's actual full performance later removed it from the statute; the one-year provision generally does not include a full-performance exception the way the land-contract part-performance doctrine does.",
+      "C": "Wrong. It correctly recounts the parties' subjective expectations but applies the wrong legal test. The one-year provision turns on objective, theoretical possibility of performance within a year, not on what the parties actually anticipated or thought likely.",
+      "D": "Wrong. It invents a dollar-threshold writing requirement for services contracts. No such general provision exists in the statute of frauds; a $500-or-more threshold applies to sales of goods under Article 2, not to a services agreement like this one."
+    },
+    "trap": "The trap is fixating on the parties' eighteen-month expectation and concluding the one-year provision must apply. The controlling test asks only whether the contract could theoretically have been completed within a year as of formation, regardless of what the parties expected or how long performance actually took."
+  },
+  {
+    "id": "contracts-as-is-disclaimer-001",
+    "subject": "Contracts",
+    "subtopic": "Warranties",
+    "tier": "LOW",
+    "stem": "A machine shop purchased a used industrial pump from an equipment dealer, a merchant seller. During negotiations, the dealer's salesperson told the buyer, 'This pump was fully reconditioned last year and is in excellent working condition.' The parties then signed a written purchase order that stated, in bold capital letters directly above the signature line, 'THIS PUMP IS SOLD AS IS, WITH ALL FAULTS, AND SELLER DISCLAIMS ALL IMPLIED WARRANTIES, INCLUDING THE IMPLIED WARRANTY OF MERCHANTABILITY.' Two weeks after delivery, the pump failed catastrophically, and an inspection revealed it had never actually been reconditioned and had significant internal corrosion predating the sale. The buyer sued the dealer for breach of warranty. The dealer argued that the 'as is' clause barred any warranty claim. Will the buyer prevail on a warranty claim despite the 'as is' clause?",
+    "call": "Will the buyer prevail on a warranty claim despite the 'as is' clause?",
+    "choices": {
+      "A": "No, because the as-is clause was conspicuous and in writing, sufficient to disclaim both implied and express warranties made during the sale.",
+      "B": "Yes, because the as-is clause validly disclaimed the implied warranty of merchantability but not the salesperson's separate express warranty about the pump's condition.",
+      "C": "No, because oral statements made before signing a written agreement are automatically merged into and superseded by the terms of that writing.",
+      "D": "Yes, because a used-goods dealer can never disclaim the implied warranty of merchantability no matter how clear or conspicuous the disclaimer is."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Wrong. It correctly states that a conspicuous, written as-is clause validly disclaims implied warranties, but wrongly extends that effect to a separately made express warranty. An as-is disclaimer of implied warranties does not, without more, negate a seller's own affirmation of fact that created an express warranty.",
+      "B": "Correct. A conspicuous as-is clause is an effective way to disclaim the implied warranty of merchantability. But the salesperson's statement that the pump was reconditioned and in excellent condition was an affirmation of fact forming the basis of the bargain, creating a separate express warranty that the as-is clause, aimed only at implied warranties, did not disclaim.",
+      "C": "Wrong. This invokes a merger-style rule but misapplies it. A factual representation made as part of the basis of the bargain can create an express warranty that survives alongside a written agreement unless the writing specifically negates that particular representation, which this as-is clause did not do.",
+      "D": "Wrong. It overstates the law. Sellers of used goods can validly disclaim the implied warranty of merchantability using conspicuous language such as 'as is,' contrary to this categorical claim that such a disclaimer is never possible."
+    },
+    "trap": "The trap is assuming a broad, conspicuous as-is clause wipes out every warranty theory in the deal. As-is language operates specifically on implied warranties; it takes more explicit, targeted language to disclaim a seller's own separate factual representation that created an express warranty."
+  },
+  {
+    "id": "contracts-vesting-001",
+    "subject": "Contracts",
+    "subtopic": "Third-Party Beneficiaries",
+    "tier": "LOW",
+    "stem": "A homeowner owed a contractor $10,000 for a completed renovation. To satisfy this debt, the homeowner entered into a separate written contract with a landscaping company under which the landscaping company would perform $10,000 worth of landscaping work directly for the contractor, in full satisfaction of the homeowner's debt to the contractor. The contractor was told about this arrangement and, pleased, called the landscaping company to schedule a start date, but did not sign anything or pay any money. Two days later, before the landscaping company had begun any work, the homeowner and the landscaping company mutually agreed in writing to cancel their contract, because the homeowner decided to pay the contractor directly with cash instead. The contractor objected, insisting the landscaping company was still obligated to perform the $10,000 in work for him. Can the contractor enforce the original agreement between the homeowner and the landscaping company?",
+    "call": "Can the contractor enforce the original agreement between the homeowner and the landscaping company?",
+    "choices": {
+      "A": "Yes, because a creditor beneficiary may always enforce the contract against the promisor, regardless of any later modification or rescission by the original parties.",
+      "B": "No, because only a donee beneficiary, not a creditor beneficiary, may enforce a third-party contract once it has been formed.",
+      "C": "Yes, because the contractor's phone call scheduling a start date was a manifestation of assent that made his rights vest irrevocably.",
+      "D": "No, because the contractor's rights had not yet vested, since he had not sued, detrimentally relied, or assented at the parties' request."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Wrong. It overstates a creditor beneficiary's rights. A creditor beneficiary can enforce the contract only once those rights have vested; before vesting, the original parties remain free to modify or rescind the contract without the beneficiary's consent.",
+      "B": "Wrong. Both intended creditor beneficiaries and donee beneficiaries can enforce a contract once their rights have vested; the creditor/donee distinction affects the promisee's own remedies, not whether the beneficiary may sue at all.",
+      "C": "Wrong. It states a real vesting trigger, manifestation of assent, but misapplies it. Vesting by manifestation of assent generally requires the beneficiary's assent to be made at the request of one of the contracting parties; an unprompted phone call by the beneficiary himself, without more, is not sufficient.",
+      "D": "Correct. An intended beneficiary's rights vest, becoming immune from unilateral modification or rescission by the promisor and promisee, only when the beneficiary sues on the promise, materially and justifiably relies on it, or manifests assent to it at the request of one of the parties. The contractor did none of these before the homeowner and the landscaping company rescinded, so his rights had not yet vested and the rescission was effective."
+    },
+    "trap": "A student who correctly identifies the contractor as an intended creditor beneficiary able to enforce the deal in the abstract may overlook the vesting requirement. Rights do not vest the instant a third-party contract is signed; the beneficiary's own casual, unprompted inquiry is not enough, so the original parties remained free to rescind."
+  },
+  {
+    "id": "contracts-anti-assignment-001",
+    "subject": "Contracts",
+    "subtopic": "Assignment & Delegation",
+    "tier": "LOW",
+    "stem": "A commercial tenant leased retail space from a landlord under a five-year written lease that provided, 'Tenant shall not assign this lease without Landlord's prior written consent.' The lease did not state that a violating assignment would be void or invalid. Two years into the lease, the tenant, without asking the landlord, executed a written assignment transferring all of its rights and duties under the lease to a new business that wanted to take over the space. The new business began operating in the space and paying rent directly to the landlord, who accepted the payments for several months without comment. The landlord then discovered the assignment had never been consented to and sued to have the assignment declared invalid and to evict the new business as a trespasser. Is the assignment to the new business valid despite the lack of the landlord's consent?",
+    "call": "Is the assignment to the new business valid despite the lack of the landlord's consent?",
+    "choices": {
+      "A": "No, because the anti-assignment clause made any assignment without the landlord's prior written consent completely void and without legal effect.",
+      "B": "No, because rights and duties under a commercial lease may never be assigned without the express prior consent of the other party.",
+      "C": "Yes, because absent language voiding a nonconsensual transfer, the clause is read only as a covenant not to assign, giving a damages claim.",
+      "D": "Yes, because the landlord waived any objection to the assignment by accepting rent directly from the new business for several months."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Wrong. This would be the correct result only if the clause had expressly stated that a nonconsensual assignment would be void; this clause contains no such language, so the assignment is not automatically void on these facts.",
+      "B": "Wrong. It overstates the law. Contract rights and duties are generally freely assignable and delegable by default; an anti-assignment clause is an exception that must be given effect according to its actual wording, not an absolute categorical bar.",
+      "C": "Correct. A clause merely prohibiting assignment without consent, without language declaring a nonconsensual assignment void or invalid, is generally construed only as the tenant's covenant not to assign. Breaching that covenant exposes the tenant to a claim for damages, but it does not deprive the tenant of the power to make an effective transfer, so the assignment to the new business remains valid.",
+      "D": "Wrong. It reaches the right result through the wrong reasoning. Waiver by accepting rent is a plausible separate theory, but it is not what makes this assignment effective; the assignment was already legally valid under the settled construction of anti-assignment clauses lacking void language, independent of the landlord's later conduct."
+    },
+    "trap": "The trap is assuming any violation of an anti-assignment clause automatically voids the transfer. Courts distinguish between a clause that merely promises not to assign, breach of which supports only a damages claim, and one that expressly voids nonconsensual transfers; ambiguous restrictions are read the first way to avoid unnecessary restraints on alienation."
+  }
+]

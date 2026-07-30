@@ -1,0 +1,420 @@
+[
+  {
+    "id": "crimpro-standing-passenger-001",
+    "subject": "Criminal Procedure",
+    "subtopic": "Fourth Amendment — Searches & Seizures",
+    "tier": "HIGH",
+    "stem": "Police stopped a car after observing a broken taillight. The car was owned and driven by the defendant's friend; the defendant rode in the front passenger seat. During the stop, an officer noticed a closed nylon bag on the floorboard near the defendant's feet and opened it, discovering a handgun inside. The defendant was charged with unlawful possession of a firearm. Before trial, he moved to suppress the handgun, arguing the officer had no justification for opening the bag. At the suppression hearing, the defendant testified he had never seen the bag before it appeared in the car and denied any connection to it. The driver testified she had never seen the bag either and did not know how it came to be on the floorboard. No evidence tied the bag to either occupant.",
+    "call": "Should the court suppress the handgun as evidence against the defendant?",
+    "choices": {
+      "A": "No, because the defendant disclaimed any ownership or possessory interest in the bag, leaving him without a reasonable expectation of privacy in its contents.",
+      "B": "No, because passengers in a car they do not own can never contest a search of items found inside the car.",
+      "C": "Yes, because the officer lacked reasonable suspicion to believe the bag contained a weapon.",
+      "D": "Yes, because opening a closed container inside a vehicle always requires a warrant absent express consent."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Fourth Amendment rights are personal; a defendant must show he had a legitimate expectation of privacy in the place or thing searched. By denying any connection to the bag, the defendant forfeited standing to challenge its search, regardless of the search's underlying legality.",
+      "B": "Wrong rule stated categorically. Passengers can have standing over areas or items connected to them (their own belongings, their person, sometimes the vehicle itself); the bar here is the defendant's own disclaimer of the bag, not a blanket rule about passengers.",
+      "C": "This addresses the merits of the search (reasonable suspicion for a protective search) but the court never reaches the merits because the defendant lacks standing to raise the challenge at all.",
+      "D": "This states a merits-based warrant argument that the court never reaches once standing is absent; it also overstates the warrant requirement, since exceptions like the automobile exception can apply to vehicle containers."
+    },
+    "trap": "The bar-exam trap is analyzing the reasonableness of the officer's search of the bag (weapon frisk, automobile exception, warrant requirement) when the case never gets there. Because the defendant affirmatively disclaimed the bag, he lacks Fourth Amendment standing, which is a threshold question that moots the merits entirely."
+  },
+  {
+    "id": "crimpro-openfields-curtilage-002",
+    "subject": "Criminal Procedure",
+    "subtopic": "Fourth Amendment — Searches & Seizures",
+    "tier": "HIGH",
+    "stem": "Acting on an anonymous tip, an officer walked up the defendant's long gravel driveway, past the house, and continued on foot into a large pasture behind the residence. Roughly two hundred yards from the house, past a wire fence enclosing the pasture and several posted \"No Trespassing\" signs, the officer reached an old barn standing alone in the open field. Through a gap in the barn's siding, he observed rows of marijuana plants growing inside. He did not enter the barn. Based on his observations, officers later obtained a warrant, searched the property, and seized the plants. The defendant was charged with cultivation and moved to suppress, arguing that the officer's initial observation was an unlawful warrantless search of a fenced, posted portion of his land that he had taken steps to keep private.",
+    "call": "Did the officer's observation of the marijuana plants constitute a Fourth Amendment search requiring probable cause or a warrant?",
+    "choices": {
+      "A": "Yes, because the officer's physical trespass onto the defendant's land alone constitutes a Fourth Amendment search.",
+      "B": "No, because the barn was located in an open field beyond the home's curtilage, so the officer's observations there receive no Fourth Amendment protection regardless of the trespass or posted signage.",
+      "C": "No, because the marijuana plants were in plain view from a lawful vantage point.",
+      "D": "Yes, because the fence and \"No Trespassing\" signs created a reasonable expectation of privacy that society is prepared to recognize."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "A physical trespass onto property can trigger the Fourth Amendment when it invades a constitutionally protected area (the home or its curtilage), but open fields receive no such protection, so trespass alone is not enough here.",
+      "B": "Correct. Under the open-fields doctrine, land lying outside the curtilage of the home receives no Fourth Amendment protection, even if it is fenced, posted, and the officer trespassed to reach it. A barn far from the house, outside any enclosure tied to the residence, falls outside the curtilage.",
+      "C": "This reaches the right result for the wrong reason: the plain view doctrine presupposes the officer was lawfully positioned after some prior justified intrusion into a protected area; here, no such intrusion analysis is needed because the open field itself is unprotected.",
+      "D": "Wrong. The open-fields doctrine expressly holds that fencing and \"No Trespassing\" signs do not convert an open field into a constitutionally protected area, because society does not recognize a reasonable expectation of privacy in open fields."
+    },
+    "trap": "Students see a fence, posted signs, and a trespass and assume curtilage protection applies. The doctrinal point (Oliver v. United States) is that open fields are categorically unprotected no matter what steps an owner takes to exclude the public; the curtilage analysis (proximity to home, enclosure, use, and observability) only matters for areas immediately surrounding the dwelling."
+  },
+  {
+    "id": "crimpro-private-search-doctrine-003",
+    "subject": "Criminal Procedure",
+    "subtopic": "Fourth Amendment — Searches & Seizures",
+    "tier": "HIGH",
+    "stem": "A shipping company employee, following routine company procedure for a damaged package, opened it and found a brick-shaped object wrapped in cellophane containing a white powder. The employee called police. When an officer arrived, he examined the package, viewed the same brick the employee had already exposed, and removed a small sample of the powder to field-test it, confirming it was cocaine. The defendant, the package's addressee, was charged with drug trafficking and moved to suppress the evidence, arguing the officer's warrantless examination and field test constituted an unlawful search. The officer testified he did not manipulate or view anything beyond what the employee had already exposed to view before the officer's arrival.",
+    "call": "Should the cocaine be suppressed as the product of an unlawful search?",
+    "choices": {
+      "A": "Yes, because the officer opened the package without a warrant despite having time to obtain one.",
+      "B": "Yes, because the employee's private search must be combined with the officer's later warrantless search when assessing overall reasonableness.",
+      "C": "No, because the officer's inspection did not exceed the scope of the employee's private search, and testing the substance for narcotics did not itself invade any legitimate privacy interest.",
+      "D": "No, because the Fourth Amendment never applies to packages shipped through a commercial carrier."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "The warrant requirement is irrelevant if no Fourth Amendment search occurred in the first place; a warrant is not required for government conduct that does not exceed a prior private search's scope.",
+      "B": "Misstates the doctrine. The private search and the officer's follow-up examination are not simply combined; the question is whether the officer's viewing exceeded the scope of what the private party had already exposed.",
+      "C": "Correct. Because the officer viewed only what the employee had already privately exposed, there was no additional Fourth Amendment intrusion. And a chemical test that can only reveal whether a substance is contraband does not implicate any legitimate privacy interest, so it is not a search at all.",
+      "D": "Overbroad. The Fourth Amendment can apply to packages in transit; the reason no violation occurred here is the private-search doctrine and the narrow scope of the officer's follow-up, not a blanket carrier exception."
+    },
+    "trap": "The trap is treating the officer's warrantless examination as an ordinary police search requiring justification. Because a private party (not the government) conducted the initial search, the Fourth Amendment analysis (United States v. Jacobsen) asks only whether the officer's subsequent look exceeded what was already exposed — here it did not, and testing for contraband is not a cognizable search."
+  },
+  {
+    "id": "crimpro-sitigant-scope-004",
+    "subject": "Criminal Procedure",
+    "subtopic": "Fourth Amendment — Warrants & Exceptions",
+    "tier": "HIGH",
+    "stem": "An officer ran a license plate check during a routine patrol and discovered the driver of a parked car had an outstanding warrant for an unpaid traffic fine. The officer approached, confirmed the driver's identity, arrested him on the warrant, handcuffed him, and placed him in the back of the patrol car. With the driver secured and the car's other occupant having already left the scene, the officer then searched the vehicle's passenger compartment and found a glass pipe with drug residue under the front seat. The driver was charged with drug paraphernalia possession and moved to suppress the pipe, arguing the vehicle search was unlawful because he was already secured and the arrest had nothing to do with drugs.",
+    "call": "Was the vehicle search valid as a search incident to the arrest?",
+    "choices": {
+      "A": "Yes, because a search incident to a lawful arrest always permits a full search of the vehicle's passenger compartment.",
+      "B": "Yes, because the officer had a valid arrest warrant, so any evidence found anywhere in the vehicle during the stop was lawfully seized.",
+      "C": "No, because police must always obtain a warrant before searching a vehicle following a custodial arrest.",
+      "D": "No, because the defendant was secured in the patrol car and the arrest offense (an unpaid fine) would not likely yield evidence inside the vehicle."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "States the older, now-rejected rule. A vehicle search incident to arrest is no longer automatic; it is limited to situations where the arrestee is unsecured and within reaching distance of the passenger compartment, or where it is reasonable to believe evidence of the arrest offense is in the vehicle.",
+      "B": "Confuses an arrest warrant with authority to search the vehicle; a warrant for the person does not itself justify a search of the car, and no plain view or other exception is described on these facts.",
+      "C": "Overstates the law; several exceptions, including the automobile exception with probable cause, permit warrantless vehicle searches. The problem here is not the absence of a warrant in the abstract, but the absence of any applicable exception.",
+      "D": "Correct. Under the controlling two-part test, a vehicle search incident to arrest is permitted only if the arrestee is unsecured and within reach of the compartment, or if it is reasonable to believe the vehicle contains evidence of the offense of arrest. Neither condition was met here."
+    },
+    "trap": "This looks like a routine search-incident-to-arrest question, but it tests whether the student remembers the modern limiting rule (Arizona v. Gant) rather than the old automatic-search rule from Belton. A secured arrestee and an offense unrelated to evidence in the car defeats both prongs of the exception."
+  },
+  {
+    "id": "crimpro-gates-totality-tip-005",
+    "subject": "Criminal Procedure",
+    "subtopic": "Fourth Amendment — Warrants & Exceptions",
+    "tier": "HIGH",
+    "stem": "Police received an unsigned letter alleging that a married couple was selling drugs from their home and that the wife regularly flew alone to another state, stayed only one night, and returned the next day carrying drugs. Detectives verified through flight records that the wife had taken exactly the described one-night trip on the date specified in the letter, and surveillance confirmed she deplaned, went straight to a hotel, and returned to the airport early the next morning. Based on an affidavit describing these corroborated details along with the letter's allegations, a magistrate issued a warrant to search the couple's home, where officers found cocaine. The defendant husband moved to suppress, arguing the affidavit was insufficient because it rested on an anonymous, uncorroborated accusation.",
+    "call": "Was the search warrant supported by probable cause?",
+    "choices": {
+      "A": "Yes, because under the totality of the circumstances, the police's independent corroboration of the tip's predictive details supplied a substantial basis for the magistrate's probable cause finding.",
+      "B": "Yes, because an anonymous tip alone, regardless of corroboration, is always sufficient to establish probable cause.",
+      "C": "No, because the affidavit failed to separately establish both the informant's veracity and the informant's basis of knowledge.",
+      "D": "No, because anonymous tips can never support a probable cause finding unless the informant's identity is disclosed to the magistrate."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Under the totality-of-the-circumstances approach, an anonymous tip's reliability can be established through independent police corroboration of its predictive details, even without separately proving the informant's veracity or basis of knowledge. The corroborated travel pattern here supplied that reliability.",
+      "B": "Overstates the rule; an uncorroborated anonymous tip alone is generally insufficient. It was the corroboration, not the tip by itself, that supplied probable cause.",
+      "C": "This describes the older, rigid two-pronged test that required independently establishing both veracity and basis of knowledge. That rigid approach was replaced by the totality-of-the-circumstances test, under which strong corroboration can compensate for weakness in either prong.",
+      "D": "Overstates the law; a magistrate need not know an informant's identity to find probable cause when the tip's details are sufficiently corroborated."
+    },
+    "trap": "The trap is applying the retired Aguilar-Spinelli two-pronged test (veracity and basis of knowledge as independent, mandatory requirements) instead of the controlling totality-of-the-circumstances test from Illinois v. Gates, under which corroboration of predictive detail can substitute for a formal showing on either prong."
+  },
+  {
+    "id": "crimpro-apparent-authority-consent-006",
+    "subject": "Criminal Procedure",
+    "subtopic": "Fourth Amendment — Warrants & Exceptions",
+    "tier": "HIGH",
+    "stem": "Police went to an apartment to arrest a suspect, believing he still lived there based on a report filed three weeks earlier. A woman answered the door, told officers it was \"our place,\" produced a key that opened the door, and consented to a search when officers explained they were looking for the suspect. Officers searched the apartment and found drugs in a closet. It later emerged that the woman's lease had ended two weeks before the search and she had moved out, though she retained her key and some belongings remained in the apartment. The suspect, who had resumed sole occupancy after the woman moved out, was charged with drug possession and moved to suppress, arguing the woman had no authority to consent to the search.",
+    "call": "Was the evidence discovered during the search admissible?",
+    "choices": {
+      "A": "Yes, because a person who currently possesses a key to a residence always has actual authority to consent to its search.",
+      "B": "Yes, because the officers reasonably believed, based on the circumstances, that the woman had authority to consent to the search, even though she did not actually still live there.",
+      "C": "No, because consent to search premises must be given by the person who holds legal title to them.",
+      "D": "No, because the woman lacked actual authority to consent, since she had moved out before the search occurred."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Overstates the rule; mere possession of a key does not automatically establish actual authority, especially once the person has moved out and no longer has a possessory interest.",
+      "B": "Correct. Even where a consenting party lacks actual authority, a search is valid if officers reasonably, though mistakenly, believed the person had authority to consent, based on the circumstances known to them at the time. Her statement, key, and apparent connection to the apartment supported that reasonable belief.",
+      "C": "Misstates the law; legal title is irrelevant to consent authority. Common authority based on mutual use and access, not title, is the relevant standard, and even that is unnecessary where apparent authority exists.",
+      "D": "Reaches the wrong outcome; while true that she lacked actual authority, the apparent-authority doctrine independently validates the search based on the officers' reasonable, good-faith belief, so the evidence is not suppressed."
+    },
+    "trap": "The trap is stopping the analysis at \"she didn't actually still live there,\" which would suggest suppression. The apparent-authority doctrine (Illinois v. Rodriguez) validates consent searches based on the officers' reasonable belief at the time, even when that belief later proves factually mistaken."
+  },
+  {
+    "id": "crimpro-custody-voluntary-station-007",
+    "subject": "Criminal Procedure",
+    "subtopic": "Fifth Amendment — Miranda & Confessions",
+    "tier": "HIGH",
+    "stem": "A detective called the defendant and asked if he would come to the police station to discuss a burglary. The defendant agreed, drove himself to the station, and was led to an unlocked interview room. Before questioning began, the detective told him he was not under arrest, was free to leave at any time, and did not have to answer any questions. Over the next forty minutes, the detective asked the defendant about his whereabouts on the night of the burglary. Midway through, without having received Miranda warnings, the defendant admitted involvement. He was arrested only after making the admission. At trial, he moved to suppress the confession, arguing police were required to give Miranda warnings before questioning him inside a police station about a crime.",
+    "call": "Was the confession obtained in violation of Miranda?",
+    "choices": {
+      "A": "No, because Miranda warnings are required only once an individual has already been formally arrested.",
+      "B": "Yes, because the defendant was questioned inside a police station by a detective regarding a crime he was suspected of committing.",
+      "C": "No, because a reasonable person in the defendant's position would have felt free to terminate the encounter and leave, so he was not in custody despite being questioned at the station.",
+      "D": "Yes, because police failed to advise the defendant of his right to remain silent before any custodial questioning began, regardless of the surrounding circumstances."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Reaches the right outcome (no violation) but for the wrong reason; custody for Miranda purposes is not limited to formal arrest. A person can be in custody without being arrested, or, as here, not in custody despite police questioning, depending on whether a reasonable person would feel free to leave.",
+      "B": "Location and police suspicion alone do not establish custody. The controlling inquiry is whether a reasonable person in the suspect's position would feel free to terminate the encounter, considering factors like whether he came voluntarily, was told he could leave, and was not restrained.",
+      "C": "Correct. Custody is judged objectively: given that the defendant voluntarily came to the station, was expressly told he was free to leave and not under arrest, and was in an unlocked room, a reasonable person would not have felt he was in custody, so Miranda warnings were not required.",
+      "D": "Assumes custody without analyzing it. Because the defendant was not in custody, no Miranda warnings were required at all, so the officer's failure to give them was not a violation."
+    },
+    "trap": "This looks like a straightforward \"no Miranda warnings were given\" violation, but it actually turns on whether custody existed in the first place. The station-house setting and police suspicion create the illusion of custody, but the voluntary attendance, unlocked room, and explicit free-to-leave advisement defeat custody under the objective reasonable-person test."
+  },
+  {
+    "id": "crimpro-ambiguous-invocation-counsel-008",
+    "subject": "Criminal Procedure",
+    "subtopic": "Fifth Amendment — Miranda & Confessions",
+    "tier": "HIGH",
+    "stem": "After a lawful arrest, police read the defendant his Miranda rights, and he stated he understood and agreed to answer questions. Approximately thirty minutes into the interrogation, the defendant said, \"I don't know, maybe I should talk to a lawyer or something.\" The detective did not stop questioning or ask any clarifying follow-up about whether the defendant wanted a lawyer, and instead continued with the same line of questions. Ten minutes later, the defendant confessed to the offense. At trial, he moved to suppress the confession, arguing that his reference to a lawyer required police to immediately halt the interrogation.",
+    "call": "Was the defendant's confession admissible?",
+    "choices": {
+      "A": "No, because any mention of a lawyer during custodial interrogation requires police to immediately cease all questioning.",
+      "B": "No, because the police were required to clarify whether the defendant was invoking his right to counsel before continuing the interrogation.",
+      "C": "Yes, because the defendant had earlier validly waived his Miranda rights, and a valid waiver can never be withdrawn once given.",
+      "D": "Yes, because the defendant's ambiguous reference to a lawyer did not amount to a clear and unambiguous invocation of the right to counsel, so police were not required to stop questioning."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Overstates the rule; only a clear, unambiguous invocation of the right to counsel requires police to stop. Equivocal or ambiguous references do not trigger that obligation.",
+      "B": "Misstates the law; police are permitted, but not constitutionally required, to seek clarification of an ambiguous statement about counsel before continuing questioning.",
+      "C": "A valid Miranda waiver is not irrevocable; a suspect can withdraw it by clearly invoking his rights at any point. The correct reason the confession is admissible is that no clear invocation occurred, not that waivers can never be withdrawn.",
+      "D": "Correct. A suspect must unambiguously and unequivocally invoke the right to counsel for police to be required to stop questioning. A statement like \"maybe I should talk to a lawyer\" is equivocal, so officers were not obligated to cease the interrogation."
+    },
+    "trap": "The trap is assuming any mention of \"a lawyer\" halts questioning. The controlling rule (Davis v. United States) requires a clear and unambiguous invocation; equivocal statements permit, but do not require, officers to continue without clarifying, which many students mistakenly believe is impermissible."
+  },
+  {
+    "id": "crimpro-public-safety-exception-009",
+    "subject": "Criminal Procedure",
+    "subtopic": "Fifth Amendment — Miranda & Confessions",
+    "tier": "HIGH",
+    "stem": "Officers responding to a report of an armed robbery spotted a man matching the suspect's description running from the scene and apprehended him in a nearby grocery store after a brief chase. A pat-down revealed an empty shoulder holster but no weapon. Before giving any Miranda warnings and before securing the rest of the store, an officer immediately asked, \"Where's the gun?\" The suspect pointed to a stack of empty boxes on a nearby shelf, where officers recovered a loaded handgun. The suspect was later charged with the robbery and unlawful weapon possession. He moved to suppress both his statement and the gun, arguing the officer questioned him while in custody without first providing Miranda warnings.",
+    "call": "Were the officer's question and the defendant's response admissible despite the absence of Miranda warnings?",
+    "choices": {
+      "A": "Yes, because the question was reasonably prompted by a concern for public safety, given the immediate need to locate a discarded weapon in a public store.",
+      "B": "Yes, because Miranda warnings are never required when a suspect is apprehended immediately after committing a violent crime.",
+      "C": "No, because the defendant was in custody and subject to interrogation without having received Miranda warnings.",
+      "D": "No, because the public-safety exception applies only when the officer asking the question is not the officer who made the arrest."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Where an officer's question is reasonably prompted by a concern for public safety, such as locating a weapon that poses an immediate danger to officers or bystanders in a public place, Miranda warnings are not required before asking it, and the response is admissible.",
+      "B": "Overstates the rule; the exception is not based on the violent nature of the underlying crime but on an objectively reasonable, immediate public-safety concern, which is a narrower and fact-specific inquiry.",
+      "C": "Correctly identifies custodial interrogation without warnings but fails to account for the public-safety exception, which permits unwarned questioning in narrow emergency circumstances like this one.",
+      "D": "Fabricates a limitation that does not exist; the public-safety exception does not depend on whether the questioning officer was also the arresting officer."
+    },
+    "trap": "The trap is applying the default Miranda rule (custody plus interrogation without warnings equals suppression) without recognizing the narrow public-safety exception. A hidden, immediately dangerous weapon in a public location is the paradigm case for the exception, which allows the unwarned question and answer to come in."
+  },
+  {
+    "id": "crimpro-offense-specific-counsel-010",
+    "subject": "Criminal Procedure",
+    "subtopic": "Sixth Amendment — Right to Counsel",
+    "tier": "HIGH",
+    "stem": "The defendant was formally charged with burglary, and counsel was appointed for him at his arraignment. While he remained in custody awaiting trial on that charge, detectives investigating an unrelated murder approached him, gave full Miranda warnings, and obtained a knowing and voluntary waiver before questioning him. The defendant's attorney on the burglary case was not notified and was not present. During the interview, the defendant confessed to the murder. He was subsequently indicted for murder, and at trial he moved to suppress the confession, arguing that his right to counsel, which had already attached on the burglary charge, barred the police from questioning him about any matter without his attorney present.",
+    "call": "Was the confession to the murder admissible?",
+    "choices": {
+      "A": "No, because the defendant's Sixth Amendment right to counsel had attached at arraignment and barred any further police-initiated questioning without counsel present.",
+      "B": "Yes, because the Sixth Amendment right to counsel is offense-specific, so its attachment on the burglary charge did not bar interrogation about the unrelated murder after a valid Miranda waiver.",
+      "C": "No, because once counsel is appointed on any charge, police may never initiate further questioning of the defendant on any matter without notifying counsel.",
+      "D": "Yes, because a defendant who is already represented by counsel on one charge automatically forfeits Sixth Amendment protection as to all pending and future charges."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Misstates the scope of the right; the Sixth Amendment right to counsel attaches only to the specific charged offense (and offenses arising from the same conduct), not to any and all future questioning on unrelated matters.",
+      "B": "Correct. Because the Sixth Amendment right to counsel is offense-specific, its attachment on the burglary charge did not extend to the separate, unrelated murder investigation. A valid Miranda waiver was sufficient to permit the murder interrogation without the burglary attorney present.",
+      "C": "States an overly broad rule that does not reflect the offense-specific limitation; the right attaches per charged offense, not as a blanket shield covering the defendant for every future investigation.",
+      "D": "Reaches the correct outcome (admissible) but for a fabricated reason; there is no doctrine of automatic forfeiture. The correct rationale is that the right is offense-specific, not that representation on one charge extinguishes protection generally."
+    },
+    "trap": "The trap is assuming that once counsel is appointed, all police-initiated questioning is barred unless the attorney is present. The Sixth Amendment right to counsel is offense-specific: attachment on the burglary charge has no bearing on an unrelated murder investigation, so a valid Miranda waiver alone permits that separate interrogation."
+  },
+  {
+    "id": "crimpro-strickland-strategy-011",
+    "subject": "Criminal Procedure",
+    "subtopic": "Sixth Amendment — Right to Counsel",
+    "tier": "HIGH",
+    "stem": "The defendant was convicted of robbery after a jury trial. On appeal, he claimed his trial attorney provided ineffective assistance by failing to call a potential alibi witness who would have testified the defendant was with her at the time of the robbery. The record showed defense counsel had, before trial, interviewed the witness briefly, found her account of the timeline inconsistent with other known facts and vulnerable to damaging cross-examination, and made a deliberate decision not to call her, instead focusing the defense on challenging the reliability of the eyewitness identification. The defendant argued that any competent attorney would have presented all available favorable witnesses.",
+    "call": "Is the defendant likely to succeed on his claim of ineffective assistance of counsel?",
+    "choices": {
+      "A": "Yes, because counsel's failure to call any witness favorable to the defense automatically falls below an objective standard of reasonableness.",
+      "B": "Yes, because the defendant need only show that competent counsel would have called the witness, without any need to show the outcome would have differed.",
+      "C": "No, because counsel's decision not to call the witness reflected a reasonable strategic judgment made after investigation, and reasonable strategic choices are entitled to deference.",
+      "D": "No, because claims of ineffective assistance of counsel may be raised only on direct appeal, never through a collateral attack."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Overstates the rule; failing to call a particular witness is not automatically deficient performance, especially where counsel investigated and made a reasoned strategic choice.",
+      "B": "Omits the required prejudice showing; a successful ineffective-assistance claim requires both deficient performance and a reasonable probability that the outcome would have been different, not deficient performance alone.",
+      "C": "Correct. Strategic decisions made after adequate investigation are given substantial deference and rarely support a finding of deficient performance. Counsel's considered choice to exclude a witness with credibility problems in favor of a different defense theory falls within the wide range of reasonable professional judgment.",
+      "D": "Misstates procedure; ineffective assistance claims are commonly raised through collateral attack (such as habeas corpus), particularly when they depend on facts outside the trial record, and are not limited to direct appeal."
+    },
+    "trap": "The trap is treating any failure to call a favorable-sounding witness as automatically deficient performance. Because counsel investigated the witness and made a reasoned tactical choice, that decision receives strong deference under the performance prong, and the claim fails without even reaching prejudice."
+  },
+  {
+    "id": "crimpro-faretta-waiver-012",
+    "subject": "Criminal Procedure",
+    "subtopic": "Sixth Amendment — Right to Counsel",
+    "tier": "HIGH",
+    "stem": "At his arraignment on an aggravated assault charge, the defendant told the judge he wanted to represent himself at trial. The judge conducted an extensive colloquy, confirming the defendant understood the nature of the charges, the maximum possible sentence, and the risks and disadvantages of proceeding without an attorney. The judge also confirmed the defendant was mentally competent and was not being coerced. The defendant had only a high school education and no legal training. Satisfied that the waiver was knowing and voluntary, the judge granted the request, and the defendant represented himself at trial and was convicted. On appeal, he argued his waiver of counsel was invalid because he lacked the legal skill and knowledge to conduct an adequate defense.",
+    "call": "Was the defendant's waiver of his right to counsel valid?",
+    "choices": {
+      "A": "No, because a valid waiver of counsel requires that the defendant possess the legal skill and knowledge necessary to conduct an adequate defense.",
+      "B": "No, because trial courts must appoint standby counsel whenever a defendant elects to proceed without an attorney.",
+      "C": "Yes, because a criminal defendant has an unqualified right to represent himself regardless of whether the waiver was made knowingly and voluntarily.",
+      "D": "Yes, because the judge's colloquy established that the defendant knowingly and voluntarily waived his right to counsel, and technical legal knowledge is not required for a valid waiver."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Misstates the standard; a defendant's technical legal skill is irrelevant to the validity of the waiver. The relevant inquiry is whether the waiver of counsel was made knowingly, intelligently, and voluntarily, not whether the defendant can competently practice law.",
+      "B": "Misstates the law; while trial courts may appoint standby counsel, they are not constitutionally required to do so when a defendant validly elects self-representation.",
+      "C": "Overstates the right; self-representation is not unqualified. It must still be exercised through a knowing and voluntary waiver, and the trial court retains authority to terminate self-representation for serious misconduct.",
+      "D": "Correct. The right to self-representation is valid so long as the waiver of counsel is made knowingly and voluntarily, which the judge's thorough colloquy established here. A defendant need not possess legal skill or experience to competently waive counsel and proceed pro se."
+    },
+    "trap": "The trap is assuming a defendant must be capable of representing himself effectively for the waiver to be valid. The controlling standard focuses only on whether the waiver itself was knowing and voluntary; the defendant's actual competence to litigate the case is legally irrelevant."
+  },
+  {
+    "id": "crimpro-attenuation-warrant-013",
+    "subject": "Criminal Procedure",
+    "subtopic": "Exclusionary Rule & Fruits",
+    "tier": "MED",
+    "stem": "An officer, lacking any reasonable suspicion, stopped a pedestrian leaving a house the officer suspected, without adequate basis, might be involved in drug activity. The officer asked for identification and ran a routine warrant check, which revealed a valid, pre-existing arrest warrant for the pedestrian's failure to pay a fine, issued weeks earlier and entirely unconnected to the stop. The officer arrested the pedestrian on that warrant and, in a search incident to the arrest, found a bag of methamphetamine in his jacket pocket. The defendant was charged with drug possession and moved to suppress the drugs, arguing they were the fruit of the initial unlawful stop.",
+    "call": "Should the drugs be suppressed as fruit of the unlawful stop?",
+    "choices": {
+      "A": "No, because the discovery of a valid, pre-existing arrest warrant attenuated the connection between the unlawful stop and the discovery of the drugs.",
+      "B": "No, because the exclusionary rule never applies to evidence obtained during a search incident to a lawful arrest.",
+      "C": "Yes, because any evidence discovered as a result of an unlawful stop must automatically be suppressed as fruit of the poisonous tree.",
+      "D": "Yes, because the officer's decision to run the defendant's identification during the stop was itself an independent, separate Fourth Amendment violation."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. The discovery of a valid, pre-existing, and untainted arrest warrant during an unlawful stop is an intervening circumstance that can attenuate the taint of the initial illegality, particularly where the officer's misconduct was not flagrant. The drugs found in the subsequent lawful arrest search are admissible.",
+      "B": "Overstates the rule; the search incident to arrest here is only lawful because the arrest itself, though following an unlawful stop, was independently justified by the pre-existing warrant. Absent that warrant, evidence from an unlawful stop would ordinarily be suppressed.",
+      "C": "States the general fruit-of-the-poisonous-tree principle but ignores recognized exceptions, including attenuation, independent source, and inevitable discovery, one of which applies squarely here.",
+      "D": "Running identification during a lawful stop, or even an unlawful one, is not itself treated as a separate, independent constitutional violation on these facts; it is simply part of the initial stop's taint analysis."
+    },
+    "trap": "The instinct is to suppress everything flowing from the unlawful stop under the fruit-of-the-poisonous-tree doctrine. The attenuation doctrine (Utah v. Strieff) recognizes that discovering a valid, unconnected arrest warrant is an intervening event that can break the causal chain, making evidence found in the resulting lawful arrest admissible."
+  },
+  {
+    "id": "crimpro-goodfaith-leon-014",
+    "subject": "Criminal Procedure",
+    "subtopic": "Exclusionary Rule & Fruits",
+    "tier": "MED",
+    "stem": "A detective prepared a search warrant affidavit describing a confidential informant's tip and limited corroborating surveillance, and presented it to a neutral, detached magistrate, who reviewed it and issued a warrant to search the defendant's home. Officers executed the warrant exactly as authorized, seizing drugs and cash. On pretrial review, the trial court concluded that, in hindsight, the affidavit's showing of probable cause was too thin and conclusory to support issuance of the warrant. There was no evidence the detective misled the magistrate, that the magistrate abandoned a neutral role, or that the affidavit was so lacking in indicia of probable cause that reliance on it was unreasonable. The defendant moved to suppress the seized evidence.",
+    "call": "Should the evidence be suppressed?",
+    "choices": {
+      "A": "Yes, because a warrant later found unsupported by probable cause is void from the outset, and any evidence seized under it must be excluded.",
+      "B": "No, because the officers executed the warrant in objectively reasonable good-faith reliance on a facially valid warrant issued by a neutral magistrate.",
+      "C": "No, because the exclusionary rule applies only to warrantless searches and never to searches conducted pursuant to a warrant.",
+      "D": "Yes, because suppression is required whenever a reviewing court later determines the affidavit did not establish probable cause, regardless of the officers' good faith."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Overstates the remedy; a later judicial finding that probable cause was lacking does not automatically require suppression when the officers reasonably relied in good faith on the magistrate's issuance of the warrant.",
+      "B": "Correct. Under the good-faith exception, evidence obtained through objectively reasonable reliance on a facially valid warrant issued by a neutral magistrate is admissible, even if the warrant is later invalidated for insufficient probable cause, so long as the affidavit was not so lacking in indicia of probable cause that reliance was unreasonable.",
+      "C": "Overstates the exception's reach; suppression can still apply to warrant searches in certain circumstances, such as when the magistrate was misled, abandoned neutrality, or the affidavit was so deficient that no reasonable officer could have relied on it.",
+      "D": "Ignores the good-faith exception entirely; suppression is not automatic simply because a court later disagrees with the magistrate's probable cause determination, so long as the officers' reliance was objectively reasonable."
+    },
+    "trap": "The trap is applying strict suppression logic (no probable cause equals suppression) without accounting for the good-faith exception. Because nothing on these facts suggests the affidavit was so bare-bones that reliance was unreasonable, or that the magistrate was misled or biased, the good-faith exception (United States v. Leon) saves the evidence."
+  },
+  {
+    "id": "crimpro-anonymous-tip-terry-015",
+    "subject": "Criminal Procedure",
+    "subtopic": "Arrest, Stop & Frisk",
+    "tier": "MED",
+    "stem": "A 911 caller reported that a silver sedan had just run her off the roadway on a specific highway, gave the direction of travel and a description of the vehicle, and stated she was following it a short distance behind. Within minutes, an officer located a matching silver sedan traveling in the reported direction and initiated a stop, without personally observing any traffic violation or erratic driving himself. During the stop, the officer smelled marijuana and, upon searching the vehicle, found several pounds of the drug in the trunk. The driver was charged with drug trafficking and moved to suppress, arguing the officer lacked reasonable suspicion because he relied solely on an anonymous caller's report rather than his own observations.",
+    "call": "Did the officer have reasonable suspicion to stop the vehicle?",
+    "choices": {
+      "A": "No, because an anonymous tip can never supply reasonable suspicion for an investigative stop.",
+      "B": "No, because the officer did not personally observe any traffic violation before initiating the stop.",
+      "C": "Yes, because the caller's contemporaneous, detailed eyewitness account of specific dangerous driving carried sufficient indicia of reliability to justify the stop.",
+      "D": "Yes, because police may always stop a vehicle matching a general description provided by an unidentified caller."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Overstates the rule; an anonymous tip can supply reasonable suspicion when it bears sufficient indicia of reliability, such as contemporaneous first-hand observation of specific, identifiable conduct.",
+      "B": "Personal observation by the officer is not required; reasonable suspicion may be based entirely on information relayed by a reliable source, including a sufficiently detailed and reliable citizen report.",
+      "C": "Correct. A tip describing a contemporaneous eyewitness account of specific, dangerous, and identifiable conduct (matching the caller's own observation of being run off the road), promptly corroborated by locating a matching vehicle in the expected location, carries enough reliability to justify a brief investigative stop.",
+      "D": "Overstates the rule; a bare general description without indicia of reliability, such as contemporaneous first-hand observation of specific misconduct, would not automatically justify a stop."
+    },
+    "trap": "The trap is over-relying on the general rule that anonymous tips need independent police corroboration of predicted future behavior to be reliable (as in a drug-tip case). For reports of ongoing, dangerous driving witnessed firsthand by the caller, courts recognize greater inherent reliability, permitting a stop based on the tip's own detail and immediacy without additional corroborating police observation of wrongdoing."
+  },
+  {
+    "id": "crimpro-plainfeel-scope-016",
+    "subject": "Criminal Procedure",
+    "subtopic": "Arrest, Stop & Frisk",
+    "tier": "MED",
+    "stem": "After lawfully stopping the defendant based on reasonable suspicion that he was involved in a recent burglary, an officer conducted a pat-down for weapons. While patting the defendant's jacket pocket, the officer immediately felt a small, soft, malleable lump that he did not believe, based on its feel, was a weapon of any kind. Despite recognizing it was not a weapon, the officer continued squeezing and manipulating the lump between his fingers for nearly a minute, eventually concluding it might be a baggie of crystalline narcotics. He then reached into the pocket and removed the item, which was confirmed to be methamphetamine. The defendant was charged with drug possession and moved to suppress the evidence.",
+    "call": "Should the drugs be suppressed?",
+    "choices": {
+      "A": "No, because an officer conducting a valid weapons frisk may seize any contraband he discovers, regardless of how he came to identify it.",
+      "B": "No, because the officer had already lawfully stopped and frisked the defendant, so any evidence found during the frisk is admissible.",
+      "C": "Yes, because a weapons frisk under Terry may never extend to a search for contraband under any circumstances.",
+      "D": "Yes, because once the officer determined the object was not a weapon, further manipulation to identify it exceeded the permissible scope of a protective frisk."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Overstates the rule; contraband may be seized during a frisk only if its identity as contraband is immediately apparent through the officer's sense of touch, without further exploration or manipulation.",
+      "B": "A lawful initial stop and frisk does not automatically validate everything discovered during it; the scope of the frisk itself can still be exceeded, as it was here through prolonged manipulation.",
+      "C": "Overstates the rule; contraband felt during a lawful frisk can be lawfully seized if its identity is immediately apparent from plain feel, without further manipulation. The problem here is the additional manipulation, not any and all recognition of contraband.",
+      "D": "Correct. Once the officer recognized the object was not a weapon, the justification for the frisk (officer safety) was satisfied, and further manipulation to determine the object's identity as contraband exceeded the permissible scope of a protective weapons frisk, so the seizure was unlawful."
+    },
+    "trap": "The trap is assuming that because the initial stop and frisk were lawful, anything subsequently found is automatically admissible. The plain-feel doctrine only permits seizure of contraband whose identity is immediately apparent by touch; continued manipulation after the officer already knew the object was not a weapon exceeds the frisk's protective purpose and taints the seizure."
+  },
+  {
+    "id": "crimpro-photo-array-reliability-017",
+    "subject": "Criminal Procedure",
+    "subtopic": "Identifications",
+    "tier": "LOW",
+    "stem": "After the defendant was formally charged with armed robbery, police showed the eyewitness a photo array containing six similar photographs. The defendant's photo was the only one bearing a faint booking-department date stamp and slightly different background lighting than the others. The witness identified the defendant. At trial, evidence established the witness had observed the robber's face for several minutes in daylight from close range, provided a detailed and accurate description to police shortly after the robbery, and expressed high confidence in her identification both at the array and again at trial. The defendant's attorney was not present for the photo array. The defendant moved to exclude the identification, arguing both that counsel should have been present and that the array's suggestive features made the identification unreliable.",
+    "call": "Is the eyewitness's identification testimony admissible?",
+    "choices": {
+      "A": "Yes, because under the totality of the circumstances, the witness's identification was sufficiently reliable to outweigh any suggestiveness in the photo array's presentation.",
+      "B": "No, because the defendant had a Sixth Amendment right to have counsel present at the photo array once formal charges had been filed.",
+      "C": "No, because any suggestiveness in an identification procedure automatically renders the resulting identification inadmissible.",
+      "D": "Yes, because due process challenges to eyewitness identification procedures apply only to in-person lineups, not to photo arrays."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Even where an identification procedure is somewhat suggestive, it remains admissible if, under the totality of the circumstances, it is nonetheless reliable, considering factors like the witness's opportunity to view the perpetrator, degree of attention, accuracy of a prior description, level of certainty, and time elapsed. Those factors strongly support reliability here.",
+      "B": "Misstates the law; the Sixth Amendment right to counsel applies to post-charge in-person corporeal lineups, not to photo array identifications, even after formal charges have been filed.",
+      "C": "Overstates the rule; suggestiveness alone does not automatically require exclusion. Suppression is required only when a suggestive procedure creates a substantial likelihood of irreparable misidentification under the totality of the circumstances.",
+      "D": "Reaches the right conclusion (admissible) but for a false reason; due process suggestiveness analysis applies to photo arrays just as it does to in-person lineups. It is the reliability finding, not the type of procedure, that resolves this question."
+    },
+    "trap": "Students often reach for the Sixth Amendment right-to-counsel rule the moment they see charges have already been filed, forgetting that right applies only to in-person lineups, not photo arrays. The real issue is the due process reliability test, which the strong indicia of reliability here satisfy despite the array's suggestive quirk."
+  },
+  {
+    "id": "crimpro-confrontation-testimonial-018",
+    "subject": "Criminal Procedure",
+    "subtopic": "Pretrial & Trial Rights",
+    "tier": "LOW",
+    "stem": "The defendant was tried for armed robbery alongside a co-defendant in a joint proceeding. The co-defendant did not testify. Over defense objection, the prosecution introduced, through the testimony of the interrogating officer, a statement the co-defendant had made during a formal post-arrest police interrogation, in which he described the robbery and named the defendant as his accomplice. The co-defendant invoked his right against self-incrimination and did not take the stand, making him unavailable for cross-examination. The defendant had never had any prior opportunity to cross-examine the co-defendant about the statement. The jury was instructed to consider the statement only as to the co-defendant, but the defendant argued its admission violated his own constitutional trial rights.",
+    "call": "Did admission of the co-defendant's statement violate the defendant's Sixth Amendment rights?",
+    "choices": {
+      "A": "No, because the statement was against the co-defendant's own penal interest and therefore fell within a firmly rooted hearsay exception.",
+      "B": "Yes, because the statement was testimonial, made during police interrogation, and the defendant had no prior opportunity to cross-examine the unavailable declarant.",
+      "C": "Yes, because hearsay statements of a co-defendant are always inadmissible against a defendant in a joint trial, regardless of the circumstances.",
+      "D": "No, because the Confrontation Clause applies only when the declarant and the defendant are tried in separate proceedings."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Reliability-based exceptions to the hearsay rules, including statements against penal interest, do not satisfy the Confrontation Clause when a statement is testimonial; the constitutional inquiry turns on the opportunity for cross-examination, not on traditional hearsay reliability.",
+      "B": "Correct. A formal, testimonial statement made during police interrogation is inadmissible against a defendant unless the declarant is unavailable and the defendant had a prior opportunity to cross-examine him. Neither condition was met, so admitting the co-defendant's accusatory statement violated the defendant's confrontation rights.",
+      "C": "Overstates the rule; the violation here stems from the testimonial nature of the statement and lack of prior cross-examination opportunity, not from a categorical ban on all co-defendant hearsay in every circumstance, such as when the declarant testifies or a valid exception applies to a non-testimonial statement.",
+      "D": "Fabricates a limitation; the Confrontation Clause applies with full force in joint trials, which is precisely why introducing a non-testifying co-defendant's accusatory statement against the other defendant is especially problematic."
+    },
+    "trap": "A student might treat this as an ordinary hearsay problem and look for an exception like statement against interest to let the evidence in. The Confrontation Clause imposes an independent constitutional bar on testimonial hearsay from unavailable declarants, regardless of whether a traditional hearsay exception would otherwise apply, and that bar is especially salient in the joint-trial setting."
+  },
+  {
+    "id": "crimpro-manifest-necessity-019",
+    "subject": "Criminal Procedure",
+    "subtopic": "Double Jeopardy",
+    "tier": "LOW",
+    "stem": "At the defendant's trial for aggravated assault, the jury was sworn and the prosecution's sole eyewitness had begun testifying when she suddenly collapsed in the courtroom and was rushed to the hospital with what doctors later confirmed was a serious cardiac event requiring an extended, medically uncertain recovery. No alternate witness could establish the same facts. Over the defendant's objection, and after considering and rejecting a lengthy continuance as impractical given the uncertain recovery timeline, the trial judge declared a mistrial. The prosecution subsequently sought to retry the defendant on the same charge before a new jury, and the defendant moved to dismiss, arguing that retrial was barred because jeopardy had already attached and the mistrial was declared over his objection.",
+    "call": "Does double jeopardy bar the retrial?",
+    "choices": {
+      "A": "Yes, because jeopardy had already attached when the jury was sworn, and any mistrial declared thereafter permanently bars a retrial on the same charges.",
+      "B": "Yes, because the mistrial was declared over the defendant's objection, and a defendant who objects to a mistrial can never be retried consistent with double jeopardy.",
+      "C": "No, because the sudden and indefinite unavailability of a critical witness constituted manifest necessity for the mistrial, so retrial is not barred.",
+      "D": "No, because double jeopardy protections apply only to retrials following an acquittal, not following a mistrial."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Overstates the rule; attachment of jeopardy does not create an absolute bar to retrial after every mistrial. Retrial remains permitted where the mistrial was justified by manifest necessity.",
+      "B": "Overstates the rule; even a mistrial declared over the defendant's objection does not bar retrial if the trial judge properly found manifest necessity for declaring it, as opposed to acting arbitrarily or for prosecutorial advantage.",
+      "C": "Correct. A mistrial declared due to manifest necessity, such as the sudden, medically serious, and indefinitely uncertain unavailability of a critical witness after the judge reasonably considered and rejected less drastic alternatives like a continuance, does not bar a subsequent retrial, even over the defendant's objection.",
+      "D": "Misstates the law; double jeopardy protections plainly extend to mistrial situations, which is exactly why the manifest necessity standard exists to determine when retrial after a mistrial is permitted."
+    },
+    "trap": "The trap is assuming that jeopardy attaching plus a mistrial over defense objection automatically bars retrial. Manifest necessity, an emergency the trial judge could not reasonably avoid despite considering alternatives, is an exception that permits retrial regardless of the defendant's objection, and a critical witness's sudden and indefinitely uncertain incapacitation is a textbook example."
+  }
+]

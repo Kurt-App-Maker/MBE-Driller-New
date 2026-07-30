@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+<title>MBE Drill</title>
+<meta name="description" content="Adaptive MBE practice for the Florida Bar" />
+
+<!-- iOS home-screen app behavior -->
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="MBE Drill" />
+<meta name="theme-color" content="#0f172a" />
+<link rel="apple-touch-icon" href="icons/icon-180.png" />
+<link rel="manifest" href="manifest.json" />
+
+<link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+
+<div id="app">
+
+  <!-- ============ HOME ============ -->
+  <section class="screen" id="screen-home" data-screen="home">
+    <header class="topbar">
+      <div class="brand">MBE Drill</div>
+      <div class="countdown" id="countdown">— days out</div>
+    </header>
+
+    <div class="scroll-area">
+      <div class="card">
+        <h2>Start a session</h2>
+
+        <div class="field-row">
+          <label>Mode</label>
+          <div class="segmented" id="mode-picker">
+            <button class="seg-btn active" data-mode="mixed">Mixed MBE</button>
+            <button class="seg-btn" data-mode="subject">Single Subject</button>
+          </div>
+        </div>
+
+        <div class="field-row" id="subject-picker-row" hidden>
+          <label>Subject</label>
+          <select id="subject-picker"></select>
+        </div>
+
+        <div class="field-row">
+          <label>Set size</label>
+          <div class="segmented" id="size-picker">
+            <button class="seg-btn" data-size="5">5</button>
+            <button class="seg-btn active" data-size="10">10</button>
+            <button class="seg-btn" data-size="25">25</button>
+          </div>
+        </div>
+
+        <div class="field-row toggle-row">
+          <label for="timed-toggle">Timed (1.8 min/question)</label>
+          <input type="checkbox" id="timed-toggle" />
+        </div>
+
+        <button class="btn-primary btn-block" id="start-btn">Start Set</button>
+      </div>
+
+      <div class="card">
+        <div class="card-header-row">
+          <h2>Subtopic status</h2>
+          <button class="btn-link" id="view-stats-btn">Full stats →</button>
+        </div>
+        <div id="status-mini"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header-row">
+          <h2>Backup</h2>
+        </div>
+        <div class="backup-row">
+          <button class="btn-secondary" id="export-btn">Export progress</button>
+          <label class="btn-secondary file-btn">
+            Import progress
+            <input type="file" id="import-input" accept="application/json" hidden />
+          </label>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ QUESTION ============ -->
+  <section class="screen" id="screen-question" data-screen="question" hidden>
+    <header class="topbar">
+      <button class="icon-btn" id="quit-btn" aria-label="Quit session">✕</button>
+      <div class="progress" id="q-progress">Q1 / 10</div>
+      <div class="score" id="q-score">0/0</div>
+    </header>
+
+    <div class="scroll-area">
+      <div class="card">
+        <p class="stem" id="q-stem"></p>
+        <p class="call" id="q-call"></p>
+
+        <div class="choices" id="q-choices"></div>
+
+        <div class="confidence-block">
+          <label for="confidence-slider">Confidence: <span id="confidence-value">5</span>/10</label>
+          <input type="range" min="1" max="10" value="5" id="confidence-slider" />
+          <label class="guess-check">
+            <input type="checkbox" id="guess-check" /> I'm guessing
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer-bar">
+      <button class="btn-primary btn-block" id="submit-btn" disabled>Submit Answer</button>
+    </footer>
+  </section>
+
+  <!-- ============ GRADING ============ -->
+  <section class="screen" id="screen-grading" data-screen="grading" hidden>
+    <header class="topbar">
+      <div class="progress" id="g-progress">Q1 / 10</div>
+      <div class="score" id="g-score">0/0</div>
+    </header>
+
+    <div class="scroll-area">
+      <div class="card" id="grading-card"></div>
+    </div>
+
+    <footer class="footer-bar">
+      <button class="btn-primary btn-block" id="next-btn">Next Question</button>
+    </footer>
+  </section>
+
+  <!-- ============ RECAP ============ -->
+  <section class="screen" id="screen-recap" data-screen="recap" hidden>
+    <header class="topbar">
+      <div class="brand">Recap</div>
+    </header>
+    <div class="scroll-area">
+      <div class="card" id="recap-card"></div>
+    </div>
+    <footer class="footer-bar">
+      <button class="btn-primary btn-block" id="recap-continue-btn">Continue</button>
+    </footer>
+  </section>
+
+  <!-- ============ SET COMPLETE ============ -->
+  <section class="screen" id="screen-complete" data-screen="complete" hidden>
+    <header class="topbar">
+      <div class="brand">Set Complete</div>
+    </header>
+    <div class="scroll-area">
+      <div class="card" id="complete-card"></div>
+    </div>
+    <footer class="footer-bar">
+      <button class="btn-primary btn-block" id="complete-home-btn">Back to Home</button>
+    </footer>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="screen" id="screen-stats" data-screen="stats" hidden>
+    <header class="topbar">
+      <button class="icon-btn" id="stats-back-btn" aria-label="Back">←</button>
+      <div class="brand">Stats</div>
+    </header>
+    <div class="scroll-area" id="stats-content"></div>
+  </section>
+
+</div>
+
+<script type="module" src="js/app.js"></script>
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("sw.js").catch((err) => console.error("SW registration failed", err));
+    });
+  }
+</script>
+</body>
+</html>

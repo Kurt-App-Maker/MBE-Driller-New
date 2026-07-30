@@ -1,0 +1,420 @@
+[
+  {
+    "id": "realproperty-defeasible-fee-rap-001",
+    "subject": "Real Property",
+    "subtopic": "Present Estates & Future Interests",
+    "tier": "HIGH",
+    "stem": "Owen owned Blackacre in fee simple absolute. Twenty years ago, Owen conveyed Blackacre 'to the City, for so long as the property is used as a public park, then to Nora.' The City used the parcel as a public park for the next fifteen years. Five years ago, Nora died, and her duly probated will left her entire estate, including any interest she held in real property, to her nephew, Paul. Last month, the City stopped operating the park and began leasing the land to a private restaurant chain. Paul recorded a copy of Nora's will and now claims that he owns Blackacre outright. Owen is still alive and has taken no action other than to demand that the City vacate the property.",
+    "call": "Who owns Blackacre?",
+    "choices": {
+      "A": "Paul, because Nora's executory interest was freely devisable and passed to Paul under her will, vesting automatically when the City abandoned park use.",
+      "B": "Owen, because the interest following the City's determinable fee was void under the Rule Against Perpetuities when created, leaving Owen with a possibility of reverter that vested automatically when park use ceased.",
+      "C": "The City, because the condition on the fee was a condition subsequent that only the grantor could enforce, and Owen never filed an action to terminate the City's estate.",
+      "D": "Nora's estate, because a possibility of reverter following a fee simple determinable is retained only by the grantor's estate and could not have passed to a private third party such as Nora during Owen's lifetime."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Incorrect. This choice correctly notes that executory interests are freely devisable, but it skips the threshold question of whether Nora's interest was ever valid. An interest that is void under the Rule Against Perpetuities cannot be revived simply because it would otherwise have passed by will.",
+      "B": "Correct. Nora's shifting executory interest had no cap on when it might vest, since the City could have continued or abandoned park use at any indefinite future time, so it was void under the Rule Against Perpetuities the moment it was created. Striking the invalid gift over leaves the City with a fee simple determinable and restores a possibility of reverter in the grantor, Owen, which vests automatically without any need for him to sue.",
+      "C": "Incorrect. 'For so long as' language creates a determinable fee with automatic termination, not a condition subsequent requiring the grantor to exercise a right of entry. This choice misclassifies the durational language as a condition subsequent.",
+      "D": "Incorrect. This choice correctly senses that a third party's future interest is vulnerable, but it misidentifies the doctrine. The problem with Nora's interest is that it violates the Rule Against Perpetuities, not that possibilities of reverter are categorically unassignable to third parties; a valid shifting executory interest in a third party is entirely permissible in the first instance."
+    },
+    "trap": "This question is designed to bait the examinee into a straightforward devisability analysis (Paul wins because Nora's interest passed by will) without checking whether that interest was valid at creation. Because there was no cap on when park use might cease, Nora's shifting executory interest was void under the Rule Against Perpetuities the instant it was created, converting the gift into a fee simple determinable with a possibility of reverter in the grantor."
+  },
+  {
+    "id": "realproperty-class-gift-rap-002",
+    "subject": "Real Property",
+    "subtopic": "Present Estates & Future Interests",
+    "tier": "HIGH",
+    "stem": "Owen died, and his validly executed will devised his farm 'to my daughter Diana for life, remainder to those of Diana's children who reach the age of 30.' The residuary clause of Owen's will left everything else to Owen's son, Sam. At Owen's death, Diana was 45 years old and had one child, Emma, then age 10. Diana never had any other children and died eleven years later, when Emma was 21. Emma is now 34 and has satisfied the age-30 condition. Emma claims she now owns the farm outright as Diana's only child, since the condition has plainly been met.",
+    "call": "Does Emma own the farm outright?",
+    "choices": {
+      "A": "Yes, because Emma actually reached age 30 within the lives of Diana and Owen's other measuring lives, so the class-closing rule validates the gift regardless of what might have happened when the will took effect.",
+      "B": "Yes, because a life estate followed by a remainder to a definite, ascertainable class member vested the remainder in Emma immediately upon Owen's death, subject only to open for later-born siblings.",
+      "C": "No, because a life estate followed by a remainder to the life tenant's children is always void under the Rule Against Perpetuities regardless of any age contingency.",
+      "D": "No, because the remainder was void under the Rule Against Perpetuities when Owen's will took effect, since it was then possible that Diana could have additional children who might not satisfy the age condition within the perpetuities period, so title reverted to Sam under the residuary clause upon Diana's death."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Incorrect. This choice applies a 'wait and see' analysis based on what actually happened, but the traditional, tested rule voids an interest based on what could have happened when it was created, not on how events later unfolded.",
+      "B": "Incorrect. Emma's interest was not vested subject to open; it was contingent on her reaching age 30, an unsatisfied condition at Owen's death. The rule of convenience for open class gifts does not cure a separate age contingency that creates the Rule Against Perpetuities problem.",
+      "C": "Incorrect. This overstates the rule. A remainder to the life tenant's children without any age contingency beyond 21 is generally valid, because the class necessarily closes at the life tenant's death, a life in being at creation.",
+      "D": "Correct. Validity under the Rule Against Perpetuities is tested by what was possible at the moment the interest was created, not by the actual outcome. When Owen died, Diana could still have had another child who might not reach age 30 until more than 21 years after Diana's own death, so the remainder was void from inception. Striking it left a reversion in Owen's estate, which passed to Sam under the residuary clause when Diana's life estate ended."
+    },
+    "trap": "The question invites the examinee to solve the case using the actual outcome, since Emma turned 30 and Diana had no other children, rather than testing validity at the moment the interest was created. Because it was possible for Diana to bear an after-born child who might not reach 30 within 21 years of Diana's death, the gift was void ab initio, defeating Emma's claim in favor of the reversion under Owen's residuary clause."
+  },
+  {
+    "id": "realproperty-easement-merger-003",
+    "subject": "Real Property",
+    "subtopic": "Easements & Licenses",
+    "tier": "HIGH",
+    "stem": "Neighbor A owned Lot 1 and Neighbor B owned Lot 2, adjoining parcels. Twenty years ago, B granted A an express easement, recorded in the county land records, allowing A to use a gravel driveway across Lot 2 to reach a public road. Ten years ago, A purchased Lot 2 from B, merging the two parcels under A's sole ownership. Five years ago, A sold Lot 2 to a new buyer, C, by a warranty deed that made no mention of any driveway easement, while A retained Lot 1. A continued using the gravel driveway across Lot 2 to reach the road, and C never objected until now, when C erected a fence blocking the driveway.",
+    "call": "Is A entitled to an injunction requiring C to remove the fence and restore A's access?",
+    "choices": {
+      "A": "No, because the easement was extinguished by merger when A acquired Lot 2, and A's subsequent conveyance of Lot 2 to C did not automatically re-create the easement.",
+      "B": "Yes, because an easement created by express grant and properly recorded continues to bind all subsequent owners of the servient estate regardless of any change in ownership of the dominant estate.",
+      "C": "Yes, because A's continuous, open use of the driveway after selling Lot 2 to C created an easement by prescription.",
+      "D": "Yes, because C's warranty deed's silence about the driveway means C took subject to any easement of record affecting Lot 2 regardless of merger."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. When A acquired Lot 2, the dominant and servient estates came under common ownership, and the easement was extinguished by merger as a matter of law. An easement extinguished by merger does not automatically spring back into existence when the parcels are later resold separately; a new grant or an independent basis such as necessity or prescription would be required.",
+      "B": "Incorrect. This states the general durability of a recorded easement accurately, but it ignores that A herself became owner of both parcels, which extinguishes the easement by merger regardless of the earlier recording.",
+      "C": "Incorrect. Five years of use following a merger and resale is considerably shorter than the lengthy period of continuous, hostile use required to establish a prescriptive easement, and C's mere non-objection does not itself establish the hostility element.",
+      "D": "Incorrect. This treats the deed's silence as if it preserved something that still existed, but merger had already extinguished the easement before the sale to C; there was no valid recorded easement left for C to take subject to."
+    },
+    "trap": "The setup signals a routine 'recorded easements run with the land' question, but the overlooked fact is that A herself acquired the servient estate ten years ago, merging title and extinguishing the easement as a matter of law. Reselling the servient parcel afterward does not automatically resurrect an easement that no longer existed."
+  },
+  {
+    "id": "realproperty-irrevocable-license-004",
+    "subject": "Real Property",
+    "subtopic": "Easements & Licenses",
+    "tier": "HIGH",
+    "stem": "Landowner orally told his neighbor that the neighbor could run a water pipeline across Landowner's back lot to reach a well located on Landowner's property, and that the neighbor could use the well water indefinitely. In reliance, the neighbor spent a significant sum installing underground pipe and a pump house on Landowner's lot, all with Landowner's knowledge and encouragement. Three years later, Landowner sold the back lot to a purchaser who paid fair market value, conducted a walk-through inspection during which the pump house was plainly visible, but never asked about it and received a deed silent on the pipeline. The purchaser has now ordered the neighbor to stop using the well and remove the pipeline.",
+    "call": "Is the neighbor likely to prevail in an action to enjoin the purchaser from interfering with the pipeline?",
+    "choices": {
+      "A": "Yes, because an oral grant of an easement is enforceable under the part-performance exception to the Statute of Frauds whenever the grantee takes possession and makes improvements.",
+      "B": "No, because a license is revocable at the will of the licensor and automatically terminates upon a sale of the servient property to a bona fide purchaser.",
+      "C": "Yes, because the neighbor's substantial, foreseeable expenditures made in reasonable reliance on the oral permission created an irrevocable license enforceable against a purchaser with notice of the improvements.",
+      "D": "No, because the neighbor's use was permissive rather than hostile, so no easement of any kind could arise regardless of the improvements made."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Incorrect. This choice reaches for a land-sale-contract doctrine that does not squarely govern an oral license for use of another's land. The doctrine that actually resolves this fact pattern is the irrevocable license, or easement by estoppel, arising from reliance expenditures rather than the part-performance exception.",
+      "B": "Incorrect. This correctly states the general rule that licenses are revocable, but it overlooks the well-established exception for licenses made irrevocable by the licensee's substantial, reasonably foreseeable reliance expenditures.",
+      "C": "Correct. A license ordinarily may be revoked at will, but when the licensee makes substantial expenditures in reasonable reliance on the licensor's permission, with the licensor's knowledge, the license becomes irrevocable for as long as necessary to avoid injustice. Because the purchaser bought with the pump house plainly visible, giving notice of the improvements, the purchaser takes subject to the irrevocable license.",
+      "D": "Incorrect. This correctly notes that permissive use cannot ripen into a prescriptive easement, but it wrongly concludes that no easement-like right can arise at all; the irrevocable license doctrine exists precisely for permissive uses accompanied by substantial reliance."
+    },
+    "trap": "This tests whether the examinee incorrectly assumes that all licenses are freely revocable, or reflexively reaches for a prescriptive easement, which fails because the use here was permissive rather than hostile. The controlling doctrine is the irrevocable license: substantial reliance expenditures made with the licensor's knowledge bar revocation, and a subsequent purchaser who buys with notice of the visible improvements takes subject to it."
+  },
+  {
+    "id": "realproperty-covenant-privity-005",
+    "subject": "Real Property",
+    "subtopic": "Covenants & Equitable Servitudes",
+    "tier": "HIGH",
+    "stem": "Two adjoining landowners, Owner and Neighbor, who had no landlord-tenant or other conveyancing relationship between them, signed and recorded a written agreement providing that neither party's land would be used for any purpose other than single-family residential use. Five years later, Owner sold his parcel to a purchaser by a deed that made no mention of the agreement, though the purchaser's title search turned up the recorded agreement before closing. The purchaser then began operating a small daycare business from the property. Neighbor sued the purchaser, seeking money damages for the resulting diminution in the value of Neighbor's land.",
+    "call": "Is Neighbor entitled to recover money damages from the purchaser for breach of the residential-use restriction?",
+    "choices": {
+      "A": "Yes, because the purchaser had actual notice of the recorded restriction before purchasing the property and is therefore bound to the same extent as Owner was.",
+      "B": "No, because the original agreement between Owner and Neighbor lacked the horizontal privity needed for the burden to run with the land as a real covenant enforceable at law, though an injunction might still be available in equity.",
+      "C": "Yes, because the restriction touches and concerns the land and was intended to bind successors, which is all that is required for the burden to run against a subsequent purchaser.",
+      "D": "No, because restrictive covenants are personal contracts between the original parties and never bind subsequent purchasers who did not personally sign the agreement."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Incorrect. Notice satisfies the requirement for an equitable servitude enforceable by injunction, but a damages remedy requires the burden to run as a real covenant at law, which additionally requires horizontal privity between the original covenanting parties. Notice alone does not supply that missing element.",
+      "B": "Correct. For the burden of a covenant to run at law, and thus support a damages remedy, the original parties must have been in horizontal privity, typically meaning the covenant was created as part of a conveyance of an interest in land between them. Owner and Neighbor were simply adjoining landowners with no such transactional relationship, so the burden cannot run at law, though the purchaser's notice could still support an injunction under the more lenient equitable-servitude standard.",
+      "C": "Incorrect. Touch and concern and intent are necessary elements, but they are not sufficient by themselves for the burden of a real covenant to run at law; horizontal privity between the original parties is also required.",
+      "D": "Incorrect. This overstates the rule. Restrictive covenants and equitable servitudes routinely bind successors who never signed the original agreement, provided the applicable running requirements, such as notice, intent, and touch and concern, are satisfied."
+    },
+    "trap": "A half-prepared examinee spots notice and touch-and-concern and stops there, awarding damages. The remedy sought here is damages, which requires the burden to run as a real covenant at law, and that demands horizontal privity between the original covenanting parties, which is absent because Owner and Neighbor made their agreement independent of any conveyance between them."
+  },
+  {
+    "id": "realproperty-common-scheme-006",
+    "subject": "Real Property",
+    "subtopic": "Covenants & Equitable Servitudes",
+    "tier": "HIGH",
+    "stem": "A developer subdivided a 20-lot subdivision and recorded a plat. When selling each of the first 18 lots, the developer included an identical covenant in each deed restricting the lots to single-family residential use, and each deed was promptly recorded. When the developer sold Lot 19 to a buyer, the deed to Lot 19, due to a clerical oversight, omitted the residential-use covenant entirely. The buyer's attorney conducted a full title search before closing and reviewed the recorded deeds for all of the previously sold lots in the subdivision, each of which contained the identical restriction. The buyer then began construction of a small retail store on Lot 19. A neighboring lot owner sued to enjoin the construction.",
+    "call": "Is the neighboring lot owner likely to obtain the injunction?",
+    "choices": {
+      "A": "Yes, because the buyer's title search of the other subdivision lots gave inquiry notice of the developer's common scheme, making the restriction enforceable against Lot 19 in equity even though it was omitted from the buyer's own deed.",
+      "B": "No, because a restrictive covenant binds only those lots whose own deed expressly contains the restriction, regardless of what appears in other deeds within the subdivision.",
+      "C": "No, because the developer's failure to include the covenant in the deed to Lot 19 demonstrates an intent to release Lot 19 from the general plan, extinguishing the restriction as to all lots in the subdivision.",
+      "D": "Yes, because recorded covenants automatically bind every parcel within a platted subdivision once the plat itself is recorded, whether or not the covenant appears in any individual deed."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Under the common-scheme doctrine, a developer's consistent pattern of imposing identical restrictions on the lots in a subdivision implies a reciprocal negative servitude on every lot sold pursuant to that plan. A buyer who reviews the recorded deeds of other lots in the subdivision before purchasing is on inquiry notice of the scheme and takes subject to the restriction even though it was mistakenly omitted from her own deed.",
+      "B": "Incorrect. This overstates the rule; it ignores the common-scheme doctrine, under which a restriction can bind a lot in equity even without express language in that lot's own deed, so long as the purchaser had notice of the general plan.",
+      "C": "Incorrect. A single clerical omission in one deed does not demonstrate an intent to abandon the restriction as to the entire subdivision; abandonment requires a broader pattern of non-enforcement or inconsistent use, not one drafting error.",
+      "D": "Incorrect. This overstates the rule. Recording a plat alone does not automatically create restrictions on every lot; enforceability in this fact pattern rests on the buyer's notice of the developer's common scheme from the pattern of prior deeds, not from the mere existence of a recorded plat."
+    },
+    "trap": "The clerical omission looks like it should free Lot 19 from the restriction, and two of the distractors invite exactly that conclusion. But the common-scheme doctrine implies a reciprocal negative servitude on every lot sold pursuant to a general plan, and a buyer with inquiry notice from the pattern of prior recorded deeds takes subject to it even though the covenant is missing from her own instrument."
+  },
+  {
+    "id": "realproperty-risk-of-loss-007",
+    "subject": "Real Property",
+    "subtopic": "Land Sale Contracts",
+    "tier": "HIGH",
+    "stem": "Seller and Buyer entered into a valid written contract for the sale of Seller's house, with closing set for 60 days later. The contract was silent as to risk of loss. Twenty days after signing, and before Buyer had taken possession or received title, a fire caused substantial damage to the house through no fault of either party. The jurisdiction has enacted a statute providing that risk of loss remains with the seller unless the buyer has taken possession or received legal title before the loss occurs. Buyer, who had not moved in, now seeks to rescind the contract and recover her deposit, while Seller insists that Buyer must close at the full contract price under the doctrine of equitable conversion.",
+    "call": "Is Buyer entitled to rescind the contract and recover her deposit?",
+    "choices": {
+      "A": "No, because under the doctrine of equitable conversion, equitable title passes to the buyer at the moment the contract is signed, placing the risk of loss on the buyer regardless of possession.",
+      "B": "No, because a seller's duty to deliver marketable title is excused by an unforeseen casualty occurring without either party's fault.",
+      "C": "Yes, because under the jurisdiction's statute, risk of loss remains with the seller when the buyer has not taken possession or received title, superseding the common-law equitable conversion rule.",
+      "D": "Yes, because a contract for the sale of real property is automatically discharged by the doctrine of impossibility whenever the subject property is destroyed before closing."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Incorrect. This accurately states the common-law majority approach to risk of loss under equitable conversion, but it ignores the jurisdiction's statute given in the facts, which displaces that common-law default and ties risk of loss to possession or receipt of title instead.",
+      "B": "Incorrect. This confuses risk-of-loss allocation with the separate marketable-title doctrine, which concerns defects in the seller's title or ownership interest, not physical damage to the premises from a casualty.",
+      "C": "Correct. The jurisdiction's statute places risk of loss on the seller until the buyer takes possession or receives legal title. Because Buyer had done neither when the fire occurred, risk remained with Seller under the statute, entitling Buyer to rescind and recover her deposit rather than being bound by the common-law equitable conversion default.",
+      "D": "Incorrect. This overstates the rule; the damage here was substantial but not total destruction, and in any event the jurisdiction's specific risk-of-loss statute, not a general impossibility doctrine, governs the outcome."
+    },
+    "trap": "The equitable-conversion risk-of-loss rule is one of the most memorized rules in this area, and choice A recites it correctly as a general matter, which is exactly the trap. The stem buries a jurisdiction-specific statute that displaces the common-law default, and the examinee must apply the given statute rather than the memorized majority rule."
+  },
+  {
+    "id": "realproperty-marketable-title-008",
+    "subject": "Real Property",
+    "subtopic": "Land Sale Contracts",
+    "tier": "HIGH",
+    "stem": "Buyer and Seller signed a contract for the sale of Seller's home, silent as to title. Before signing, Buyer walked the property and observed that the neighbor's paved driveway crossed six inches onto the backyard portion of Seller's lot; Buyer commented on it at the time but proceeded to sign anyway. During the title search conducted after signing, Buyer's attorney discovered a validly recorded utility easement, granted by a prior owner decades earlier, permitting a utility company to maintain buried power lines beneath the side yard. Neither the easement nor its physical effects were visible on a walk-through, and Buyer had no actual knowledge of it before signing. Buyer now refuses to close, citing both the driveway encroachment and the utility easement as defects in title.",
+    "call": "Is Buyer entitled to rescind the contract due to unmarketable title?",
+    "choices": {
+      "A": "No, because Buyer's advance knowledge of the driveway encroachment waived any title objection, including as to the recorded utility easement discovered later.",
+      "B": "No, because a recorded easement of which the buyer had constructive notice through the public land records can never render title unmarketable.",
+      "C": "Yes, because any encroachment by a neighboring structure onto the subject property renders title unmarketable no matter what the buyer observed before signing.",
+      "D": "Yes, because the recorded utility easement was an encumbrance of which Buyer had no actual knowledge, and Buyer's prior awareness of the unrelated driveway encroachment does not extend to defects the buyer never knew about."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Incorrect. Waiver of an objection to one known, specific defect does not extend to an entirely separate defect the buyer never knew existed; the two encumbrances must be analyzed independently.",
+      "B": "Incorrect. This overstates the rule. Recording does not cure unmarketability; a seller generally must convey title free of encumbrances the buyer did not actually know of and accept, regardless of whether the encumbrance happens to be recorded.",
+      "C": "Incorrect. This overstates the rule in the opposite direction. A buyer's actual, specific knowledge of a particular defect before contracting generally waives an objection based on that defect, and Buyer here observed and commented on the driveway encroachment before signing.",
+      "D": "Correct. Because Buyer had no actual knowledge of the recorded utility easement before signing, it remains an unwaived encumbrance that renders title unmarketable, regardless of its recorded status. Buyer's earlier, specific knowledge of the driveway encroachment waived only that particular objection and has no bearing on a wholly separate, unknown defect."
+    },
+    "trap": "The question tempts the examinee to treat the encroachment as the headline issue and decide the case based on it alone. But because Buyer actually knew of and commented on the driveway strip before signing, that specific defect is not a basis for rescission; the real, unwaived defect is the recorded easement Buyer never knew existed, which independently renders title unmarketable."
+  },
+  {
+    "id": "realproperty-subject-to-mortgage-009",
+    "subject": "Real Property",
+    "subtopic": "Mortgages & Foreclosure",
+    "tier": "HIGH",
+    "stem": "Homeowner borrowed money from Bank, secured by a mortgage on Homeowner's residence that included a due-on-sale clause permitting Bank to accelerate the loan if the property was transferred without its consent. Two years later, Homeowner sold the residence to Buyer by a deed stating that Buyer took the property 'subject to' the existing mortgage, without any express promise by Buyer to pay the underlying debt. Bank did not exercise its right to accelerate and instead continued to accept monthly payments, some of which were submitted directly by Buyer. Eighteen months later, Buyer stopped making payments and the loan went into default. Bank sued both Homeowner and Buyer for the full outstanding balance, including any deficiency remaining after foreclosure.",
+    "call": "Is Buyer personally liable to Bank for the loan balance?",
+    "choices": {
+      "A": "No, because Bank's failure to exercise the due-on-sale clause at the time of transfer released both Homeowner and Buyer from any further liability on the loan.",
+      "B": "No, because Buyer took the property subject to the mortgage rather than assuming it, so Buyer never became personally liable on the underlying debt even though Bank accepted payments from Buyer.",
+      "C": "Yes, because Bank's acceptance of monthly payments directly from Buyer after the transfer constituted an implied assumption of the mortgage debt.",
+      "D": "Yes, because every purchaser who takes title to mortgaged property remains personally liable for the underlying debt regardless of the language used in the deed of conveyance."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Incorrect. Declining to invoke a due-on-sale clause at the time of transfer does not release the original mortgagor from liability on the underlying debt; the clause merely gives the lender an option to accelerate, which it can waive without discharging anyone's existing obligations.",
+      "B": "Correct. A grantee who takes property 'subject to' an existing mortgage, without personally promising to pay the debt, does not become personally liable to the lender; the grantee simply risks losing the property to foreclosure if the debt is not paid, while the original mortgagor, Homeowner, remains personally liable for any deficiency.",
+      "C": "Incorrect. Personal liability on a mortgage debt arises from the grantee's own promise to pay it, not from the lender's conduct in accepting payments; a lender's acceptance of payments from a subject-to grantee does not itself create an implied assumption.",
+      "D": "Incorrect. This overstates the rule and directly contradicts the well-established distinction between a grantee who assumes a mortgage and one who merely takes subject to it; the deed's chosen language controls whether personal liability attaches."
+    },
+    "trap": "The presence of a due-on-sale clause and the bank's willingness to accept payments from the new owner both look like they should matter, but neither changes the personal-liability analysis. The deed's 'subject to' language is the controlling fact: Buyer is not personally liable and merely risks losing the property to foreclosure, while Homeowner remains on the hook for any deficiency."
+  },
+  {
+    "id": "realproperty-omitted-junior-lienholder-010",
+    "subject": "Real Property",
+    "subtopic": "Mortgages & Foreclosure",
+    "tier": "HIGH",
+    "stem": "Bank held a first-priority mortgage on Owner's property. Two years later, Owner borrowed additional funds from Credit Union, secured by a second mortgage on the same property, which Credit Union promptly recorded. When Owner defaulted on the Bank loan, Bank filed a foreclosure action but, due to a title-search error, failed to name Credit Union as a defendant. The property was sold at the foreclosure sale to a third-party purchaser for a price exceeding the balance owed to Bank, and the excess proceeds were disbursed to Owner because Credit Union was never notified of the sale. Credit Union has now sued to enforce its mortgage against the property in the purchaser's hands.",
+    "call": "Is Credit Union's mortgage still enforceable against the property?",
+    "choices": {
+      "A": "Yes, because a junior lienholder who is not made a party to a senior lienholder's foreclosure action is not bound by the sale, and its lien survives against the property.",
+      "B": "No, because foreclosure of a senior mortgage automatically extinguishes all junior liens on the property regardless of whether the junior lienholder was named in the action.",
+      "C": "No, because Credit Union's exclusive remedy is to recover its share of the surplus proceeds from Owner, and its lien on the property itself was extinguished at the moment of sale.",
+      "D": "Yes, because Credit Union recorded its mortgage before the foreclosure sale, and any recorded lien survives a judicial foreclosure sale regardless of joinder."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. A junior lienholder must be joined as a party to a senior lienholder's foreclosure action to be cut off by the sale. Because Bank never named Credit Union as a defendant, Credit Union was not bound by the foreclosure decree, and its lien survives the sale and continues to encumber the property in the purchaser's hands.",
+      "B": "Incorrect. This overstates the rule; it is true only for junior lienholders who were properly joined in the foreclosure action. An omitted necessary party is not automatically cut off.",
+      "C": "Incorrect. This describes the correct outcome and remedy for a junior lienholder who was properly joined in the foreclosure action, entitling it to surplus proceeds while losing its lien on the land. That is not what happened here, since Credit Union was never joined, so its lien on the property survives instead.",
+      "D": "Incorrect. Recording alone does not determine whether a junior lien survives a foreclosure sale; joinder, meaning whether the lienholder was made a party with notice and an opportunity to be heard, is the controlling fact. A properly joined junior lienholder, even one that recorded, is still cut off and limited to a surplus-proceeds claim."
+    },
+    "trap": "This looks like a routine priority question in which the senior forecloses, the junior is wiped out, and the junior gets paid from surplus proceeds, until the reader notices Bank never joined Credit Union in the action. Omitted necessary parties are not bound by a foreclosure decree; their liens survive the sale and continue to burden the property."
+  },
+  {
+    "id": "realproperty-inquiry-notice-011",
+    "subject": "Real Property",
+    "subtopic": "Recording Acts",
+    "tier": "HIGH",
+    "stem": "Owner sold a small cabin lot to a purchaser named Faye by a valid deed, which Faye never recorded. Faye immediately moved into the cabin and lived there openly. Three years later, Owner, still holding record title because Faye's deed was never recorded, purported to sell the same lot to a second purchaser, Grant, for full market value. Grant's attorney searched the public records, found nothing inconsistent with Owner's ownership, and Grant recorded his deed the same week. Grant never personally visited the lot before closing and relied entirely on the clean title search. The jurisdiction's recording act protects a subsequent bona fide purchaser for value who records first against a prior unrecorded conveyance.",
+    "call": "Who owns the cabin lot, Faye or Grant?",
+    "choices": {
+      "A": "Grant, because he recorded his deed before Faye recorded hers, and the jurisdiction's race-notice statute protects whichever party wins the race to record.",
+      "B": "Grant, because a purchaser who conducts a full title search and finds no conflicting recorded interest is a bona fide purchaser as a matter of law, regardless of the physical condition of the property.",
+      "C": "Faye, because Grant is charged with inquiry notice of Faye's rights from her open, visible possession of the property, which defeats his status as a bona fide purchaser regardless of the clean record search.",
+      "D": "Faye, because an unrecorded deed is always enforceable against a later purchaser who takes with either actual or record notice, without regard to whether the recording act is a race, notice, or race-notice statute."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Incorrect. Winning the race to record only matters for a purchaser who also qualifies as a bona fide purchaser without notice at the time of purchase; Faye's open possession gave Grant inquiry notice, so recording first does not save him.",
+      "B": "Incorrect. This treats a clean record search as conclusive, but inquiry notice arising from a party's open, visible possession of land is an independent category of notice that exists separately from, and regardless of, what appears in the public records.",
+      "C": "Correct. A reasonable purchaser is expected to inspect property before buying it, and open, visible possession by someone other than the record owner puts the purchaser on inquiry notice of that occupant's rights. Because Grant never visited the property, he cannot claim bona fide purchaser status despite his clean title search and prompt recording, and Faye's earlier unrecorded deed prevails.",
+      "D": "Incorrect. This overgeneralizes the rule across all types of recording statutes. Under a pure race statute, a subsequent purchaser who records first would prevail even with notice; the outcome here depends specifically on inquiry notice defeating bona fide purchaser status under a notice-type statute, not on a categorical rule applicable to every recording act."
+    },
+    "trap": "The stem front-loads a clean title search and a fast recording, the ingredients of a textbook bona fide purchaser victory, inviting the examinee to award the property to Grant. The controlling fact is Faye's open possession, which puts a reasonable purchaser on inquiry notice independent of the public records, and Grant's failure to inspect the property means he cannot claim bona fide purchaser status."
+  },
+  {
+    "id": "realproperty-shelter-rule-012",
+    "subject": "Real Property",
+    "subtopic": "Recording Acts",
+    "tier": "HIGH",
+    "stem": "Owner conveyed a lot to purchaser Wren by a deed that Wren never recorded. Owner then conveyed the same lot to purchaser Hana, who paid full value and had no knowledge, actual or constructive, of the earlier conveyance to Wren. Hana promptly and properly recorded her deed. Six months later, Hana sold the lot to her cousin, Iris, as a gift, delivering a valid deed that Iris recorded immediately. Before accepting the gift, Iris learned from a mutual friend that Owner had previously sold the same lot to Wren. Wren has now sued Iris to recover the property, arguing that Iris cannot be a bona fide purchaser because she had actual knowledge of the earlier conveyance and gave no value for the transfer.",
+    "call": "Is Wren likely to prevail against Iris?",
+    "choices": {
+      "A": "Yes, because Iris gave no value for the lot, and a donee can never qualify for protection under a recording act regardless of the status of the person who conveyed to her.",
+      "B": "Yes, because Iris's actual knowledge of the prior conveyance to Wren when she accepted the deed defeats any protection she might otherwise claim under the recording act.",
+      "C": "No, because Wren's failure to record extinguished her interest in the property entirely, leaving Owner with nothing to convey to Hana and precluding any claim against subsequent grantees.",
+      "D": "No, because Iris takes shelter in Hana's status as a bona fide purchaser and acquires the same protection against Wren's claim that Hana had, regardless of Iris's own notice or lack of consideration."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Incorrect. This is true as far as it goes, a donee generally cannot independently qualify as a bona fide purchaser, but it overlooks the shelter rule, which lets a grantee who does not personally qualify step into a true bona fide purchaser's protected shoes.",
+      "B": "Incorrect. Iris's own notice would defeat her claim only if she were trying to qualify as a bona fide purchaser in her own right; the shelter rule makes her personal notice irrelevant because she is protected through Hana's status instead.",
+      "C": "Incorrect. Failing to record does not void Wren's deed outright; it merely leaves her interest vulnerable to being cut off by a later bona fide purchaser who takes without notice, which is a different mechanism than the shelter-rule reasoning that actually resolves this case.",
+      "D": "Correct. The shelter rule allows a grantee who takes from a genuine bona fide purchaser to inherit that purchaser's protected status, even if the later grantee has actual notice of a competing claim and pays no consideration. Because Hana qualified as a bona fide purchaser when she bought from Owner without notice of Wren's deed, Iris takes the same protection against Wren, notwithstanding Iris's own knowledge and gift status."
+    },
+    "trap": "The examinee who correctly disqualifies Iris from being a bona fide purchaser in her own right, since she had notice and paid nothing, will wrongly conclude Wren wins. The shelter rule allows a grantee who takes from a genuine bona fide purchaser to inherit that purchaser's protected status, so long as the immediate predecessor in the chain qualified."
+  },
+  {
+    "id": "realproperty-deed-delivery-013",
+    "subject": "Real Property",
+    "subtopic": "Deeds & Delivery",
+    "tier": "HIGH",
+    "stem": "Grantor, in poor health, executed a deed conveying her home to her niece. Grantor placed the signed deed in a safe deposit box titled solely in Grantor's name, told her attorney that the deed should be given to the niece 'only after I die,' but retained the sole right to access the box and could remove or destroy the deed at any time before her death. Grantor died two years later without having removed the deed, and the attorney then delivered it to the niece, who recorded it. Grantor's son, her sole heir under her will, contends that the deed never validly transferred title and that the house passes to him instead.",
+    "call": "Did Grantor's deed to the niece pass valid title at Grantor's death?",
+    "choices": {
+      "A": "No, because Grantor retained an unrestricted right to recall the deed during her lifetime, which negates the present intent to be immediately bound required for a valid delivery.",
+      "B": "Yes, because placing a signed and acknowledged deed in a safe deposit box with instructions for post-death delivery satisfies the delivery requirement regardless of any right the grantor retained to reclaim the deed.",
+      "C": "No, because a deed conveying real property upon the grantor's death is a testamentary transfer that always requires execution with the formalities of a will, even if the grantor gave up all control over the deed during her lifetime.",
+      "D": "Yes, because the niece's recording of the deed after Grantor's death relates back to the date of execution and cures any defect in the original delivery."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Valid delivery requires that the grantor have a present intent to be immediately bound by the conveyance, surrendering control over the deed. Because Grantor retained the unfettered power to retrieve or destroy the deed at any time before her death, she never gave up that control, so no delivery occurred, and the deed is ineffective despite the attorney's post-death hand-off.",
+      "B": "Incorrect. This ignores the retained-control problem, which is exactly what defeats delivery here; simply placing a deed in storage with post-death instructions does not satisfy the delivery requirement if the grantor kept the power to reclaim it.",
+      "C": "Incorrect. This overstates the rule. An irrevocable delivery to a third party in escrow, where the grantor relinquishes all control with no right to recall, can validly transfer a future interest without complying with will formalities; the testamentary-transfer characterization applies only when the grantor keeps that kind of control, as she did here.",
+      "D": "Incorrect. Recording affects priority against subsequent purchasers and creditors; it does not cure a failure of delivery between grantor and grantee, which is a separate and more fundamental requirement for a deed to be effective at all."
+    },
+    "trap": "This tests the fine line between a valid irrevocable escrow delivery and an ineffective, revocable delivery dressed up as one. Because Grantor kept the unfettered power to retrieve or destroy the deed until she died, she never surrendered the present intent to be immediately bound, so no delivery occurred despite the attorney's post-death hand-off and the niece's later recording."
+  },
+  {
+    "id": "realproperty-special-warranty-014",
+    "subject": "Real Property",
+    "subtopic": "Deeds & Delivery",
+    "tier": "HIGH",
+    "stem": "Seller conveyed a commercial building to Buyer by a deed that included only the present covenant of seisin and the covenant against encumbrances made by 'the grantor, but not the grantor's predecessors in title,' language commonly used to create a special warranty deed. After closing, Buyer discovered an unreleased mechanic's lien recorded against the property eight years earlier, well before Seller purchased the building from a previous owner. Seller had owned and occupied the building for the two years immediately preceding the sale to Buyer and had not created or consented to any lien during that period. Buyer sued Seller for breach of the covenant against encumbrances.",
+    "call": "Is Seller liable to Buyer for breach of the covenant against encumbrances?",
+    "choices": {
+      "A": "Yes, because the covenant against encumbrances is a present covenant that is automatically breached, if at all, at the moment of conveyance regardless of when the encumbrance was created or by whom.",
+      "B": "No, because a special warranty deed covenants only against encumbrances created during the grantor's own period of ownership, and the mechanic's lien arose before Seller acquired title.",
+      "C": "Yes, because every grantor is strictly liable for any encumbrance discovered after closing, whether the deed is a general or special warranty deed, so long as the encumbrance was of record before the sale to Buyer.",
+      "D": "No, because the covenant against encumbrances is a future covenant that is only breached when the grantee is actually evicted or otherwise disturbed in possession by the encumbrance holder."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Incorrect. This correctly identifies the covenant against encumbrances as a present covenant that is breached, if at all, at conveyance, but it overlooks that a special warranty deed narrows the scope of that covenant to encumbrances created during the grantor's own ownership; timing of breach is not the issue here, the scope of the warranty is.",
+      "B": "Correct. A special warranty deed limits the grantor's covenants to defects or encumbrances arising during that grantor's own period of ownership, rather than covering the entire history of the title as a general warranty deed would. Because the mechanic's lien predates Seller's acquisition of the property, it falls outside the scope of Seller's special warranty, and Seller is not liable for it.",
+      "C": "Incorrect. This overstates the rule and directly contradicts the special-warranty limitation, conflating it with the broader coverage of a general warranty deed.",
+      "D": "Incorrect. This misclassifies the covenant. The covenant against encumbrances is a present covenant, breached, if at all, at the time of conveyance; it is the covenant of quiet enjoyment and the warranty covenant that are future covenants requiring actual disturbance of possession."
+    },
+    "trap": "The presence of an unreleased lien and a lawsuit for breach of the covenant against encumbrances suggests an easy win for Buyer. The controlling fact is the deed's special-warranty language limiting Seller's covenants to defects arising during Seller's own ownership; because the lien predates Seller's acquisition of title, it falls outside the covenant's scope."
+  },
+  {
+    "id": "realproperty-joint-tenancy-lien-theory-015",
+    "subject": "Real Property",
+    "subtopic": "Concurrent Ownership",
+    "tier": "MED",
+    "stem": "Two siblings, Jenna and Kyle, owned a lake house as joint tenants with right of survivorship. Without telling Kyle, Jenna borrowed money from a bank and gave the bank a mortgage on her interest in the property as security. The jurisdiction follows the lien theory of mortgages, under which a mortgage is treated as creating only a security lien rather than transferring legal title. Jenna died unexpectedly before repaying any part of the loan, and the bank never foreclosed during her lifetime. Kyle claims that he now owns the entire lake house free of the bank's mortgage, while the bank claims its lien survives and now encumbers a one-half interest in the property.",
+    "call": "Does Kyle own the lake house free of the bank's mortgage lien?",
+    "choices": {
+      "A": "No, because a mortgage given by one joint tenant always severs the joint tenancy and converts the co-owners into tenants in common, regardless of the jurisdiction's approach to mortgages.",
+      "B": "No, because Kyle impliedly consented to the mortgage by taking no action to object after the loan was made, waiving his right of survivorship as to Jenna's encumbered share.",
+      "C": "Yes, because in a lien-theory jurisdiction Jenna's mortgage did not sever the joint tenancy, and her interest was extinguished by Kyle's right of survivorship along with any lien attached to it.",
+      "D": "Yes, because a mortgage lien can never survive the death of the mortgagor under any theory of mortgage law, regardless of how the underlying property was owned."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Incorrect. This overstates the rule and directly contradicts the lien theory specified in the facts, under which a mortgage is treated only as a lien rather than a transfer of title, and so does not disturb the unities needed for a joint tenancy.",
+      "B": "Incorrect. Mere silence or inaction after learning of a co-tenant's mortgage does not amount to consent or a waiver of survivorship rights; there is no supporting fact suggesting Kyle took any affirmative step to relinquish his rights.",
+      "C": "Correct. In a lien-theory jurisdiction, a mortgage given by one joint tenant does not transfer title and therefore does not sever the joint tenancy or disturb the four unities. When Jenna died, her interest, including any lien attached to it, was extinguished by the right of survivorship, leaving Kyle with the entire property free of the bank's mortgage.",
+      "D": "Incorrect. This overgeneralizes; a mortgage lien absolutely can survive a mortgagor's death in many circumstances, such as against the mortgagor's estate or, in a title-theory jurisdiction, against a severed tenancy-in-common share. The correct reasoning here is specific to lien theory combined with joint tenancy survivorship, not a categorical rule about all mortgages."
+    },
+    "trap": "The mention of a mortgage against one co-tenant's interest primes the examinee to assume severance destroyed the joint tenancy, which would leave the bank with a permanent lien on a one-half tenancy-in-common share. Because the jurisdiction follows lien theory, the mortgage did not disturb the four unities, and Jenna's interest, lien and all, vanished at her death under the right of survivorship."
+  },
+  {
+    "id": "realproperty-assignment-sublease-016",
+    "subject": "Real Property",
+    "subtopic": "Landlord-Tenant",
+    "tier": "MED",
+    "stem": "Tenant leased a storefront from Landlord for a term running through December 31 of next year. Nine months into the lease, Tenant transferred 'all of Tenant's remaining right, title, and interest in the leased premises' to a new occupant for the balance of the term, through the same December 31 expiration date, in a document the parties titled 'Sublease Agreement.' The transfer document said nothing about Tenant retaining any right to reenter or resume possession before the lease's expiration. The new occupant took possession and paid rent directly to Tenant for two months, then stopped paying entirely. Landlord, who was never paid by Tenant for those two months either, sued the new occupant directly for the unpaid rent.",
+    "call": "May Landlord recover the unpaid rent directly from the new occupant?",
+    "choices": {
+      "A": "Yes, because the transfer conveyed Tenant's entire remaining term with no retained reversionary interest, making it an assignment despite its title, which places the new occupant in privity of estate with Landlord.",
+      "B": "No, because the document was labeled a 'Sublease Agreement,' and courts are bound by the label the parties chose to describe their transaction regardless of its substantive terms.",
+      "C": "No, because the new occupant never signed any agreement directly with Landlord and therefore lacks privity of contract, which is required before Landlord may sue for rent.",
+      "D": "Yes, because a landlord may always recover unpaid rent from either the original tenant or any subsequent occupant of the premises, regardless of whether the transfer was a sublease or an assignment."
+    },
+    "correct": "A",
+    "explanations": {
+      "A": "Correct. Whether a transfer is an assignment or a sublease turns on its substance, not its label: if the tenant transfers the entire remainder of the term with no reversionary interest retained, it is an assignment as a matter of law. Because the document conveyed the full balance of the term through the same expiration date, the new occupant is an assignee in privity of estate with Landlord, who may sue the assignee directly for unpaid rent without any separate contractual promise.",
+      "B": "Incorrect. Courts look to the substance of the interest transferred, specifically its duration relative to the original term, rather than the label the parties happened to choose for their document.",
+      "C": "Incorrect. This conflates privity of contract with privity of estate. An assignee is liable to the landlord for rent based on privity of estate alone; no direct contractual promise to the landlord is required.",
+      "D": "Incorrect. This overstates the rule. A true sub-tenant, as opposed to an assignee, is not liable to the landlord for rent absent privity of contract or privity of estate with the landlord; the assignment/sublease distinction meaningfully affects the landlord's remedies and is not erased by a blanket rule."
+    },
+    "trap": "The parties' own label, 'Sublease Agreement,' is designed to mislead the examinee into applying sublease rules, under which the new occupant would owe nothing to Landlord absent a direct promise. Because the transfer conveyed the entire balance of the term with no reversion retained by Tenant, it is an assignment as a matter of law regardless of its title."
+  },
+  {
+    "id": "realproperty-adverse-possession-disability-017",
+    "subject": "Real Property",
+    "subtopic": "Adverse Possession",
+    "tier": "MED",
+    "stem": "Twenty-two years ago, a neighbor began openly farming a strip of land actually owned by the record owner, believing in good faith that the strip belonged to him because of an inaccurate survey. The neighbor fenced the strip, planted crops every season, and excluded all others, continuously, for the entire twenty-two years, all without the record owner's permission. The statutory period for adverse possession in the jurisdiction is twenty years. The record owner suffered a serious brain injury in an accident eighteen years ago that left her legally incompetent for the following ten years, after which she fully recovered. The record owner never took any action to remove the neighbor from the strip and only recently learned of the encroachment upon reviewing an updated survey.",
+    "call": "Has the neighbor acquired title to the strip by adverse possession?",
+    "choices": {
+      "A": "No, because the record owner's incompetency for ten of the twenty-two years tolls the statutory period for as long as the disability lasts, regardless of when the disability arose relative to the start of possession.",
+      "B": "No, because the neighbor's mistaken, good-faith belief that he owned the strip means his possession was not sufficiently hostile to satisfy the adverse possession requirement.",
+      "C": "Yes, because a disability that arises at any time during the statutory period automatically extends the period by the full length of the disability, and here the extended period had not yet run when the neighbor asserted title.",
+      "D": "Yes, because the record owner's incompetency arose after the possession began and does not toll the statutory period, so the twenty-two years of continuous, open, and hostile possession satisfied the requirement before the disability defense could apply."
+    },
+    "correct": "D",
+    "explanations": {
+      "A": "Incorrect. This misstates the tolling rule. A disability tolls the statutory period only if it existed at the moment the adverse possession began; a disability arising after possession has already started does not extend the period at all.",
+      "B": "Incorrect. Under the majority, objective standard for hostility, the possessor's state of mind is irrelevant; a good-faith mistaken belief of ownership still satisfies the hostility element, since the only question is whether possession was without the true owner's permission.",
+      "C": "Incorrect. This misapplies the tolling doctrine as if any disability arising during the period extends it, when the settled rule requires the disability to exist at the inception of possession for tolling to apply at all.",
+      "D": "Correct. Tolling for a disability applies only when the disability exists at the moment adverse possession begins. Because the record owner's incompetency arose after the neighbor had already started farming the strip, it does not toll the statutory period. Under the majority objective standard, the neighbor's good-faith mistake about ownership does not defeat hostility, so twenty-two years of continuous, open possession satisfied the twenty-year statutory period."
+    },
+    "trap": "This is the classic disability-tolling trap: the record owner's incompetency looks like it should pause the clock, and the neighbor's good-faith mistake looks like it should defeat hostility. Neither matters here, since tolling applies only when the disability exists at the moment possession begins, and the objective hostility standard asks only whether possession lacked permission, not whether the possessor believed the land was his."
+  },
+  {
+    "id": "realproperty-trade-fixture-018",
+    "subject": "Real Property",
+    "subtopic": "Fixtures",
+    "tier": "LOW",
+    "stem": "A commercial tenant leased retail space from a landlord to operate a restaurant. During the lease term, the tenant installed a large, custom-built walk-in cooler, bolting it to the concrete floor and wiring it into the building's electrical panel. The lease was silent as to fixtures. Two weeks before the lease expired, the tenant announced plans to unbolt and remove the cooler, along with the shelving and refrigeration equipment inside it, to use in a new restaurant location, and offered to repair the resulting holes in the floor and wall. The landlord objected, claiming the cooler had become a permanent fixture and part of the real estate the moment it was bolted down and wired in.",
+    "call": "May the tenant remove the walk-in cooler before the lease expires?",
+    "choices": {
+      "A": "No, because any item that is bolted to the floor and wired into a building's electrical system is, by that method of attachment alone, permanently annexed to the real estate and cannot be removed by a tenant.",
+      "B": "Yes, because the cooler is a trade fixture installed by the tenant for use in its business, which the tenant may remove before the lease term ends so long as the tenant repairs any damage caused by removal.",
+      "C": "No, because once the lease term has begun, a commercial tenant permanently forfeits any right to remove fixtures installed during the tenancy, regardless of their purpose or degree of attachment.",
+      "D": "Yes, because a tenant may always remove any item it installs on leased premises at any time, including after the lease has expired, without any obligation to repair resulting damage."
+    },
+    "correct": "B",
+    "explanations": {
+      "A": "Incorrect. This overstates the ordinary annexation test as conclusive, ignoring the trade fixture doctrine, which permits removal of even substantially attached equipment installed by a commercial tenant for its trade.",
+      "B": "Correct. Equipment a commercial tenant installs for use in its trade or business is treated as a trade fixture, which the tenant may remove before the lease term ends despite substantial physical attachment, provided the tenant restores the premises by repairing any resulting damage.",
+      "C": "Incorrect. This overstates the rule and directly contradicts the trade fixture removal right, which specifically preserves a commercial tenant's ability to remove business equipment it installs during the tenancy.",
+      "D": "Incorrect. This overstates the tenant's right in two respects: removal rights for trade fixtures generally must be exercised before or promptly upon termination of the tenancy rather than at any time thereafter, and the tenant must repair any damage caused by removal rather than having no obligation to do so."
+    },
+    "trap": "The landlord's argument leans on the classic fixture test of annexation plus adaptation to the property, which would normally convert a bolted-down, hard-wired cooler into part of the realty. The trade fixture doctrine carves out an exception for equipment a commercial tenant installs for its trade, letting the tenant remove it before the lease ends despite substantial attachment, provided the tenant restores the premises."
+  },
+  {
+    "id": "realproperty-lateral-support-019",
+    "subject": "Real Property",
+    "subtopic": "Zoning, Support & Water Rights",
+    "tier": "LOW",
+    "stem": "A landowner hired a contractor to excavate a deep basement near the property line. The excavation removed lateral support from the adjoining parcel, causing that unimproved portion of the adjoining land to subside and slide several feet even though the excavation was performed using industry-standard shoring techniques and without negligence. The subsidence also caused a corner of the adjoining owner's brick garage, built entirely within the adjoining owner's boundary line, to crack and partially collapse. Expert testimony at trial established that the land beneath the garage would have subsided in its natural, unimproved state even if the garage had never been built, given the depth and nature of the excavation.",
+    "call": "Is the excavating landowner liable to the adjoining owner for damage to both the land and the garage?",
+    "choices": {
+      "A": "Yes, because a landowner who excavates near a property line is strictly liable for all resulting damage to a neighboring parcel, including damage to structures, regardless of whether the land would have subsided in its natural, unimproved condition.",
+      "B": "No, because the excavation was performed without negligence using industry-standard techniques, and lateral support liability, like ordinary excavation liability, requires proof of negligence for all resulting damage, including damage to unimproved land.",
+      "C": "Yes, because the excavation caused subsidence that would have occurred to the land in its natural state regardless of the garage, so the excavating landowner is strictly liable for both the land and the resulting building damage.",
+      "D": "No, because the adjoining owner may recover for the collapse of the garage only if the excavating landowner had actual knowledge of the garage's precise location and construction before beginning work."
+    },
+    "correct": "C",
+    "explanations": {
+      "A": "Incorrect. This overstates the rule as a categorical one covering all structural damage regardless of cause; strict liability for building damage specifically depends on whether the land would have subsided naturally without the building, a fact that happens to be established here but is not always true.",
+      "B": "Incorrect. This correctly states the negligence standard that ordinarily governs damage to structures from excavation, but it misstates the rule for the land itself; liability for lateral support of land in its natural condition is strict and does not require proof of negligence.",
+      "C": "Correct. A landowner is strictly liable for withdrawing lateral support that causes neighboring land to subside in its natural, unimproved condition, without regard to the care exercised. Because the expert testimony established that the unimproved land would have subsided regardless of the garage, that strict liability extends to the building damage that resulted from the same subsidence, without any separate need to prove negligence as to the structure.",
+      "D": "Incorrect. This is not the operative test; whether the excavator knew the specific location or construction of the garage is relevant only when the land would not have subsided without the added weight of the structure, in which case a negligence standard, not a knowledge-based test, would apply."
+    },
+    "trap": "The negligent-excavation and building-damage framing tempts the examinee into applying a negligence standard across the board, since ordinarily damage to structures from excavation requires proof of negligence. But the expert testimony establishes that the unimproved land itself would have subsided regardless of the garage, which triggers strict liability for lateral support and extends it to the building damage from that same subsidence."
+  }
+]
